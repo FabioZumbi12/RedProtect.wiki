@@ -1,0 +1,174 @@
+**Here's the configuration file, explained node by node:**
+
+#Dont touch
+config-version: 5.0
+
+###Show debug messages?
+>debug-messages: false
+**default: false**
+Will show debug messages for all player actions with RedProtect.
+
+###Database type. Options: 'yml' or 'mysql'
+file-type: yml
+
+flat-file:
+  #Save regions to file every this seconds.
+  auto-save-interval-seconds: 1200
+  #When save, make backup?
+  backup: true
+
+
+mysql:
+  db-name: redprotect
+  user-name: root
+  user-pass: redprotect
+  host: localhost
+  #When a player enter in a region, this regions is loaded to cache to improve read time and lower the connections with Mysql. But is only reference. All modifications into this region is updated on database in real time. This region will be removed from cache on X minutes set in this option.
+  region-cache-minutes: 2
+
+
+region-settings:
+  #Deny player to place hoppers and rails under protected chests.
+  anti-hopper: true
+
+  #The way that the blocks drop upon region creation. 'drop' drops items, 'remove' removes the blocks without dropping items, and 'keep' doesn't do anything.
+  drop-type: keep
+
+  #Default limit amount of max blocks a player can protect without "redprotect.unlimited" or "redprotect.limit.amount.<amount>".
+  # -1 for unlimited.
+  limit-amount: 8000
+
+  # The amount of RPs a player can claim in a world. Use -1 to unlimited.
+  claim-amount-per-world: -1
+
+  #Height the region starts at, it goes from sky to this value, so 0 would be full sky to bedrock, and 40 would be sky to half way through terrain.
+  height-start: 0
+
+  #The NAME of the block that you construct regions out of.: 'REDSTONE' or 'FENCE'
+  block-id: FENCE
+
+  #The maximum amount of 'block-id' blocks the loop will scan for create a region when claim. [Don't make this -1, it's to stop infinite loops.]
+  max-scan: 600
+
+  #Date format for register date of created regions. Choose the order of date using this 2 models: 'dd/MM/yyyy' or 'MM/dd/yyyy'
+  date-format: dd/MM/yyyy
+
+  #This is the limit of claims a player can have by worlds. Use -1 to infinite claims or the permissions "redprotect.claim.limit.<numberLimit>" or  "redprotect.claimunlimited" to specify by group/player.
+  claim-amount-per-world: -1
+
+  #The method to save player visit. You can choose if update the date for all regions at once on player login using "ON-LOGIN" or update the date by region on each player visit using "ON-REGION-ENTER".
+  record-player-visit-method: ON-LOGIN
+
+
+# World allowed to claim regions.
+allowed-claim-worlds:
+- example_world
+
+
+wands:
+  #The ID of the selector wand.
+  adminWandID: 374
+
+  #The ID of the information wand.
+  infoWandID: 339
+
+
+private:
+  #Use built-in chest and container protection [private]?.
+  use: true
+
+  #Allow chest and all containers protection outside RP regions?.
+  allow-outside: false
+
+
+  #Blocks allowed to protect with [private] signs.
+  allowed-blocks:
+  - DISPENSER
+  - NOTE_BLOCK
+  - BED_BLOCK
+  - CHEST
+  - WORKBENCH
+  - FURNACE
+  - JUKEBOX
+  - ENCHANTMENT_TABLE
+  - BREWING_STAND
+  - CAULDRON
+  - ENDER_CHEST
+  - BEACON
+  - TRAPPED_CHEST
+  - HOPPER
+  - DROPPER
+
+
+notify:
+  #Use enter notifications for regions?
+  region-enter: true
+
+  #If true for enter regions notifications, use chat, bossbar or tilte to show notifications? Options: 'TITLE', 'BOSSBAR' or 'CHAT'. (Need BossbarAPI, or will be show on chat) (Struct)
+#If using BossbarAPI, there's a limitation of 64 characters, then if a region have too many players as owner, can show only a part os players.
+  region-enter-mode: BOSSBAR
+
+  #If true for enter regions notifications, use chat, bossbar or title to show welcome messages? Options: 'TITLE', 'BOSSBAR' or 'CHAT'. (Need BossbarAPI, or will be show on chat)
+  welcome-mode: BOSSBAR
+
+
+#Protect nether roof against players walk or build. If you want to disable, set "maxYsize" value to > 256. "execute-cmd" is a command to execute if players get in the roof of nether.
+netherProtection:
+  maxYsize: 128
+  execute-cmd: spawn {player}
+
+#General server protection. Use "[]" to allow all in lists.
+server-protection:
+  #Deny potion types. All PotionTypes is here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html
+  deny-potions:
+  - INVISIBILITY
+  #Deny player get damage by this causes. The list o DamageCauses is here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html
+  deny-playerdeath-by:
+  - SUFFOCATION
+
+
+#This is the flag defaults configuration, feel free to edit it.
+#The flag can have either true or false default value. Users with required permission can manually toggle these in their own regions.
+flags:
+  pvp: false
+  chest: false
+  lever: false
+  button: false
+  door: false
+  spawn-monsters: true
+  spawn-animals: true
+  passives: false
+  flow: true
+  fire: false
+  minecart: false
+  allow-home: false
+
+#This option define important option about flags.
+flags-configuration:
+  change-flag-delay:
+ 
+    #Enable countdown to force players wait before change the flag state?
+    enable: true
+    #Time to wait to change the flag value.
+    seconds: 10
+    #Flags to take the delay.
+    flags:
+    - pvp
+
+
+#This system wil delete any region with date > "remove-oldest" days option and will ignore regions for listed players on option "ignore-regions-from-players". This action has no undo, then make shure you put the correct days in this option to avoid premature deletion of regions.
+purge:
+  enabled: false
+  remove-oldest: 90
+  ignore-regions-from-players:
+
+
+#Check for updates and auto-update?
+update-check:
+  enable: true
+  auto-update: false
+
+#This options can help BIG servers(more than 200 players) to save CPU usage disabling some players and piston events, but be carefull, disabling this events can cause the admin flags "enter", "execute-comand", and messages on enter/exit messages disable. Piston event can allow players without permission to push/get block inside RPs.
+performance:
+  disable-onPlayerMoveEvent-handler: false
+  disable-PistonEvent-handler: false
