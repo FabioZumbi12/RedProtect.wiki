@@ -4,7 +4,7 @@
 # Run the server to generate the configuration, databases and language files.
 # Customize the configuration to all your needs, and use the language file to translate to your localization.
 # Use /rp reload to get changes working.
-# You can use [[http://dev.bukkit.org/bukkit-plugins/bossbarapi/|BossBarApi]] to show enter notifications on BossBar.
+# You can use http://dev.bukkit.org/bukkit-plugins/bossbarapi/ to show enter notifications on BossBar.
 
 == - Commands ==
 All commands need to be executed inside a region you want to manage.\\
