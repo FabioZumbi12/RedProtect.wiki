@@ -34,7 +34,7 @@ The permissions for this flags is garanted for all players by default.
 - **Allow-Home**:
 ** Allow non members use the command /sethome and teleport to region using /home.
 - **Allow-MagicCarpet**:
-** Allow non members to walk with MagicCarps inside a region.
+** Allow non members to walk with MagicCarpets inside a region.
 
 ***
 
