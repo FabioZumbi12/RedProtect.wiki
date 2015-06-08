@@ -28,11 +28,11 @@ The permissions for this flags is garanted for all players by default.
 - **Flow**:
 ** Deny Water and Lava flows in a region. Include protection for child regions, where flow from child region dont overlaps master regions.
 - **Fire**:
-** Deny fire spread, fire and explosions damage for all blocks in a region.\\
+** Deny fire spread, fire and explosions damage for all blocks in a region.
 - **Minecart**:
-** Allow non members to place and break Minecart/Boats on region.\\
+** Allow non members to place and break Minecart/Boats on region.
 - **Allow-Home**:
-** Allow non members use the command /sethome and teleport to region using /home.\\
+** Allow non members use the command /sethome and teleport to region using /home.
 
 ***
 
@@ -56,7 +56,7 @@ This flags can be removed using **/rp flag <flag-name> remove>**.
 - **treefarm**:
 ** Allow players to break all types of block trees and only trees.
 - **effetcs**:
-** Allow player inside this regions to have effects when enter the region. On exit clear the effect. The list of effects is [[http://minecraft.gamepedia.com/Status_effect|HERE]].
+** Allow player inside this regions to have effects when enter the region. On exit clear the effect. The list of effects is [Here!](http://minecraft.gamepedia.com/Status_effect).
 - **sign**:
 ** To be compatible with other plugins sings and deny bugs like xp sign banks. If you use CHestShop on your server, set the flag in this region to true.
 - **enter**:
