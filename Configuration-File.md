@@ -47,7 +47,7 @@
   **allow-outside: false** - _Allow chest and all containers protection outside RP regions?._  
 
 ###Blocks allowed to protect with [private] signs.
-  >allowed-blocks:
+  >**allowed-blocks:**
   - DISPENSER
   - NOTE_BLOCK
   - BED_BLOCK
@@ -75,10 +75,10 @@
 
 ###Server Protection  
 General server protection. Use "[]" to allow all in lists.  
->deny-potions: - _Deny potion types. All PotionTypes is here: [PotionTypes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html)_
+>**deny-potions:** - _Deny potion types. All PotionTypes is here: [PotionTypes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html)_
   - INVISIBILITY  
 
->deny-playerdeath-by: - _Deny player get damage by this causes. The list o DamageCauses is here: [DamageCause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html)_
+>**deny-playerdeath-by:** - _Deny player get damage by this causes. The list o DamageCauses is here: [DamageCause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html)_
   - SUFFOCATION  
 
 ###Flags  
