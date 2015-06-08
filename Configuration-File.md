@@ -74,39 +74,38 @@
   **execute-cmd: spawn {player}** - _Command to execute if players get in the roof of nether._  
 
 ###Server Protection  
-General server protection. Use "[]" to allow all in lists.
-  >deny-potions: - _Deny potion types. All PotionTypes is here: [PotionTypes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html)_  
+General server protection. Use "[]" to allow all in lists.  
+>deny-potions: - _Deny potion types. All PotionTypes is here: [PotionTypes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html)_
   - INVISIBILITY  
-  deny-playerdeath-by: - _Deny player get damage by this causes. The list o DamageCauses is here: [DamageCause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html)_  
+
+>deny-playerdeath-by: - _Deny player get damage by this causes. The list o DamageCauses is here: [DamageCause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html)_
   - SUFFOCATION  
 
+###Flags  
+This is the flag defaults configuration, feel free to edit it.  
+The flag can have either true or false default value. Users with required permission can manually toggle these in their own regions.  
+>
+  pvp: false  
+  chest: false  
+  lever: false  
+  button: false  
+  door: false  
+  spawn-monsters: true  
+  spawn-animals: true  
+  passives: false  
+  flow: true  
+  fire: false  
+  minecart: false  
+  allow-home: false  
+  allow-magiccarpet: true  
 
-#This is the flag defaults configuration, feel free to edit it.
-#The flag can have either true or false default value. Users with required permission can manually toggle these in their own regions.
-flags:
-  pvp: false
-  chest: false
-  lever: false
-  button: false
-  door: false
-  spawn-monsters: true
-  spawn-animals: true
-  passives: false
-  flow: true
-  fire: false
-  minecart: false
-  allow-home: false
 
-#This option define important option about flags.
-flags-configuration:
-  change-flag-delay:
- 
-    #Enable countdown to force players wait before change the flag state?
-    enable: true
-    #Time to wait to change the flag value.
-    seconds: 10
-    #Flags to take the delay.
-    flags:
+###Flags Configuration:
+This option defines important options about flags.
+  ># change-flag-delay:
+    **enable: true** - _Enable countdown to force players wait before change the flag state?_  
+    **seconds: 10** - _Time to wait to change the flag value._  
+    flags: - _Flags to take the delay._  
     - pvp
 
 
