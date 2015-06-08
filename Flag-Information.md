@@ -44,8 +44,9 @@ The permissions for this flags is garanted for all players by default.
 ## Admin Flags
 For players with the permission **redprotect.admin.flag.(flagname)**.  
 Players with admin permissions already have all flag permissions.  
-This flags can be removed using **/rp flag (flag-name) remove**.  
-//For enter-exit command flags you can use {player} and {region} to use region name and player name on commands.//
+
+Any of this flags can be removed using **/rp flag (flag-name) remove**.  
+_For enter-exit command flags you can use {player} and {region} to use region name and player name on commands._
 - **player-enter-command**:
 ** Execute a command as player when a player enter in a Region.
 - **player-exit-command**:
