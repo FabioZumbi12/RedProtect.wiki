@@ -1,57 +1,35 @@
 **Here's the configuration file, explained node by node:**
 
-###* Dont touch
->config-version: 5.0
+###Dont touch
+>**config-version: 5.0**
 
-###* Show debug messages
->debug-messages: false  
-**Default:** false  
-**Description:** Will show debug messages for all player actions with RedProtect.
+###Show debug messages 
+>**debug-messages: false** - _Will show debug messages for all player actions with RedProtect._  
 
-###* Database type
->file-type: yml  
-**Default:** yml  
-**Description:** Choose the database options to use. The options is 'yml' or 'mysql'
+###Database type  
+>**file-type: yml** - _Choose the database options to use. The options is 'yml' or 'mysql'_  
 
->flat-file:  
- **auto-save-interval-seconds:** 1200 - Save regions to file every this seconds.  
- **backup:** true - When save, make backup?
+>## flat-file:  
+ **auto-save-interval-seconds: 1200** - _Save regions to file every this seconds._  
+ **backup: true** - _When save, make backup?_  
 
+>## mysql:  
+  **db-name: redprotect**  
+  **user-name: root**  
+  **user-pass: redprotect**  
+  **host: localhost**  
+  **region-cache-minutes: 2** - _When a player enter in a region, this regions is loaded to cache to improve read time and lower the connections with Mysql. But is only reference. All modifications into this region is updated on database in real time. This region will be removed from cache on X minutes set in this option._  
 
-mysql:
-  db-name: redprotect
-  user-name: root
-  user-pass: redprotect
-  host: localhost
-  #When a player enter in a region, this regions is loaded to cache to improve read time and lower the connections with Mysql. But is only reference. All modifications into this region is updated on database in real time. This region will be removed from cache on X minutes set in this option.
-  region-cache-minutes: 2
-
-
-region-settings:
-  #Deny player to place hoppers and rails under protected chests.
-  anti-hopper: true
-
-  #The way that the blocks drop upon region creation. 'drop' drops items, 'remove' removes the blocks without dropping items, and 'keep' doesn't do anything.
-  drop-type: keep
-
-  #Default limit amount of max blocks a player can protect without "redprotect.unlimited" or "redprotect.limit.amount.<amount>".
-  # -1 for unlimited.
-  limit-amount: 8000
-
-  # The amount of RPs a player can claim in a world. Use -1 to unlimited.
-  claim-amount-per-world: -1
-
-  #Height the region starts at, it goes from sky to this value, so 0 would be full sky to bedrock, and 40 would be sky to half way through terrain.
-  height-start: 0
-
-  #The NAME of the block that you construct regions out of.: 'REDSTONE' or 'FENCE'
-  block-id: FENCE
-
-  #The maximum amount of 'block-id' blocks the loop will scan for create a region when claim. [Don't make this -1, it's to stop infinite loops.]
-  max-scan: 600
-
-  #Date format for register date of created regions. Choose the order of date using this 2 models: 'dd/MM/yyyy' or 'MM/dd/yyyy'
-  date-format: dd/MM/yyyy
+###Region Settings
+>region-settings:  
+  **anti-hopper: true** - _Deny player to place hoppers and rails under protected chests._  
+  **drop-type: keep** - _The way that the blocks drop upon region creation. 'drop' drops items, 'remove' removes the blocks without dropping items, and 'keep' doesn't do anything._    
+  **limit-amount: 8000** - _Default limit amount of max blocks a player can protect without "redprotect.unlimited" or "redprotect.limit.amount.<amount>". -1 for unlimited._  
+  **claim-amount-per-world: -1** - _The amount of RPs a player can claim in a world. Use -1 to unlimited._  
+  **height-start: 0** - _Height the region starts at, it goes from sky to this value, so 0 would be full sky to bedrock, and 40 would be sky to half way through terrain._  
+  **block-id: FENCE** - _The NAME of the block that you construct regions out of.: 'REDSTONE' or 'FENCE'._  
+  **max-scan: 600** - _The maximum amount of 'block-id' blocks the loop will scan for create a region when claim. [Don't make this -1, it's to stop infinite loops.]_  
+  **date-format: dd/MM/yyyy** - _Date format for register date of created regions. Choose the order of date using this 2 models: 'dd/MM/yyyy' or 'MM/dd/yyyy'_  
 
   #This is the limit of claims a player can have by worlds. Use -1 to infinite claims or the permissions "redprotect.claim.limit.<numberLimit>" or  "redprotect.claimunlimited" to specify by group/player.
   claim-amount-per-world: -1
