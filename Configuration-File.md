@@ -32,27 +32,22 @@
   **claim-amount-per-world: -1** - _This is the limit of claims a player can have by worlds. Use -1 to infinite claims or the permissions "redprotect.claim.limit.<numberLimit>" or  "redprotect.claimunlimited" to specify by group/player._  
   **record-player-visit-method: ON-LOGIN** - _The method to save player visit. You can choose if update the date for all regions at once on player login using "ON-LOGIN" or update the date by region on each player visit using "ON-REGION-ENTER"._  
 
-###World allowed to claim regions.
+###Worlds allowed to claim regions.
 >allowed-claim-worlds:
 - example_world
 - example_world_nether
 - example_world_the_end
 
 ###Wands:
-  >**adminWandID: 374** - _The ID of the selector wand._
-  **infoWandID: 339** - _The ID of the information wand._
+  >**adminWandID: 374** - _The ID of the selector wand._  
+  **infoWandID: 339** - _The ID of the information wand._  
 
+###Private:
+  >**use: true** - _Use built-in chest and container protection [private]?._  
+  **allow-outside: false** - _Allow chest and all containers protection outside RP regions?._  
 
-private:
-  #Use built-in chest and container protection [private]?.
-  use: true
-
-  #Allow chest and all containers protection outside RP regions?.
-  allow-outside: false
-
-
-  #Blocks allowed to protect with [private] signs.
-  allowed-blocks:
+###Blocks allowed to protect with [private] signs.
+  >allowed-blocks:
   - DISPENSER
   - NOTE_BLOCK
   - BED_BLOCK
@@ -69,17 +64,10 @@ private:
   - HOPPER
   - DROPPER
 
-
-notify:
-  #Use enter notifications for regions?
-  region-enter: true
-
-  #If true for enter regions notifications, use chat, bossbar or tilte to show notifications? Options: 'TITLE', 'BOSSBAR' or 'CHAT'. (Need BossbarAPI, or will be show on chat) (Struct)
-#If using BossbarAPI, there's a limitation of 64 characters, then if a region have too many players as owner, can show only a part os players.
-  region-enter-mode: BOSSBAR
-
-  #If true for enter regions notifications, use chat, bossbar or title to show welcome messages? Options: 'TITLE', 'BOSSBAR' or 'CHAT'. (Need BossbarAPI, or will be show on chat)
-  welcome-mode: BOSSBAR
+###Notify:
+  >**region-enter: true** - _Use enter notifications for regions?_  
+  **region-enter-mode: BOSSBAR** _- If true for enter regions notifications, use chat or bossbar to show notifications? Options: 'BOSSBAR' or 'CHAT'. (Need BossbarAPI, or will be show on chat). If using BossbarAPI, there's a limitation of 64 characters, then if a region have too many players as owner, can show only a part os players._  
+  **welcome-mode: BOSSBAR** - _If true for enter regions notifications, use chat, bossbar or title to show welcome messages? Options: 'TITLE', 'BOSSBAR' or 'CHAT'. (Need BossbarAPI, or will be show on chat)_  
 
 
 #Protect nether roof against players walk or build. If you want to disable, set "maxYsize" value to > 256. "execute-cmd" is a command to execute if players get in the roof of nether.
