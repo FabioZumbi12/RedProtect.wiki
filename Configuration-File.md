@@ -64,25 +64,21 @@
   - HOPPER
   - DROPPER
 
-###Notify:
+###Notify
   >**region-enter: true** - _Use enter notifications for regions?_  
   **region-enter-mode: BOSSBAR** _- If true for enter regions notifications, use chat or bossbar to show notifications? Options: 'BOSSBAR' or 'CHAT'. (Need BossbarAPI, or will be show on chat). If using BossbarAPI, there's a limitation of 64 characters, then if a region have too many players as owner, can show only a part os players._  
   **welcome-mode: BOSSBAR** - _If true for enter regions notifications, use chat, bossbar or title to show welcome messages? Options: 'TITLE', 'BOSSBAR' or 'CHAT'. (Need BossbarAPI, or will be show on chat)_  
 
+###Nether Protection
+  >**maxYsize: 128** - _Protect nether roof against players walk or build. If you want to disable, set "maxYsize" value to > 256._  
+  **execute-cmd: spawn {player}** - _Command to execute if players get in the roof of nether._  
 
-#Protect nether roof against players walk or build. If you want to disable, set "maxYsize" value to > 256. "execute-cmd" is a command to execute if players get in the roof of nether.
-netherProtection:
-  maxYsize: 128
-  execute-cmd: spawn {player}
-
-#General server protection. Use "[]" to allow all in lists.
-server-protection:
-  #Deny potion types. All PotionTypes is here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html
-  deny-potions:
-  - INVISIBILITY
-  #Deny player get damage by this causes. The list o DamageCauses is here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html
-  deny-playerdeath-by:
-  - SUFFOCATION
+###Server Protection  
+General server protection. Use "[]" to allow all in lists.
+  >deny-potions: - _Deny potion types. All PotionTypes is here: [PotionTypes](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html)_  
+  - INVISIBILITY  
+  deny-playerdeath-by: - _Deny player get damage by this causes. The list o DamageCauses is here: [DamageCause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html)_  
+  - SUFFOCATION  
 
 
 #This is the flag defaults configuration, feel free to edit it.
