@@ -1,88 +1,88 @@
-==RedProtect Flags==
-==<<color blue>>Normal Player Flags<</color>>==
+RedProtect Flags
+==Normal Player Flags==
 All normal player flags are boolean and dont need a value, but can be used true or false. You can find the default flags for new regions on configuration file.\\
 Your players can use a visual gui to change and see easly flag management, and see a extended description for each flag:\\
 {{http://i.gyazo.com/799f7170707b843ad60fd8d8af7a0010.png|RedProtect Gui}}\\
 To use this gui the command is **/rp panel** and work only inside region. The player have the permissions to use this command by default but if you need, you can deny the permission **redprotect.own.panel** to deny the visual gui usage.\\
 
 The permissions for this flags is garanted for all players by default.
-# **<<color blue>>PvP<</color>>**:
+# **PvP**:
 ** Deny damage from other players inside regions, including damage from bows and fishing rods. \\
 //This flag can be removed as Admin Flag, to allow other plugins define the pvp in regions, like PvP Diff Timer.//\\
-# **<<color blue>>Chest<</color>>**:
+# **Chest**:
 ** Deny access to chests for non members of a region. Includes protection for all containers.
-# **<<color blue>>Lever<</color>>**:
+# **Lever**:
 ** Deny use of levers for non members of a region.
-# **<<color blue>>Button<</color>>**:
+# **Button**:
 ** Deny use of Wood and Stone Buttons for non members of a region.
-# **<<color blue>>Door<</color>>**:
+# **Door**:
 ** Deny open/close all doors in a region for non members of a region. Include trapdoors and all fences gates types.
-# **<<color blue>>Spawn-Monsters<</color>>**:
+# **Spawn-Monsters**:
 ** Deny Monsters spawning in a protected region. Include Monsters Spawners.
-# **<<color blue>>Spawn-Animals<</color>>**:
+# **Spawn-Animals**:
 ** Deny anima spawning in a protected region. Include Animals Spawners.
-# **<<color blue>>Passive<</color>>**:
+# **Passive**:
 ** Deny interact, damage or mount on passive mobs in a region from non members.
-# **<<color blue>>Flow<</color>>**:
+# **Flow**:
 ** Deny Water and Lava flows in a region. Include protection for child regions, where flow from child region dont overlaps master regions.
-# **<<color blue>>Fire<</color>>**:
+# **Fire**:
 ** Deny fire spread, fire and explosions damage for all blocks in a region.\\
-# **<<color blue>>Minecart<</color>>**:
+# **Minecart**:
 ** Allow non members to place and break Minecart/Boats on region.\\
-# **<<color blue>>Allow-Home<</color>>**:
+# **Allow-Home**:
 ** Allow non members use the command /sethome and teleport to region using /home.\\
 
-==<<color red>>Admin Flags<</color>>==
+==Admin Flags==
 For players with the permission **redprotect.admin.flag.<flagname>**.\\
 Players with admin permissions already have all flag permissions.\\
 This flags can be removed using **/rp flag <flag-name> remove>**.\\
 //For enter-exit command flags you can use {player} and {region} to use region name and player name on commands.//\\
-# **<<color red>>player-enter-command<</color>>**:
+# **player-enter-command**:
 ** Execute a command as player when a player enter in a Region.
-# **<<color red>>player-exit-command<</color>>**:
+# **player-exit-command**:
 ** Execute a command as player when a player exit a Region.
-# **<<color red>>server-enter-command<</color>>**:
+# **server-enter-command**:
 ** Execute a command as console when a player enter in a Region.
-# **<<color red>>server-exit-command<</color>>**:
+# **server-exit-command**:
 ** Execute a command as console when a player exit a Region.
-# **<<color red>>invincible<</color>>**:
+# **invincible**:
 ** Allow players, mobs and villagers to be invincibles on Region.
-# **<<color red>>minefarm<</color>>**:
+# **minefarm**:
 ** Allow players to break all types of blocks ores and only ores.
-# **<<color red>>treefarm<</color>>**:
+# **treefarm**:
 ** Allow players to break all types of block trees and only trees.
-# **<<color red>>effetcs<</color>>**:
+# **effetcs**:
 ** Allow player inside this regions to have effects when enter the region. On exit clear the effect. The list of effects is [[http://minecraft.gamepedia.com/Status_effect|HERE]].
-# **<<color red>>sign<</color>>**:
+# **sign**:
 ** To be compatible with other plugins sings and deny bugs like xp sign banks. If you use CHestShop on your server, set the flag in this region to true.
-# **<<color red>>enter<</color>>**:
+# **enter**:
 ** Allow/Deny non members to enter in a region. Players with permission "**redprotect.region-enter.<regionName>**" can enter in this region without member or owner state.
-# **<<color red>>enderpearl<</color>>**:
+# **enderpearl**:
 ** Allow/Deny player to use enderpearls in a region.
-# **<<color red>>mcmmo<</color>>**:
+# **mcmmo**:
 ** Allow/Deny leveling and skill abillity usage in a region.
 
-==<<color green>>Global Flags<</color>>==
+==Global Flags==
 Global flags is only active if theres no regions on player location. This flags is located on file "**globalflags.yml" in plugins/RedProtect folder and can chenged only by this file, then use **/rp reload** after changes.
-# **<<color green>>build<</color>>**:
+# **build**:
 ** Allow player to build in this world;
-# **<<color green>>pvp<</color>>**:
+# **pvp**:
 ** Allow pvp in this world;
-# **<<color green>>entity-block-damage<</color>>**:
+# **entity-block-damage**:
 ** Deny explosive entities to damage blocks in this world;
-# **<<color green>>explosion-block-damage<</color>>**:
+# **explosion-block-damage**:
 ** Deny tnt to damage blocks in this world;
-# **<<color green>>fire-block-damage<</color>>**:
+# **fire-block-damage**:
 ** Deny fire damage blocks in this world;
-# **<<color green>>fire-spread<</color>>**:
+# **fire-spread**:
 ** Deny fire spread in this world;
-# **<<color green>>player-hurt-monsters<</color>>**:
+# **player-hurt-monsters**:
 ** Deny player to hurt monsters in this world;
-# **<<color green>>player-hurt-passives<</color>>**:
+# **player-hurt-passives**:
 ** Deny player to hurt animals in this world;
-# **<<color green>>spawn-monsters<</color>>**:
+# **spawn-monsters**:
 ** Deny spawn of monsters in this world;
-# **<<color green>>spawn-animals<</color>>**:
+# **spawn-animals**:
 ** Deny spawn of animals in this world;
-# **<<color green>>remove-entities-not-allowed-to-spawn<</color>>**:
+# **remove-entities-not-allowed-to-spawn**:
 ** Remove entities on chunk load if the flag spawn-animals/monsters is true. *Remove only where no regions claimed;
