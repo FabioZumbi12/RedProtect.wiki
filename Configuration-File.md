@@ -1,21 +1,21 @@
 **Here's the configuration file, explained node by node:**
 
-#Dont touch
-config-version: 5.0
+###* Dont touch
+>config-version: 5.0
 
-###Show debug messages?
->debug-messages: false
-**default: false**
-Will show debug messages for all player actions with RedProtect.
+###* Show debug messages
+>debug-messages: false  
+**Default:** false  
+**Description:** Will show debug messages for all player actions with RedProtect.
 
-###Database type. Options: 'yml' or 'mysql'
-file-type: yml
+###* Database type
+>file-type: yml  
+**Default:** yml  
+**Description:** Choose the database options to use. The options is 'yml' or 'mysql'
 
-flat-file:
-  #Save regions to file every this seconds.
-  auto-save-interval-seconds: 1200
-  #When save, make backup?
-  backup: true
+>flat-file:  
+ **auto-save-interval-seconds:** 1200 - Save regions to file every this seconds.  
+ **backup:** true - When save, make backup?
 
 
 mysql:
