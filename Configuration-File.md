@@ -100,28 +100,33 @@ The flag can have either true or false default value. Users with required permis
   allow-magiccarpet: true  
 
 
-###Flags Configuration:
-This option defines important options about flags.
-  ># change-flag-delay:
-    **enable: true** - _Enable countdown to force players wait before change the flag state?_  
-    **seconds: 10** - _Time to wait to change the flag value._  
-    flags: - _Flags to take the delay._  
-    - pvp
+###Flags Configuration
+This option defines important options about flags.  
+>## change-flag-delay:  
+  **enable: true** - _Enable countdown to force players wait before change the flag state?_  
+  **seconds: 10** - _Time to wait to change the flag value._  
+  flags: - _Flags to take the delay._  
+  - pvp
 
 
-#This system wil delete any region with date > "remove-oldest" days option and will ignore regions for listed players on option "ignore-regions-from-players". This action has no undo, then make shure you put the correct days in this option to avoid premature deletion of regions.
-purge:
-  enabled: false
-  remove-oldest: 90
-  ignore-regions-from-players:
+###Purge
+This system wil delete any region with date > "remove-oldest" in days option and will ignore regions for listed players on option "ignore-regions-from-players". This action has no undo, then make shure you put the correct days in this option to avoid premature deletion of regions.
+  >**enabled: false**  
+  **remove-oldest: 90**  
+  **ignore-regions-from-players:**  
 
+###Sell
+Like as purge, instead to delete, the system will put to sell all regions with date > "sell-oldest" in days and will ignore regions from players on option "ignore-regions-from-players". (beta)
+  >**enabled: true**  
+  **sell-oldest: 90**  
+  **ignore-regions-from-players:**  
 
-#Check for updates and auto-update?
-update-check:
-  enable: true
-  auto-update: false
+###Update Check:
+Check for updates and auto-update?
+  >**enable: true**  
+  **auto-update: false**  
 
-#This options can help BIG servers(more than 200 players) to save CPU usage disabling some players and piston events, but be carefull, disabling this events can cause the admin flags "enter", "execute-comand", and messages on enter/exit messages disable. Piston event can allow players without permission to push/get block inside RPs.
-performance:
-  disable-onPlayerMoveEvent-handler: false
-  disable-PistonEvent-handler: false
+###Performance
+This options can help BIG servers(more than 200 players) to save CPU usage disabling some players and piston events, but be carefull, disabling this events can cause the admin flags "enter", "execute-comand", and messages on enter/exit messages disable. Piston event can allow players without permission to push/get block inside RPs.
+  >**disable-onPlayerMoveEvent-handler: false**  
+  **disable-PistonEvent-handler: false**  
