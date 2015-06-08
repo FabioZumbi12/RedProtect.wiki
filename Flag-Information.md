@@ -37,9 +37,9 @@ The permissions for this flags is garanted for all players by default.
 ***
 
 ## Admin Flags
-For players with the permission **redprotect.admin.flag.<flagname>**.  
+For players with the permission **redprotect.admin.flag.(flagname)**.  
 Players with admin permissions already have all flag permissions.  
-This flags can be removed using **/rp flag <flag-name> remove>**.  
+This flags can be removed using **/rp flag (flag-name) remove**.  
 //For enter-exit command flags you can use {player} and {region} to use region name and player name on commands.//
 - **player-enter-command**:
 ** Execute a command as player when a player enter in a Region.
@@ -69,7 +69,7 @@ This flags can be removed using **/rp flag <flag-name> remove>**.
 ***
 
 ## Global Flags
-Global flags is only active if theres no regions on player location. This flags is located on file "**globalflags.yml" in plugins/RedProtect folder and can chenged only by this file, then use **/rp reload** after changes.  
+Global flags is only active if theres no regions on player location. This flags is located on file "**globalflags.yml**" in plugins/RedProtect folder and can chenged only by this file, then use **/rp reload** after changes.  
 - **build**:
 ** Allow player to build in this world;
 - **pvp**:
