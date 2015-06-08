@@ -56,7 +56,7 @@ This flags can be removed using **/rp flag <flag-name> remove>**.
 - **treefarm**:
 ** Allow players to break all types of block trees and only trees.
 - **effetcs**:
-** Allow player inside this regions to have effects when enter the region. On exit clear the effect. The list of effects is [Here!](http://minecraft.gamepedia.com/Status_effect).
+** Allow player inside this regions to have effects when enter the region. On exit clear the effect. The list of effects is [Here!](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html).
 - **sign**:
 ** To be compatible with other plugins sings and deny bugs like xp sign banks. If you use CHestShop on your server, set the flag in this region to true.
 - **enter**:
