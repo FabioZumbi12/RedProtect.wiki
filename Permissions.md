@@ -2,7 +2,7 @@ This is the nodes from "plugin.yml" inside RedProtect.jar.
 
 Using permissions groups you dont need to give single permissions.
 
-  >redprotect.*:
+  redprotect.*:
     description: "All redprotect commands."
     default: op
     children:
