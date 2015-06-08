@@ -1,4 +1,3 @@
-== How to Use RedProtect World ==
 == - Installation ==
 
 # Download and copy the RedProtect.jar to your plugins folder.
@@ -31,6 +30,7 @@ All commands need to be executed inside a region you want to manage.\\
 |/rp define <regionName>||Create new region with SelectionWand|redprotect.admin|
 |/rp redefine <regionName>||Redefine the area of a region with SelectionWand|redprotect.admin|
 |/rp flag <FlagName> remove|**fl**|Remove an admin flag|redprotect.admin|
+|/rp value||Get the value of this region based on block values|redprotect.admin|
 |/rp tp <regionName> [World]||Teleport to region|redprotect.admin|
 |/rp list <player>|**ls**|To see player regions|redprotect.admin|
 |/rp copyflag <regionNameFrom> <regionNameTo>||To copy all flags from a region to other in same world|redprotect.admin|
