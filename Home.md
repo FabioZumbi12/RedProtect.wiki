@@ -1,1 +1,9 @@
-Welcome to the RedProtect wiki!
+# Welcome to the RedProtect wiki for Bukkit/Spigot from 1.7.x to 1.8.x!
+
+Here you can learn how to configure RedProtect to get the maximum RPG experience you can give with your server for your players.
+
+You can download the latest versions of RedProtect on [Official BukkitDev page!](http://dev.bukkit.org/bukkit-plugins/region-protect-plus/)
+
+See the index below to get specific help about commands, permissions and more:
+
+
