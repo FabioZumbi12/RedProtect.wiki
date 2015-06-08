@@ -4,11 +4,11 @@
 # Run the server to generate the configuration, databases and language files.
 # Customize the configuration to all your needs, and use the language file to translate to your localization.
 # Use /rp reload to get changes working.
-# You can use [[http://dev.bukkit.org/bukkit-plugins/bossbarapi/|BossbarAPI]] to show enter notifications on BossBar.
+# You can use [[http://dev.bukkit.org/bukkit-plugins/bossbarapi/|BossBarApi]] to show enter notifications on BossBar.
 
 == - Commands ==
 All commands need to be executed inside a region you want to manage.\\
-//Tip: <> = needed | [] = optional | <<color red>>Only from console<</color>>
+//Tip: <> = needed | [] = optional | Only from console
 
 
 |=Command|=Alias|=Description|=Permission|
@@ -40,7 +40,7 @@ All commands need to be executed inside a region you want to manage.\\
 |/rp save-all||To force save all new regions to database|redprotect.admin|
 |/rp ymlToMysql||Transfer all data from yml to Mysql database|<<color red>>Only from console<</color>>|
 
-<<color red>>WARNING - Using convertions tool will write/erase all data where database is transfered TO! <</color>>
+WARNING - Using convertions tool will write/erase all data where database is transfered TO! 
 
 == - How to protect a region ==
 
