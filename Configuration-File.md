@@ -33,7 +33,7 @@
   **record-player-visit-method: ON-LOGIN** - _The method to save player visit. You can choose if update the date for all regions at once on player login using "ON-LOGIN" or update the date by region on each player visit using "ON-REGION-ENTER"._  
 
 ###Worlds allowed to claim regions.
->allowed-claim-worlds:
+>**allowed-claim-worlds:**
 - example_world
 - example_world_nether
 - example_world_the_end
@@ -85,19 +85,19 @@ General server protection. Use "[]" to allow all in lists.
 This is the flag defaults configuration, feel free to edit it.  
 The flag can have either true or false default value. Users with required permission can manually toggle these in their own regions.  
 >
-  pvp: false  
-  chest: false  
-  lever: false  
-  button: false  
-  door: false  
-  spawn-monsters: true  
-  spawn-animals: true  
-  passives: false  
-  flow: true  
-  fire: false  
-  minecart: false  
-  allow-home: false  
-  allow-magiccarpet: true  
+  **pvp: false**  
+  **chest: false**  
+  **lever: false**  
+  **button: false**  
+  **door: false**  
+  **spawn-monsters: true**  
+  **spawn-animals: true**  
+  **passives: false**  
+  **flow: true**  
+  **fire: false**  
+  **minecart: false**  
+  **allow-home: false**  
+  **allow-magiccarpet: true**  
 
 
 ###Flags Configuration
@@ -105,7 +105,7 @@ This option defines important options about flags.
 >## change-flag-delay:  
   **enable: true** - _Enable countdown to force players wait before change the flag state?_  
   **seconds: 10** - _Time to wait to change the flag value._  
-  flags: - _Flags to take the delay._  
+  **flags:** - _Flags to take the delay._  
   - pvp
 
 
