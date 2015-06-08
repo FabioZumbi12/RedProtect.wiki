@@ -31,6 +31,6 @@ All player commands need to be executed inside a region you want to manage and o
 |/rp reload||Reload all configs and language file|redprotect.admin|
 |/rp save-all||To force save all new regions to database|redprotect.admin|
 |/rp load-all||To force load all regions from database|redprotect.admin|
-|/rp ymlToMysql||Transfer all data from yml to Mysql database|<<color red>>Only from console<</color>>|
+|/rp ymlToMysql||Transfer all data from yml to Mysql database|Only from console|
 
 WARNING - Using convertions tool will write/erase all data where database is transfered TO! 
