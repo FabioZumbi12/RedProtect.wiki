@@ -1,7 +1,9 @@
 This is the nodes from "plugin.yml" inside RedProtect.jar.
 
-Using permissions groups you dont need to give single permissions.
-The permissions **redprotect.user** and **redprotect.flag.all** are given by default for all players.
+- Using permissions groups you dont need to give single permissions.
+- The permissions **redprotect.user** and **redprotect.flag.all** are given by default for all players.
+- The permission **redprotect.flag.special** allow access to all admin flags.
+- The permission **redprotect.* ** is already given to all OPs by default.
 
   redprotect.*:
     description: "All redprotect commands."
