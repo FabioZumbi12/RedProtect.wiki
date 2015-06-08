@@ -1,3 +1,4 @@
+![redprotect-logo](http://dev.bukkit.org/thumbman/images/82/252/100x100/red-protect-plus.png.-m1.png) 
 # Welcome to the RedProtect wiki for Bukkit/Spigot from 1.7.x to 1.8.x!
 
 Here you can learn how to configure RedProtect to get the maximum RPG experience you can give with your server for your players.
