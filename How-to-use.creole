@@ -1,0 +1,84 @@
+== How to Use RedProtect World ==
+== - Installation ==
+
+# Download and copy the RedProtect.jar to your plugins folder.
+# Run the server to generate the configuration, databases and language files.
+# Customize the configuration to all your needs, and use the language file to translate to your localization.
+# Use /rp reload to get changes working.
+# You can use [[http://dev.bukkit.org/bukkit-plugins/bossbarapi/|BossbarAPI]] to show enter notifications on BossBar.
+
+== - Commands ==
+All commands need to be executed inside a region you want to manage.\\
+//Tip: <> = needed | [] = optional | <<color red>>Only from console<</color>>
+
+
+|=Command|=Alias|=Description|=Permission|
+|/rp tutorial|**tut**|To show a tutorial on how to protect a region|redprotect.user|
+|/rp info|**i**|To see all info about your region(for Owners)|redprotect.user|
+|/rp list|**ls**|To see all your regions|redprotect.user|
+|/rp delete|**del**|To delete your region|redprotect.user|
+|/rp rename|**rn**|To rename your region|redprotect.user|
+|/rp addmember <player>|**am**|To add a member in a region|redprotect.user|
+|/rp addowner <player>|**ao**|To promote a member as owner|redprotect.user|
+|/rp removeowner <player>|**ro**|To demote an owner to member|redprotect.user|
+|/rp removemember <player>|**rm**|To remove a player from region|redprotect.user|
+|/rp priority <priority>|**prior**|Set the priority for child regions|redprotect.user|
+|/rp  flag info|**fl**|To see the actual flags on your region|redprotect.user|
+|/rp flag <FlagName>|**fl**|Change a flag state|redprotect.user|
+|/rp welcome <message,off>|**wel**|Set welcome message of region|redprotect.user|
+|/rp near|**nr**|To see all regions near 40 blocks|redprotect.user|
+|/rp wand||Get Magic Wand tool|redprotect.admin|
+|/rp define <regionName>||Create new region with SelectionWand|redprotect.admin|
+|/rp redefine <regionName>||Redefine the area of a region with SelectionWand|redprotect.admin|
+|/rp flag <FlagName> remove|**fl**|Remove an admin flag|redprotect.admin|
+|/rp tp <regionName> [World]||Teleport to region|redprotect.admin|
+|/rp list <player>|**ls**|To see player regions|redprotect.admin|
+|/rp copyflag <regionNameFrom> <regionNameTo>||To copy all flags from a region to other in same world|redprotect.admin|
+|/rp setconfig list||See all changeable configurations sections|redprotect.admin|
+|/rp setconfig <configSection> <value>||Change a specified config value|redprotect.admin|
+|/rp reload||Reload all configs and language file|redprotect.admin|
+|/rp save-all||To force save all new regions to database|redprotect.admin|
+|/rp ymlToMysql||Transfer all data from yml to Mysql database|<<color red>>Only from console<</color>>|
+
+<<color red>>WARNING - Using convertions tool will write/erase all data where database is transfered TO! <</color>>
+
+== - How to protect a region ==
+
+**Normal Players:**
+# Surround your house, farm or region with fences or redstone dust (see configuration).
+# Put a sign next or attached to the block you used to surround your region, and write **[rp]** on first line.
+# Leave the second line blank or give a name for your region.
+# Use the 3 and 4 lines to add friends as owners on your region, or leave blank if you want to add after.
+# Create more regions inside another region to create a village, or a city, then give owner for other player in this regions.
+
+**Option for Admins:**
+# Use the command **/rp wand**;
+# With wand tool, choose one corner with right click, and the oposite corner with left click, making a region;
+# Use the command /rp define <NemoOfRegion> to define a region with you as owner;
+
+===== Optional steps: =====
+If you add more players in your region, you can make your chests private.\\
+# Put a sing on your chest and write **[private]** on first line.
+# Leave the second line blank and add more players to acces that chest using the 3 and 4 lines.
+
+== - Priority System ==
+
+The priority system its easy to use:
+* When you create a region, the priority is automatic assigned.
+* If you is creating a region inside other (child region), your new region will get positive priority.
+** Positive PRIORITY will give the player all effects from this child region, ignoring all flags from main region.
+* If you is creating a region surrounding other your region (base region or main), youe new region will get negative priority. 
+** Negative PIORITY will leave the effect flags to the child regions, and if the player isnt under child region, will get the effects from main region.
+* If you give owner to a player in a child region, and you is an owner on main region, this player cannot remove you as owner from that child region. This is for security, or if that player dont enter anymore on server.
+
+== - Redprotect Tips==
+
+* Any new child regions created inside or outher one, will be assisgned with high priority (if 0, new region will be 1, if 30, will be 31). 
+* If you allow protection of chests outside regions, players with name on sign still can open this chest as member or not of the region, in case the chest is inside a region.
+* If you dont use BossbarAPI, the enter messages will show on chat, ignoring the configuration BOSSBAR.
+* If a player turn false the flag "mobs", all spawners will not spawn any mobs too (monster spawners).
+* The flag "pvp" on false deny any damage or hit from fishing hod too. The same with flag "passives" for your passives mobs.
+* To interact with armor stands and item frames, the player need to be a member or owner.
+* Using "Anti-Hopper" protection will deny player without name on sign to break block under chests, dont allowing hoppers and rails to be placed.
+* Some actions can only be executed by the owners of region, like procriation of animlas, delete, and rename.
+* The sign of a private chest can only be broke only by the owner, with name on second line.
