@@ -5,6 +5,8 @@ Your players can use a visual gui to change and see easly flag management, and s
 
 To use this gui the command is **/rp panel** and work only inside region. The player have the permissions to use this command by default but if you need, you can deny the permission **redprotect.own.panel** to deny the visual gui usage.
 
+***
+
 The permissions for this flags is garanted for all players by default.  
 - **PvP**:
 ** Deny damage from other players inside regions, including damage from bows and fishing rods.
@@ -32,57 +34,61 @@ The permissions for this flags is garanted for all players by default.
 - **Allow-Home**:
 ** Allow non members use the command /sethome and teleport to region using /home.\\
 
-==Admin Flags==
-For players with the permission **redprotect.admin.flag.<flagname>**.\\
-Players with admin permissions already have all flag permissions.\\
-This flags can be removed using **/rp flag <flag-name> remove>**.\\
-//For enter-exit command flags you can use {player} and {region} to use region name and player name on commands.//\\
-# **player-enter-command**:
+***
+
+## Admin Flags
+For players with the permission **redprotect.admin.flag.<flagname>**.  
+Players with admin permissions already have all flag permissions.  
+This flags can be removed using **/rp flag <flag-name> remove>**.  
+//For enter-exit command flags you can use {player} and {region} to use region name and player name on commands.//
+- **player-enter-command**:
 ** Execute a command as player when a player enter in a Region.
-# **player-exit-command**:
+- **player-exit-command**:
 ** Execute a command as player when a player exit a Region.
-# **server-enter-command**:
+- **server-enter-command**:
 ** Execute a command as console when a player enter in a Region.
-# **server-exit-command**:
+- **server-exit-command**:
 ** Execute a command as console when a player exit a Region.
-# **invincible**:
+- **invincible**:
 ** Allow players, mobs and villagers to be invincibles on Region.
-# **minefarm**:
+- **minefarm**:
 ** Allow players to break all types of blocks ores and only ores.
-# **treefarm**:
+- **treefarm**:
 ** Allow players to break all types of block trees and only trees.
-# **effetcs**:
+- **effetcs**:
 ** Allow player inside this regions to have effects when enter the region. On exit clear the effect. The list of effects is [[http://minecraft.gamepedia.com/Status_effect|HERE]].
-# **sign**:
+- **sign**:
 ** To be compatible with other plugins sings and deny bugs like xp sign banks. If you use CHestShop on your server, set the flag in this region to true.
-# **enter**:
-** Allow/Deny non members to enter in a region. Players with permission "**redprotect.region-enter.<regionName>**" can enter in this region without member or owner state.
-# **enderpearl**:
+- **enter**:
+** Allow/Deny non members to enter in a region. Players with permission "**redprotect.region-enter.(regionName)**" can enter in this region without member or owner state.
+- **enderpearl**:
 ** Allow/Deny player to use enderpearls in a region.
-# **mcmmo**:
+- **mcmmo**:
 ** Allow/Deny leveling and skill abillity usage in a region.
 
-==Global Flags==
-Global flags is only active if theres no regions on player location. This flags is located on file "**globalflags.yml" in plugins/RedProtect folder and can chenged only by this file, then use **/rp reload** after changes.
-# **build**:
+***
+
+## Global Flags
+Global flags is only active if theres no regions on player location. This flags is located on file "**globalflags.yml" in plugins/RedProtect folder and can chenged only by this file, then use **/rp reload** after changes.  
+- **build**:
 ** Allow player to build in this world;
-# **pvp**:
+- **pvp**:
 ** Allow pvp in this world;
-# **entity-block-damage**:
+- **entity-block-damage**:
 ** Deny explosive entities to damage blocks in this world;
-# **explosion-block-damage**:
+- **explosion-block-damage**:
 ** Deny tnt to damage blocks in this world;
-# **fire-block-damage**:
+- **fire-block-damage**:
 ** Deny fire damage blocks in this world;
-# **fire-spread**:
+- **fire-spread**:
 ** Deny fire spread in this world;
-# **player-hurt-monsters**:
+- **player-hurt-monsters**:
 ** Deny player to hurt monsters in this world;
-# **player-hurt-passives**:
+- **player-hurt-passives**:
 ** Deny player to hurt animals in this world;
-# **spawn-monsters**:
+- **spawn-monsters**:
 ** Deny spawn of monsters in this world;
-# **spawn-animals**:
+- **spawn-animals**:
 ** Deny spawn of animals in this world;
-# **remove-entities-not-allowed-to-spawn**:
+- **remove-entities-not-allowed-to-spawn**:
 ** Remove entities on chunk load if the flag spawn-animals/monsters is true. *Remove only where no regions claimed;
