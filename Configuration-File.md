@@ -20,9 +20,8 @@
   **host: localhost**  
   **region-cache-minutes: 2** - _When a player enter in a region, this regions is loaded to cache to improve read time and lower the connections with Mysql. But is only reference. All modifications into this region is updated on database in real time. This region will be removed from cache on X minutes set in this option._  
 
-###Region Settings
->region-settings:  
-  **anti-hopper: true** - _Deny player to place hoppers and rails under protected chests._  
+###Region Settings 
+  >**anti-hopper: true** - _Deny player to place hoppers and rails under protected chests._  
   **drop-type: keep** - _The way that the blocks drop upon region creation. 'drop' drops items, 'remove' removes the blocks without dropping items, and 'keep' doesn't do anything._    
   **limit-amount: 8000** - _Default limit amount of max blocks a player can protect without "redprotect.unlimited" or "redprotect.limit.amount.<amount>". -1 for unlimited._  
   **claim-amount-per-world: -1** - _The amount of RPs a player can claim in a world. Use -1 to unlimited._  
@@ -30,25 +29,18 @@
   **block-id: FENCE** - _The NAME of the block that you construct regions out of.: 'REDSTONE' or 'FENCE'._  
   **max-scan: 600** - _The maximum amount of 'block-id' blocks the loop will scan for create a region when claim. [Don't make this -1, it's to stop infinite loops.]_  
   **date-format: dd/MM/yyyy** - _Date format for register date of created regions. Choose the order of date using this 2 models: 'dd/MM/yyyy' or 'MM/dd/yyyy'_  
+  **claim-amount-per-world: -1** - _This is the limit of claims a player can have by worlds. Use -1 to infinite claims or the permissions "redprotect.claim.limit.<numberLimit>" or  "redprotect.claimunlimited" to specify by group/player._  
+  **record-player-visit-method: ON-LOGIN** - _The method to save player visit. You can choose if update the date for all regions at once on player login using "ON-LOGIN" or update the date by region on each player visit using "ON-REGION-ENTER"._  
 
-  #This is the limit of claims a player can have by worlds. Use -1 to infinite claims or the permissions "redprotect.claim.limit.<numberLimit>" or  "redprotect.claimunlimited" to specify by group/player.
-  claim-amount-per-world: -1
-
-  #The method to save player visit. You can choose if update the date for all regions at once on player login using "ON-LOGIN" or update the date by region on each player visit using "ON-REGION-ENTER".
-  record-player-visit-method: ON-LOGIN
-
-
-# World allowed to claim regions.
-allowed-claim-worlds:
+###World allowed to claim regions.
+>allowed-claim-worlds:
 - example_world
+- example_world_nether
+- example_world_the_end
 
-
-wands:
-  #The ID of the selector wand.
-  adminWandID: 374
-
-  #The ID of the information wand.
-  infoWandID: 339
+###Wands:
+  >**adminWandID: 374** - _The ID of the selector wand._
+  **infoWandID: 339** - _The ID of the information wand._
 
 
 private:
