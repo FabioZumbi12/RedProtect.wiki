@@ -6,42 +6,6 @@
 # Use /rp reload to get changes working.
 # You can use http://dev.bukkit.org/bukkit-plugins/bossbarapi/ to show enter notifications on BossBar.
 
-== - Commands ==
-All commands need to be executed inside a region you want to manage.\\
-//Tip: <> = needed | [] = optional | Only from console
-
-
-|=Command|=Alias|=Description|=Permission|
-|/rp tutorial|**tut**|To show a tutorial on how to protect a region|redprotect.user|
-|/rp info|**i**|To see all info about your region(for Owners)|redprotect.user|
-|/rp list|**ls**|To see all your regions|redprotect.user|
-|/rp delete|**del**|To delete your region|redprotect.user|
-|/rp rename|**rn**|To rename your region|redprotect.user|
-|/rp addmember <player>|**am**|To add a member in a region|redprotect.user|
-|/rp addowner <player>|**ao**|To promote a member as owner|redprotect.user|
-|/rp removeowner <player>|**ro**|To demote an owner to member|redprotect.user|
-|/rp removemember <player>|**rm**|To remove a player from region|redprotect.user|
-|/rp priority <priority>|**prior**|Set the priority for child regions|redprotect.user|
-|/rp  flag info|**fl**|To see the actual flags on your region|redprotect.user|
-|/rp flag <FlagName>|**fl**|Change a flag state|redprotect.user|
-|/rp welcome <message,off>|**wel**|Set welcome message of region|redprotect.user|
-|/rp near|**nr**|To see all regions near 40 blocks|redprotect.user|
-|/rp wand||Get Magic Wand tool|redprotect.admin|
-|/rp define <regionName>||Create new region with SelectionWand|redprotect.admin|
-|/rp redefine <regionName>||Redefine the area of a region with SelectionWand|redprotect.admin|
-|/rp flag <FlagName> remove|**fl**|Remove an admin flag|redprotect.admin|
-|/rp value||Get the value of this region based on block values|redprotect.admin|
-|/rp tp <regionName> [World]||Teleport to region|redprotect.admin|
-|/rp list <player>|**ls**|To see player regions|redprotect.admin|
-|/rp copyflag <regionNameFrom> <regionNameTo>||To copy all flags from a region to other in same world|redprotect.admin|
-|/rp setconfig list||See all changeable configurations sections|redprotect.admin|
-|/rp setconfig <configSection> <value>||Change a specified config value|redprotect.admin|
-|/rp reload||Reload all configs and language file|redprotect.admin|
-|/rp save-all||To force save all new regions to database|redprotect.admin|
-|/rp ymlToMysql||Transfer all data from yml to Mysql database|<<color red>>Only from console<</color>>|
-
-WARNING - Using convertions tool will write/erase all data where database is transfered TO! 
-
 == - How to protect a region ==
 
 **Normal Players:**
