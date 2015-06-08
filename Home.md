@@ -10,3 +10,5 @@ See the index below to get specific help about commands, permissions and more:
   - [How to use/Instalation Guide](How-to-use)
   - [Permissions](Permissions)
   - [Commands](Commands) 
+  - [Flag Information](Flag-Information)
+  - [Configuration File](Configuration-File)
