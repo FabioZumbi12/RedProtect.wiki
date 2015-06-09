@@ -9,18 +9,14 @@ Fast permissions configurations:
 
 **For players:**  
 - redprotect.user  
-
 **For Moderators and Administrators:**  
 - redprotect.admin  
-
 **For OPs:**  
 - redprotect.*  
-
 **For Vips:**
 - redprotect.user
 - redprotect.unlimited (Unlimited limit for protect regions)  
 - redprotect.own.tp (Allow player to teleport to your own regions)  
-
 **For Ranked Players(or Groups):**  
 - redprotect.user  
 - redprotect.limit.amount.(limit) (Change the (limit) to the limit of that group or player)  
