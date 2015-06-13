@@ -11,4 +11,4 @@ For now theres only one command:
 The file configuration for economy system. 
 You can find a default economy.yml file [Clicking Here!](https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/economy.yml)
 
-After change this file, you can reload to get the changes work.
+After change this file, you can reload RedProtect to get the changes work.
