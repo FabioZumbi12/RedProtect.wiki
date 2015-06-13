@@ -8,3 +8,4 @@ The priority system its easy to use:
 * If you is creating a region surrounding other your region (base region or main), your new region will get negative priority.
 * Negative PIORITY will leave the effect flags to the child regions, and if the player isn't under child region, will get the effects from main region.
 * If you give owner to a player in a child region, and you is an owner on main region, this player cannot remove you as owner from that child region. This is for security, or if that player dont enter anymore on server.
+* **The owner of main region is considered the Mayor of the city and have control over all regions under your mains region.**
