@@ -35,6 +35,6 @@ All player commands need to be executed inside a region you want to manage and o
 
 WARNING - Using convertions tool will write/erase all data where database is transfered TO! 
 
-Economy:
+==Economy:==
 |=Command|=Alias|=Description|=Permission|
 |/rp value||To calculate the value of region based on blocks|redprotect.admin|
