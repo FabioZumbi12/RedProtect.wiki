@@ -24,25 +24,3 @@
 If you add more players in your region, you can make your chests private.\\
 # Put a sing on your chest and write **[private]** on first line.
 # Leave the second line blank and add more players to acces that chest using the 3 and 4 lines.
-
-== - Priority System ==
-
-The priority system its easy to use:
-* When you create a region, the priority is automatic assigned.
-* If you is creating a region inside other (child region), your new region will get positive priority.
-** Positive PRIORITY will give the player all effects from this child region, ignoring all flags from main region.
-* If you is creating a region surrounding other your region (base region or main), youe new region will get negative priority. 
-** Negative PIORITY will leave the effect flags to the child regions, and if the player isnt under child region, will get the effects from main region.
-* If you give owner to a player in a child region, and you is an owner on main region, this player cannot remove you as owner from that child region. This is for security, or if that player dont enter anymore on server.
-
-== - Redprotect Tips==
-
-* Any new child regions created inside or outher one, will be assisgned with high priority (if 0, new region will be 1, if 30, will be 31). 
-* If you allow protection of chests outside regions, players with name on sign still can open this chest as member or not of the region, in case the chest is inside a region.
-* If you dont use BossbarAPI, the enter messages will show on chat, ignoring the configuration BOSSBAR.
-* If a player turn false the flag "mobs", all spawners will not spawn any mobs too (monster spawners).
-* The flag "pvp" on false deny any damage or hit from fishing hod too. The same with flag "passives" for your passives mobs.
-* To interact with armor stands and item frames, the player need to be a member or owner.
-* Using "Anti-Hopper" protection will deny player without name on sign to break block under chests, dont allowing hoppers and rails to be placed.
-* Some actions can only be executed by the owners of region, like procriation of animlas, delete, and rename.
-* The sign of a private chest can only be broke only by the owner, with name on second line.
