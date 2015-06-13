@@ -12,3 +12,6 @@ See the index below to get specific help about commands, permissions and more:
   - [Commands](Commands) 
   - [Flag Information](Flag-Information)
   - [Configuration File](Configuration-File)
+  - [Economy System](Economy-System)
+  - [Priority System](Priority-System)
+  - [Tips](Tips)
