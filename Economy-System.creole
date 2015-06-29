@@ -9,8 +9,8 @@ This system is in beta and may not be fully implemented at now.
 |/rp buy||To buy a region from other player|redprotect.eco.buy|
 |/rp sell||To sell your region|redprotect.eco.sell|
 |/rp sell [value]||To sell your region with specific value|redprotect.eco.setvalue|
-|/rp sell [player]||To sell your region in name of other player|redprotect.eco.setvalue|
-|/rp value||To calculate the value of RP based on Block, chests, block and items inside chests, including item enchamtements and enchantement level.|redprotect.admin.value|
+|/rp sell [player]||To sell your region in name of other player|redprotect.eco.others|
+|/rp cancelbuy||Cancel the selling of your region|redprotect.eco.cancelbuy|
 |/rp value||To calculate the value of RP based on Block, chests, block and items inside chests, including item enchamtements and enchantement level.|redprotect.admin.value|
 
 ----
