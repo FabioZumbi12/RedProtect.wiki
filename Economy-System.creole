@@ -17,6 +17,6 @@ This system is in beta and may not be fully implemented at now.
 
 * Configuration:
 The file configuration for economy system. 
-You can find a default economy.yml file [[https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/economy.yml|Click here]]
+You can find a default economy.yml file [[https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/economy.yml]]
 
 After change this file, you can reload RedProtect to get the changes work.
