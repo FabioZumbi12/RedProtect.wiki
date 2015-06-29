@@ -4,7 +4,7 @@ This system is in beta and may not be fully implemented at now.
 
 ----
 
-* Commands://
+* Commands:\\
 |=Command|=Alias|=Description|=Permission|
 |/rp buy||To buy a region from other player|redprotect.eco.buy|
 |/rp sell||To sell your region|redprotect.eco.sell|
@@ -14,10 +14,11 @@ This system is in beta and may not be fully implemented at now.
 |/rp value||To calculate the value of RP based on Block, chests, block and items inside chests, including item enchamtements and enchantement level.|redprotect.admin.value|
 
 ----
-*
+* Permissions\\
+
 ----
 
-* Configuration//
+* Configuration\\
 The file configuration for economy system. 
 You can find a default economy.yml file [[https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/economy.yml]]
 
