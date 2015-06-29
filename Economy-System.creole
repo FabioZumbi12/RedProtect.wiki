@@ -22,9 +22,9 @@ This system is in beta and may not be fully implemented at now.
 {{{- redprotect.eco.cancelbuy - To allow cancel the selling regions.}}}\\
 
 Other permissions:
-{{{- redprotect.eco.admin - For admin usage of all commands from economy.}}}
-{{{- redprotect.eco.setvalue - To allow set sell value on sell command.}}}
-{{{- redprotect.eco.others - To allow sell in name of other player.}}}
+{{{- redprotect.eco.admin - For admin usage of all commands from economy.}}}\\
+{{{- redprotect.eco.setvalue - To allow set sell value on sell command.}}}\\
+{{{- redprotect.eco.others - To allow sell in name of other player.}}}\\
 ----
 
 * **Configuration**\\
