@@ -16,6 +16,7 @@ This system is in beta and may not be fully implemented at now.
 ----
 * **Permissions**\\
 All of this permissions is not given by default. If you want to give the normal usage for players, give only the permission "redprotect.eco.use". For admin usage, give the permission "redprotect.eco.admin". 
+
 **- redprotect.eco.use** - A permission group with the permissions\\ 
 {{{- redprotect.eco.buy - To allow buy regions.}}}\\
 {{{- redprotect.eco.sell - To allow sell regions.}}}\\
