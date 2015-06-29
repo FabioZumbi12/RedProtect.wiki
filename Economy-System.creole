@@ -1,0 +1,22 @@
+RedProtect Economy is a new system to allow players to build and sell your ownerd RPs using catalogs, or buying directly on RP location.
+
+This system is in beta and may not be fully implemented at now.
+
+***
+
+## Commands: 
+|=Command|=Alias|=Description|=Permission|
+|/rp buy||To buy a region from other player|redprotect.eco.buy|
+|/rp sell||To sell your region|redprotect.eco.sell|
+|/rp sell [value]||To sell your region with specific value|redprotect.eco.setvalue|
+|/rp sell [player]||To sell your region in name of other player|redprotect.eco.setvalue|
+|/rp value||To calculate the value of RP based on Block, chests, block and items inside chests, including item enchamtements and enchantement level.|redprotect.admin.value|
+|/rp value||To calculate the value of RP based on Block, chests, block and items inside chests, including item enchamtements and enchantement level.|redprotect.admin.value|
+
+***
+
+## Configuration:
+The file configuration for economy system. 
+You can find a default economy.yml file [Clicking Here!](https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/economy.yml)
+
+After change this file, you can reload RedProtect to get the changes work.
