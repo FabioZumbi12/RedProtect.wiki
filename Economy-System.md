@@ -2,10 +2,12 @@ RedProtect Economy is a new system to allow players to build and sell your owner
 
 This system is in beta and may not be fully implemented at now.
 
-## Commands: 
+***
 
-For now theres only one command:
+## Commands: 
 *  **/rp value** - Used to calculate the value of RP based on Block, chests, block and items inside chests, including item enchamtements and enchantement level.
+
+***
 
 ## Configuration:
 The file configuration for economy system. 
