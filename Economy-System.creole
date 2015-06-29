@@ -15,7 +15,14 @@ This system is in beta and may not be fully implemented at now.
 
 ----
 * **Permissions**\\
+      **redprotect.eco.use** - A permission group with the permissions:
+* * **redprotect.eco.buy** - To allow buy regions.
+* * **redprotect.eco.sell** - To allow sell regions.
+* * **redprotect.eco.cancelbuy** - To allow cancel the selling regions.
 
+      **redprotect.eco.admin** - For admin usage of all commands from economy.
+      **redprotect.eco.setvalue** - To allow set sell value on sell command.
+      **redprotect.eco.others** - To allow sell in name of other player.
 ----
 
 * **Configuration**\\
