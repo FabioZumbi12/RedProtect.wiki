@@ -71,6 +71,10 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 ** Allow/Deny player to use enderpearls in a region.
 - **mcmmo**:
 ** Allow/Deny leveling and skill abillity usage in a region.
+- **death-back**:
+** To deny player use /back when die and dont back to region with this region, good for games.
+- **pvparena**:
+** Specify if a region is a PvP Arena and deny player with /pvp off enter on this region. PvPManager plugin required.
 
 ***
 
