@@ -62,7 +62,7 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 - **treefarm**:
 ** Allow players to break all types of block trees and only trees.
 - **effetcs**:
-** Allow player inside this regions to have effects when enter the region. On exit clear the effect. The list of effects is [Here!](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html).
+** Allow player inside this regions to have effects when enter the region. On exit clear the effect. The list of effects is [Here!](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html). The usage is "**/rp flag effects [effect] [ampliffier]**".
 - **sign**:
 ** To be compatible with other plugins sings and deny bugs like xp sign banks. If you use CHestShop on your server, set the flag in this region to true.
 - **enter**:
