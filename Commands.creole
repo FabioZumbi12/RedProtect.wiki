@@ -37,4 +37,9 @@ WARNING - Using convertions tool will write/erase all data where database is tra
 
 ==Economy:==
 |=Command|=Alias|=Description|=Permission|
+|/rp buy||To buy a region|redprotect.eco.buy|
+|/rp sell||To sell your region|redprotect.eco sell|
+|/rp sell <value>||To sell your region with value|redprotect.eco.setvalue|
+|/rp sell <player> [value]||To sell a in name of other player with value|redprotect.eco.others|
+|/rp cancelbuy||Cancel selling your region|redprotect.eco.cancelbuy|
 |/rp value||To calculate the value of region based on blocks|redprotect.admin|
