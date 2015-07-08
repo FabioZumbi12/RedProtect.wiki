@@ -75,6 +75,8 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 ** To deny player use /back when die and dont back to region with this region, good for games.
 - **pvparena**:
 ** Specify if a region is a PvP Arena and deny player with /pvp off enter on this region. PvPManager plugin required.
+- **allow-mod**:
+** This flag is false by default, not allowing interaction with mod itens inside regions. You need to enable only for public machines like spawn, public room, and other public locations. This flag only take effect on Cauldron with mod machines.
 
 ***
 
