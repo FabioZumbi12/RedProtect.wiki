@@ -25,6 +25,7 @@
 # Now you(as owner of the big region) can create other regions as you want inside this big region;
 # Adding other region, you can add other players as owner in this others regions. This player CAN'T remove the "major" as owner fo this child regions, once the major is owner of the big region.
 # This other player can manage their regions lika a single region, and with this, your streets and other build inside this big region still protected;
+# You dont need to add the other players as owner or member in the big region, only on childs;
 
 ===== Optional steps: =====
 If you add more players in your region, you can make your chests private.\\
