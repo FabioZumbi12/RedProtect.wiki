@@ -20,6 +20,12 @@
 # With wand tool, choose one corner with right click, and the oposite corner with left click, making a region;
 # Use the command /rp define <NemoOfRegion> to define a region with you as owner;
 
+== - How to make a Village/City ==
+# First, create a big region. Admins can help create this region with wand tool and then, set the player as creator with **/rp setcreator <playerName>** to be the major of Village/City;
+# Now you(as owner of the big region) can create other regions as you want inside this big region;
+# Adding other region, you can add other players as owner in this others regions. This player CAN'T remove the "major" as owner fo this child regions, once the major is owner of the big region.
+# This other player can manage their regions lika a single region, and with this, your streets and other build inside this big region still protected;
+
 ===== Optional steps: =====
 If you add more players in your region, you can make your chests private.\\
 # Put a sing on your chest and write **[private]** on first line.
