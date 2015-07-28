@@ -31,6 +31,7 @@
   **date-format: dd/MM/yyyy** - _Date format for register date of created regions. Choose the order of date using this 2 models: 'dd/MM/yyyy' or 'MM/dd/yyyy'_  
   **claim-amount-per-world: -1** - _This is the limit of claims a player can have by worlds. Use -1 to infinite claims or the permissions "redprotect.claim.limit.<numberLimit>" or  "redprotect.claimunlimited" to specify by group/player._  
   **record-player-visit-method: ON-LOGIN** - _The method to save player visit. You can choose if update the date for all regions at once on player login using "ON-LOGIN" or update the date by region on each player visit using "ON-REGION-ENTER"._  
+  **allow-sign-interact-tags:** - _A list of allowed sign TAGs to player to player interact in any region, like ChestShops. Can be user the placeholders **{membername}** to check if the tag has the name of a region member, or **{playername}** to check if the tag has the player name._ 
 
 ###Worlds allowed to claim regions.
 >**allowed-claim-worlds:**
@@ -47,7 +48,8 @@
   **allow-outside: false** - _Allow chest and all containers protection outside RP regions?._  
 
 ###Blocks allowed to protect with [private] signs.
-  >**allowed-blocks:**
+  >**allowed-blocks-use-ids: false** - _Use block IDs instead BlockNames?_  
+  **allowed-blocks:**
   - DISPENSER
   - NOTE_BLOCK
   - BED_BLOCK
@@ -81,6 +83,10 @@ General server protection. Use "[]" to allow all in lists.
 >**deny-playerdeath-by:** - _Deny player get damage by this causes. The list o DamageCauses is here: [DamageCause](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html)_
   - SUFFOCATION  
 
+>**deny-commands-on-worlds:** - _Deny command on specific worlds._  
+    world:  
+    - command
+
 ###Flags  
 This is the flag defaults configuration, feel free to edit it.  
 The flag can have either true or false default value. Users with required permission can manually toggle these in their own regions.  
@@ -102,6 +108,22 @@ The flag can have either true or false default value. Users with required permis
 
 ###Flags Configuration
 This option defines important options about flags.  
+>##enabled-flags:
+Remove the flags from here if you want to disable from /rp flag and deny change the flags state too;
+  - pvp
+  - chest
+  - lever
+  - button
+  - door
+  - spawn-monsters
+  - spawn-animals
+  - passives
+  - flow
+  - fire
+  - minecart
+  - allow-home
+  - allow-magiccarpet  
+
 >## change-flag-delay:  
   **enable: true** - _Enable countdown to force players wait before change the flag state?_  
   **seconds: 10** - _Time to wait to change the flag value._  
