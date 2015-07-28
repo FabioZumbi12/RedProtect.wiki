@@ -109,7 +109,7 @@ The flag can have either true or false default value. Users with required permis
 ###Flags Configuration
 This option defines important options about flags.  
 >##enabled-flags:
-Remove the flags from here if you want to disable from /rp flag and deny change the flags state too;
+_Remove the flags from here if you want to disable from /rp flag and deny change the flags state too._  
   - pvp
   - chest
   - lever
