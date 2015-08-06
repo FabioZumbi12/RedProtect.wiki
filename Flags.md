@@ -77,8 +77,10 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 ** Specify if a region is a PvP Arena and deny player with /pvp off enter on this region. PvPManager plugin required.
 - **allow-mod**:
 ** This flag is false by default, not allowing interaction with mod itens inside regions. You need to enable only for public machines like spawn, public room, and other public locations. This flag only take effect on Cauldron with mod machines.
-
-***
+- **deny-enter-items**:
+** To deny players with specific itens and armors on inventory to enter on regions;
+- **allow-enter-items** 
+** To allow players with only specific itens on inventory to enter on regions, other itens on inventory will not allow to enter on region with this flag, including armor;
 
 ## Global Flags
 Global flags is only active if theres no regions on player location. This flags is located on file "**globalflags.yml**" in plugins/RedProtect folder and can changed only by this file, then use **/rp reload** after changes. For global flags, the player will not receive any messsage and notification about this flags. 
