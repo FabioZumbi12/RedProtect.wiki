@@ -31,6 +31,7 @@
   **date-format: dd/MM/yyyy** - _Date format for register date of created regions. Choose the order of date using this 2 models: 'dd/MM/yyyy' or 'MM/dd/yyyy'_  
   **claim-amount-per-world: -1** - _This is the limit of claims a player can have by worlds. Use -1 to infinite claims or the permissions "redprotect.claim.limit.<numberLimit>" or  "redprotect.claimunlimited" to specify by group/player._  
   **record-player-visit-method: ON-LOGIN** - _The method to save player visit. You can choose if update the date for all regions at once on player login using "ON-LOGIN" or update the date by region on each player visit using "ON-REGION-ENTER"._  
+  **portal-across-regions: true** - _Choose if players can across portals if the other side is in other player region._  
   **allow-sign-interact-tags:** - _A list of allowed sign TAGs to player to player interact in any region, like ChestShops. Can be user the placeholders **{membername}** to check if the tag has the name of a region member, or **{playername}** to check if the tag has the player name._ 
 
 ###Worlds allowed to claim regions.
