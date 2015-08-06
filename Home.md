@@ -10,7 +10,7 @@ See the index below to get specific help about commands, permissions and more:
   - [How to use/Instalation Guide](How-to-use)
   - [Permissions](Permissions)
   - [Commands](Commands) 
-  - [Flag Information](Flag-Information)
+  - [Flag Information](Flags)
   - [Configuration File](Configuration-File)
   - [Economy System](Economy-System)
   - [Priority System](Priority-System)
