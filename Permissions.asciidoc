@@ -53,16 +53,15 @@ This is the nodes from "plugin.yml" inside RedProtect.jar.
     description: "Recommended Vip permissions."
     default: false
     children:
-      redprotect.user: true
       redprotect.own.tp: true
-      redprotect.unlimited: true
+      redprotect.limit.claim.unlimited: true
+      redprotect.limit.blocks.unlimited: true
   redprotect.ranked:
     description: "Recommended Ranked permissions."
     default: false
     children:
-      redprotect.user: true
-      redprotect.limit.amount.10000: true
-      redprotect.claim.limit.200: true
+      redprotect.limit.blocks.10000: true
+      redprotect.limit.claim.200: true
   redprotect.flag.special:
     description: "Access to edit all admin flags."
     default: op
@@ -80,6 +79,9 @@ This is the nodes from "plugin.yml" inside RedProtect.jar.
       redprotect.admin.flag.up-skills: true
       redprotect.admin.flag.death-back: true
       redprotect.admin.flag.enderpearl: true
+      redprotect.admin.flag.allow-mod: true
+      redprotect.admin.flag.enter-with-itens: true
+      redprotect.admin.flag.deny-with-itens: true
   redprotect.admin:
     description: "Recommended Admin permsisions."
     default: op
