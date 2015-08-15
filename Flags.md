@@ -81,6 +81,12 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 ** To deny players with specific itens and armors on inventory to enter on regions;
 - **allow-enter-items** 
 ** To allow players with only specific itens on inventory to enter on regions, other itens on inventory will not allow to enter on region with this flag, including armor;
+- **allow-create-portal** 
+** This flag deny/allow creation of portals in player regions. This flag deny portal creation if the player is teleporting from nether>overworld too;
+- **portal-enter** 
+** Deny/allow player to enter on portal;
+- **portal-exit** 
+** Deny/allow player to across between portal if the region in other side of portal have this flag;
 
 ## Global Flags
 Global flags is only active if theres no regions on player location. This flags is located on file "**globalflags.yml**" in plugins/RedProtect folder and can changed only by this file, then use **/rp reload** after changes. For global flags, the player will not receive any messsage and notification about this flags. 
