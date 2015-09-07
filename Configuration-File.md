@@ -87,6 +87,7 @@ General server protection. Use "[]" to allow all in lists.
 >**deny-commands-on-worlds:** - _Deny command on specific worlds._  
     world:  
     - command  
+
 >**nickname-cap-filter:** - Deny players with same name but diferent capitalization to login on server. This will allow only one instance of player to play on server denning steal or authme bugs with logged players with nickname like "FabioZumbi12" and "fabiozumbi12" to login at same time. _**Only for cracked servers running with Essentials Plugin.**_  
 
 ###Flags  
