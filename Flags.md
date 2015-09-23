@@ -88,9 +88,9 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 - **portal-exit** 
 ** Deny/allow player to across between portal if the region in other side of portal have this flag;
 - **allow-cmds** 
-** This flags work like a WHITELIST and allow only the commands listed on this flags(excluding "/rp");
+** This flags work like a WHITELIST and allow only the commands listed on this flags(excluding "/rp"); Eg.: "/rp flag allow-cmds sethome, home, say, backpack"
 - **deny-cmds** 
-** Deny only specified commands on this flag and allow all other commands;
+** Deny only specified commands on this flag and allow all other commands; Eg.: "/rp flag deny-cmds sethome, home, say, backpack"
 
 ## Global Flags
 Global flags is only active if theres no regions on player location. This flags is located on file "**globalflags.yml**" in plugins/RedProtect folder and can changed only by this file, then use **/rp reload** after changes. For global flags, the player will not receive any messsage and notification about this flags. 
