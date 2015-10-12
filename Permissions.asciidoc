@@ -115,6 +115,7 @@ This is the nodes from "plugin.yml" inside RedProtect.jar.
       redprotect.bypass: true
       redprotect.magicwand: true
       redprotect.update: true
+      redprotect.signspy: true
       redprotect.eco.use: true
       redprotect.eco.admin: true
       redprotect.eco.setvalue: true
