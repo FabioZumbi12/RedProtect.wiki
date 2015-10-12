@@ -90,7 +90,7 @@ General server protection. Use "[]" to allow all in lists.
 
 >**nickname-cap-filter:** - _Deny players with same name but diferent capitalization to login on server. This will allow only one instance of player to play on server denning steal or authme bugs with logged players with nickname like "FabioZumbi12" and "fabiozumbi12" to login at same time. **Only for cracked servers running with Essentials Plugin.**_  
 
->**sign-spy:** - _Will show all text lines of all signs placed by players._  
+>**sign-spy:** - _Will show all text lines of all signs placed by players. Good to see if player are puting server ips or ads._  
      enabled: false  
      only-console: true - _If false, will show for all online players with permission **redprotect.signspy**._  
 
