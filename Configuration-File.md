@@ -1,7 +1,7 @@
 **Here's the configuration file, explained node by node:**
 
 ###Dont touch
->**config-version: 5.5**
+>**config-version: 5.7**
 
 ###Show debug messages 
 >**debug-messages: false** - _Will show debug messages for all player actions with RedProtect._  
