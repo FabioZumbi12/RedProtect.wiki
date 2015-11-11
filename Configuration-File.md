@@ -7,7 +7,7 @@
 >**debug-messages: false** - _Will show debug messages for all player actions with RedProtect._  
 
 ###Language Option
->**language:  EN-US** - _Let yoy define the language file to use separated, and automatically load embed language file (if exists);
+>**language:  EN-US** - _Let yoy define the language file to use separated, and automatically load embed language file (if exists)_  
 
 ###Database type  
 >**file-type: yml** - _Choose the database options to use. The options is 'yml' or 'mysql'_  
