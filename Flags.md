@@ -38,10 +38,8 @@ The permissions for this flags is garanted for all players by default.
 ** Allow non members use the command /sethome and teleport to region using /home.
 - **Allow-MagicCarpet**:
 ** Allow non members to walk with MagicCarpets inside a region.
-- **Allow-Place**:
-** Allow non members to place specific blocks.
-- **Allow-Break**:
-** Allow non members to break specific blocks.
+- **Smart-Door**:
+** Allow players with door or build permissions to open iron doors/trapdoors without redstone, and open all types of doors as double doors.
 
 ***
 
@@ -94,7 +92,11 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 - **allow-cmds** 
 ** This flags work like a WHITELIST and allow only the commands listed on this flags(excluding "/rp"); Eg.: "/rp flag allow-cmds sethome, home, say, backpack"
 - **deny-cmds** 
-** Deny only specified commands on this flag and allow all other commands; Eg.: "/rp flag deny-cmds sethome, home, say, backpack"
+** Deny only specified commands on this flag and allow all other commands; Eg.: "/rp flag deny-cmds sethome, home, say, backpack".
+- **Allow-Place**:
+** Allow non members to place specific blocks.
+- **Allow-Break**:
+** Allow non members to break specific blocks.
 
 ## Global Flags
 Global flags is only active if theres no regions on player location. This flags is located on file "**globalflags.yml**" in plugins/RedProtect folder and can changed only by this file, then use **/rp reload** after changes. For global flags, the player will not receive any messsage and notification about this flags. 
