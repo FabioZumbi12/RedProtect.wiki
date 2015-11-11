@@ -1,4 +1,4 @@
-**Here's the configuration file, explained node by node.
+**Here's the configuration file, explained node by node.  
 The original file you can find here: https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/config.yml**
 
 ###Dont touch
