@@ -1,10 +1,13 @@
 **Here's the configuration file, explained node by node:**
 
 ###Dont touch
->**config-version: 5.7**
+>**config-version: 6.0**
 
 ###Show debug messages 
 >**debug-messages: false** - _Will show debug messages for all player actions with RedProtect._  
+
+###Language Option
+>**language:  EN-US** - _Let yoy define the language file to use separated, and automatically load embed language file (if exists);
 
 ###Database type  
 >**file-type: yml** - _Choose the database options to use. The options is 'yml' or 'mysql'_  
