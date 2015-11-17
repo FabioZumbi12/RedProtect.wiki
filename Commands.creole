@@ -21,6 +21,9 @@ All player commands need to be executed inside a region you want to manage and o
 |/rp wand||Get Magic Wand tool|redprotect.admin|
 |/rp define <regionName>||Create new region with SelectionWand|redprotect.admin|
 |/rp redefine <regionName>||Redefine the area of a region with SelectionWand|redprotect.admin|
+|/rp expand-vert [regionName] [world]|**ev**|Expand the vertical size of region to 0 and max y allowed|redprotect.admin|
+|/rp setmaxy [regionName] [world]||Set the top vertical size of region|redprotect.admin|
+|/rp setminy [regionName] [world]||Set the min vertical size of region|redprotect.admin|
 |/rp flag <FlagName> remove|**fl**|Remove an admin flag|redprotect.admin|
 |/rp value||Get the value of this region based on block values|redprotect.admin|
 |/rp tp [player] <regionName> [World]||Teleport to region|redprotect.admin|
