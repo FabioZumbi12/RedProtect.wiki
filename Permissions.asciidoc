@@ -5,5 +5,6 @@ This is the nodes from "plugin.yml" inside RedProtect.jar.
 - The permission **redprotect.flag.special** allow access to all admin flags.
 - The permission **redprotect.* ** is already given to all OPs by default.
 - The permission **redprotect.vip** is an example and is not recommended to you give this permissions group to players.
+
 You can see all permissions for all commands and groups here:
 https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/plugin.yml
