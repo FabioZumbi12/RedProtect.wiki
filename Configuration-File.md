@@ -25,7 +25,8 @@ The original file you can find here: https://github.com/FabioZumbi12/RedProtect/
   **region-cache-minutes: 2** - _When a player enter in a region, this regions is loaded to cache to improve read time and lower the connections with Mysql. But is only reference. All modifications into this region is updated on database in real time. This region will be removed from cache on X minutes set in this option._  
 
 ###Region Settings 
-  >**anti-hopper: true** - _Deny player to place hoppers and rails under protected chests._  
+  >**autoexpandvert-ondefine: true** - _Auto expand the vertical size of region to min 0 and max to max allowed for that world on use define/redefine commands with wand tool._  
+  **anti-hopper: true** - _Deny player to place hoppers and rails under protected chests._  
   **drop-type: keep** - _The way that the blocks drop upon region creation. 'drop' drops items, 'remove' removes the blocks without dropping items, and 'keep' doesn't do anything._    
   **limit-amount: 8000** - _Default limit amount of max blocks a player can protect without "redprotect.unlimited" or "redprotect.limit.amount.<amount>". -1 for unlimited._  
   **claim-amount-per-world: -1** - _The amount of RPs a player can claim in a world. Use -1 to unlimited._  
