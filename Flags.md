@@ -93,11 +93,11 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 ** This flags work like a WHITELIST and allow only the commands listed on this flags(excluding "/rp"); Eg.: "/rp flag allow-cmds sethome, home, say, backpack"
 - **deny-cmds** 
 ** Deny only specified commands on this flag and allow all other commands; Eg.: "/rp flag deny-cmds sethome, home, say, backpack".
-- **Allow-Place**:
+- **allow-place**:
 ** Allow non members to place specific blocks.
-- **Allow-Break**:
+- **allow-break**:
 ** Allow non members to break specific blocks.
-- **Can-Projectiles**:
+- **can-projectiles**:
 ** Deny any type of projectiles to be lanched on this region.
 
 ## Global Flags
