@@ -14,7 +14,7 @@ All player commands need to be executed inside a region you want to manage and o
 |/rp removeowner <player>|**ro**|To demote an owner to member|redprotect.user|
 |/rp removemember <player>|**rm**|To remove a player from region|redprotect.user|
 |/rp priority <priority>|**prior**|Set the priority for child regions|redprotect.user|
-|/rp  flag info|**fl**|To see the actual flags on your region|redprotect.user|
+|/rp flag info|**fl**|To see the actual flags on your region|redprotect.user|
 |/rp flag <FlagName>|**fl**|Change a flag state|redprotect.user|
 |/rp welcome <message,off>|**wel**|Set welcome message of region|redprotect.user|
 |/rp near|**nr**|To see all regions near 40 blocks|redprotect.user|
@@ -32,6 +32,7 @@ All player commands need to be executed inside a region you want to manage and o
 |/rp save-all||To force save all new regions to database|redprotect.admin|
 |/rp load-all||To force load all regions from database|redprotect.admin|
 |/rp ymlToMysql||Transfer all data from yml to Mysql database|Only from console|
+|/rp list-all||Try to list all regions on DB|Only from console|
 
 WARNING - Using convertions tool will write/erase all data where database is transfered TO! 
 
