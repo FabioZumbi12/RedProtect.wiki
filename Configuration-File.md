@@ -125,6 +125,8 @@ The flag can have either true or false default value. Users with required permis
   **lever: false**  
   **button: false**  
   **door: false**  
+  **allow-potions: true**  
+  **smart-door: true**  
   **spawn-monsters: true**  
   **spawn-animals: true**  
   **passives: false**  
@@ -133,6 +135,7 @@ The flag can have either true or false default value. Users with required permis
   **minecart: false**  
   **allow-home: false**  
   **allow-magiccarpet: true**  
+  **mob-loot: false**  
 
 
 ###Flags Configuration
@@ -144,14 +147,17 @@ _Remove the flags from here if you want to disable from /rp flag and deny change
   - lever
   - button
   - door
+  - smart-door
   - spawn-monsters
   - spawn-animals
   - passives
   - flow
   - fire
   - minecart
+  - allow-potions
   - allow-home
-  - allow-magiccarpet  
+  - allow-magiccarpet
+  - mob-loot
 
 >## change-flag-delay:  
   **enable: true** - _Enable countdown to force players wait before change the flag state?_  
@@ -182,7 +188,7 @@ This options can help BIG servers(more than 200 players) to save CPU usage disab
   >**disable-onPlayerMoveEvent-handler: false**  
   **disable-PistonEvent-handler: false**  
 
-###hooks:
+###Hooks:
 Hook with other plugins.
-  >**essentials:** - Hook with essentials to import players last visits to regions where this player is member/owner._
-     - import-lastvisits: false
+  >**essentials:** - Hook with essentials to import players last visits to regions where this player is member/owner._  
+- import-lastvisits: false
