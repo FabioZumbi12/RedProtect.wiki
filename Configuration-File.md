@@ -190,5 +190,5 @@ This options can help BIG servers(more than 200 players) to save CPU usage disab
 
 ###Hooks:
 Hook with other plugins.
-  >**essentials:** - Hook with essentials to import players last visits to regions where this player is member/owner._  
+  >**essentials:** - _Hook with essentials to import players last visits to regions where this player is member/owner._  
 - import-lastvisits: false
