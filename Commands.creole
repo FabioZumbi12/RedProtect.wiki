@@ -8,6 +8,7 @@ All player commands need to be executed inside a region you want to manage and o
 |/rp info|**i**|To see all info about your region(for Owners)|redprotect.user|
 |/rp list|**ls**|To see all your regions|redprotect.user|
 |/rp delete|**del**|To delete your region|redprotect.user|
+|/rp border||To show the border of region|redprotect.user|
 |/rp rename|**rn**|To rename your region|redprotect.user|
 |/rp addmember <player>|**am**|To add a member in a region|redprotect.user|
 |/rp addowner <player>|**ao**|To promote a member as owner|redprotect.user|
