@@ -25,19 +25,36 @@ The original file you can find here: https://github.com/FabioZumbi12/RedProtect/
   **region-cache-minutes: 2** - _When a player enter in a region, this regions is loaded to cache to improve read time and lower the connections with Mysql. But is only reference. All modifications into this region is updated on database in real time. This region will be removed from cache on X minutes set in this option._  
 
 ###Region Settings 
+  >**world-colors:** - _Define the color of worlds on your server._  
+
+  >**border:** - _Options for border command._  
+  - material: GLOWSTONE - _Material to use as border._  
+  - time-showing: 5 - _Time to show the border blocks._  
+
   >**autoexpandvert-ondefine: true** - _Auto expand the vertical size of region to min 0 and max to max allowed for that world on use define/redefine commands with wand tool._  
-  **anti-hopper: true** - _Deny player to place hoppers and rails under protected chests._  
-  **drop-type: keep** - _The way that the blocks drop upon region creation. 'drop' drops items, 'remove' removes the blocks without dropping items, and 'keep' doesn't do anything._    
-  **limit-amount: 8000** - _Default limit amount of max blocks a player can protect without "redprotect.unlimited" or "redprotect.limit.amount.<amount>". -1 for unlimited._  
-  **claim-amount-per-world: -1** - _The amount of RPs a player can claim in a world. Use -1 to unlimited._  
-  **height-start: 0** - _Height the region starts at, it goes from sky to this value, so 0 would be full sky to bedrock, and 40 would be sky to half way through terrain._  
-  **block-id: FENCE** - _The NAME of the block that you construct regions out of.: 'REDSTONE' or 'FENCE'._  
-  **max-scan: 600** - _The maximum amount of 'block-id' blocks the loop will scan for create a region when claim. [Don't make this -1, it's to stop infinite loops.]_  
-  **date-format: dd/MM/yyyy** - _Date format for register date of created regions. Choose the order of date using this 2 models: 'dd/MM/yyyy' or 'MM/dd/yyyy'_  
-  **claim-amount-per-world: -1** - _This is the limit of claims a player can have by worlds. Use -1 to infinite claims or the permissions "redprotect.claim.limit.<numberLimit>" or  "redprotect.claimunlimited" to specify by group/player._  
-  **record-player-visit-method: ON-LOGIN** - _The method to save player visit. You can choose if update the date for all regions at once on player login using "ON-LOGIN" or update the date by region on each player visit using "ON-REGION-ENTER"._  
-  **portal-across-regions: true** - _Choose if players can across portals if the other side is in other player region._  
-  **allow-sign-interact-tags:** - _A list of allowed sign TAGs to player to player interact in any region, like ChestShops. Can be user the placeholders **{membername}** to check if the tag has the name of a region member, or **{playername}** to check if the tag has the player name._ 
+
+  >**anti-hopper: true** - _Deny player to place hoppers and rails under protected chests._  
+
+  >**drop-type: keep** - _The way that the blocks drop upon region creation. 'drop' drops items, 'remove' removes the blocks without dropping items, and 'keep' doesn't do anything._    
+
+  >**limit-amount: 8000** - _Default limit amount of max blocks a player can protect without "redprotect.unlimited" or "redprotect.limit.amount.<amount>". -1 for unlimited._  
+
+  >**claim-amount-per-world: -1** - _The amount of RPs a player can claim in a world. Use -1 to unlimited._  
+  >**height-start: 0** - _Height the region starts at, it goes from sky to this value, so 0 would be full sky to bedrock, and 40 would be sky to half way through terrain._  
+
+  >**block-id: FENCE** - _The NAME of the block that you construct regions out of.: 'REDSTONE' or 'FENCE'._  
+
+  >**max-scan: 600** - _The maximum amount of 'block-id' blocks the loop will scan for create a region when claim. [Don't make this -1, it's to stop infinite loops.]_  
+
+  >**date-format: dd/MM/yyyy** - _Date format for register date of created regions. Choose the order of date using this 2 models: 'dd/MM/yyyy' or 'MM/dd/yyyy'_  
+
+  >**claim-amount-per-world: -1** - _This is the limit of claims a player can have by worlds. Use -1 to infinite claims or the permissions "redprotect.claim.limit.<numberLimit>" or  "redprotect.claimunlimited" to specify by group/player._  
+
+  >**record-player-visit-method: ON-LOGIN** - _The method to save player visit. You can choose if update the date for all regions at once on player login using "ON-LOGIN" or update the date by region on each player visit using "ON-REGION-ENTER"._  
+
+  >**portal-across-regions: true** - _Choose if players can across portals if the other side is in other player region._  
+
+  >**allow-sign-interact-tags:** - _A list of allowed sign TAGs to player to player interact in any region, like ChestShops. Can be user the placeholders **{membername}** to check if the tag has the name of a region member, or **{playername}** to check if the tag has the player name._ 
 
 ###Worlds allowed to claim regions.
 >**allowed-claim-worlds:**
