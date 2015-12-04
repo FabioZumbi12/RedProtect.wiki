@@ -181,3 +181,8 @@ Check for updates and auto-update?
 This options can help BIG servers(more than 200 players) to save CPU usage disabling some players and piston events, but be carefull, disabling this events can cause the admin flags "enter", "execute-comand", and messages on enter/exit messages disable. Piston event can allow players without permission to push/get block inside RPs.
   >**disable-onPlayerMoveEvent-handler: false**  
   **disable-PistonEvent-handler: false**  
+
+###hooks:
+Hook with other plugins.
+  >**essentials:** - Hook with essentials to import players last visits to regions where this player is member/owner._
+     - import-lastvisits: false
