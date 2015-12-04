@@ -101,6 +101,10 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 ** Deny any type of projectiles to be lanched on this region.
 - **mob-loot**:
 ** Deny any type of grief by monsters, like Enderman and Wither Skull.
+- **can-hunger**:
+** Set to false to deny players hunger up, or down.
+- **player-damage**:
+** Set to false to deny any type of damage to players.
 
 ## Global Flags
 Global flags is only active if theres no regions on player location. This flags is located on file "**globalflags.yml**" in plugins/RedProtect folder and can changed only by this file, then use **/rp reload** after changes. For global flags, the player will not receive any messsage and notification about this flags. 
