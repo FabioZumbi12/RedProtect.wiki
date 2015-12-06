@@ -16,7 +16,8 @@ All player commands need to be executed inside a region you want to manage and o
 |/rp removemember <player>|**rm**|To remove a player from region|redprotect.user|
 |/rp priority <priority>|**prior**|Set the priority for child regions|redprotect.user|
 |/rp flag info|**fl**|To see the actual flags on your region|redprotect.user|
-|/rp flag <FlagName>|**fl**|Change a flag state|redprotect.user|
+|/rp flag|**fl**|Open the flag GUI to change the flags|redprotect.user|
+|/rp flag <FlagName>|**fl**|Change a flag state to true/false|redprotect.user|
 |/rp welcome <message,off>|**wel**|Set welcome message of region|redprotect.user|
 |/rp near|**nr**|To see all regions near 40 blocks|redprotect.user|
 |/rp wand||Get Magic Wand tool|redprotect.admin|
@@ -25,7 +26,7 @@ All player commands need to be executed inside a region you want to manage and o
 |/rp expand-vert [regionName] [world]|**ev**|Expand the vertical size of region to 0 and max y allowed|redprotect.admin|
 |/rp setmaxy [regionName] [world]||Set the top vertical size of region|redprotect.admin|
 |/rp setminy [regionName] [world]||Set the min vertical size of region|redprotect.admin|
-|/rp flag <FlagName> remove|**fl**|Remove an admin flag|redprotect.admin|
+|/rp flag <FlagName> <flag/remove> <value>|**fl**|Add or remove an admin flag|redprotect.admin|
 |/rp value||Get the value of this region based on block values|redprotect.admin|
 |/rp tp [player] <regionName> [World]||Teleport to region|redprotect.admin|
 |/rp list <player>|**ls**|To see player regions|redprotect.admin|
