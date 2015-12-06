@@ -17,8 +17,8 @@
 
 **Option for Admins:**
 # Use the command **/rp wand**;
-# With wand tool, choose one corner with right click, and the oposite corner with left click, making a region;
-# Use the command /rp define <NemoOfRegion> to define a region with you as owner;
+# With wand tool, choose one corner with right click, and the oposite corner with left click, making a squared region;
+# Use the command /rp define <NemoOfRegion> [additional owner] to define a region with you as owner;
 
 == - How to make a Village/City ==
 # First, create a big region. Admins can help create this region with wand tool and then, set the player as creator with **/rp setcreator <playerName>** to be the major of Village/City;
