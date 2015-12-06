@@ -18,7 +18,7 @@ All player commands need to be executed inside a region you want to manage and o
 |/rp flag info|**fl**|To see the actual flags on your region|redprotect.user|
 |/rp flag|**fl**|Open the flag GUI to change the flags|redprotect.user|
 |/rp flag <FlagName>|**fl**|Change a flag state to true/false|redprotect.user|
-|/rp welcome <message,off>|**wel**|Set welcome message of region|redprotect.user|
+|/rp welcome <message/off/hide>|**wel**|Set welcome message of region|redprotect.user|
 |/rp near|**nr**|To see all regions near 40 blocks|redprotect.user|
 |/rp wand||Get Magic Wand tool|redprotect.admin|
 |/rp define <regionName>||Create new region with SelectionWand|redprotect.admin|
