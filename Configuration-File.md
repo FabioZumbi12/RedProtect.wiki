@@ -2,7 +2,7 @@
 The original file you can find here: https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/config.yml**
 
 ###Dont touch
->**config-version: 6.0**
+>**config-version: 6.3**
 
 ###Show debug messages 
 >**debug-messages: false** - _Will show debug messages for all player actions with RedProtect._  
@@ -25,11 +25,17 @@ The original file you can find here: https://github.com/FabioZumbi12/RedProtect/
   **region-cache-minutes: 2** - _When a player enter in a region, this regions is loaded to cache to improve read time and lower the connections with Mysql. But is only reference. All modifications into this region is updated on database in real time. This region will be removed from cache on X minutes set in this option._  
 
 ###Region Settings 
-  >**world-colors:** - _Define the color of worlds on your server._  
+  >**default-owner: #server#** - _The default name for server regions (Using /rp define)._  
+
+  >**world-colors:** - _Define the color of worlds names on your server._  
 
   >**border:** - _Options for border command._  
   - material: GLOWSTONE - _Material to use as border._  
   - time-showing: 5 - _Time to show the border blocks._  
+
+  >**region-list:** - _Options to list regions with command /rp list._  
+  - simple-listing: true- _True to list only name of regions, false to show all info of regions._  
+  - hover-and-click-teleport: true - _Enable hover and teleport click under name of regions?_  
 
   >**autoexpandvert-ondefine: true** - _Auto expand the vertical size of region to min 0 and max to max allowed for that world on use define/redefine commands with wand tool._  
 
@@ -140,6 +146,7 @@ The flag can have either true or false default value. Users with required permis
 
 ###Flags Configuration
 This option defines important options about flags.  
+  effects-duration: 5 - _Duration of effects using flag EFFECTS._  
 >##enabled-flags:
 _Remove the flags from here if you want to disable from /rp flag and deny change the flags state too._  
   - pvp
@@ -158,7 +165,7 @@ _Remove the flags from here if you want to disable from /rp flag and deny change
   - allow-home
   - allow-magiccarpet
   - mob-loot
-
+>## pvparena-nopvp-kick-cmd: spawn {player} - _Command to execute if the region is arenapvp and not allow players with pvp off._  
 >## change-flag-delay:  
   **enable: true** - _Enable countdown to force players wait before change the flag state?_  
   **seconds: 10** - _Time to wait to change the flag value._  
@@ -192,3 +199,6 @@ This options can help BIG servers(more than 200 players) to save CPU usage disab
 Hook with other plugins.
   >**essentials:** - _Hook with essentials to import players last visits to regions where this player is member/owner. Enable this feature, reload the plugin, and set to false again._  
 - import-lastvisits: false
+  >**furniturelib:** - _Hook with furniture lib to remove oldest funitures inside regions of away players.
+    purge:
+       ignore-regions-from-players:
