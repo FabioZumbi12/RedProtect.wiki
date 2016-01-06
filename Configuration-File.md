@@ -45,7 +45,7 @@ The original file you can find here: https://github.com/FabioZumbi12/RedProtect/
 
   >**limit-amount: 8000** - _Default limit amount of max blocks a player can protect without "redprotect.limit.blocks.unlimited" or "redprotect.limit.blocks.[amount]" whrere you change [amount] by a number. Use -1 for unlimited._  
 
-  >**claim-amount-per-world: -1** - _The amount of RPs a player can claim in a world. Use -1 to unlimited._  
+  >**claim-amount: -1** - _Default amount of RPs a player can claim without permission "redprotect.limit.claim.unlimited" or "redprotect.limit.claim.[amount]" whrere you change [amount] by a number. Use -1 to unlimited._  
 
   >**height-start: 0** - _Height the region starts at, it goes from sky to this value, so 0 would be full sky to bedrock, and 40 would be sky to half way through terrain._  
 
