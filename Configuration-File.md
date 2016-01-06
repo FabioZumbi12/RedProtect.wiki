@@ -43,7 +43,7 @@ The original file you can find here: https://github.com/FabioZumbi12/RedProtect/
 
   >**drop-type: keep** - _The way that the blocks drop upon region creation. 'drop' drops items, 'remove' removes the blocks without dropping items, and 'keep' doesn't do anything._    
 
-  >**limit-amount: 8000** - _Default limit amount of max blocks a player can protect without "redprotect.unlimited" or "redprotect.limit.amount.<amount>". -1 for unlimited._  
+  >**limit-amount: 8000** - _Default limit amount of max blocks a player can protect without "redprotect.unlimited" or "redprotect.limit.amount.[amount]" whrere you change [amount] by a number. Use -1 for unlimited._  
 
   >**claim-amount-per-world: -1** - _The amount of RPs a player can claim in a world. Use -1 to unlimited._  
   >**height-start: 0** - _Height the region starts at, it goes from sky to this value, so 0 would be full sky to bedrock, and 40 would be sky to half way through terrain._  
