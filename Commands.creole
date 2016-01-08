@@ -38,6 +38,8 @@ All player commands need to be executed inside a region you want to manage and o
 |/rp load-all||To force load all regions from database|redprotect.admin|
 |/rp ymlToMysql||Transfer all data from yml to Mysql database|Only from console|
 |/rp list-all||Try to list all regions on DB|Only from console|
+|/rp mychunktorp||Convert from MyChunk plugin to RP|Only from console|
+|/rp gptorp||Convert from GriefPrevention plugin to RP|Only from console|
 
 WARNING - Using convertions tool will write/erase all data where database is transfered TO!
 
