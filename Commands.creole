@@ -27,7 +27,7 @@ All player commands need to be executed inside a region you want to manage and o
 |/rp setmaxy [regionName] [world]||Set the top vertical size of region|redprotect.admin|
 |/rp setminy [regionName] [world]||Set the min vertical size of region|redprotect.admin|
 |/rp flag <FlagName> <flag/remove> <value>|**fl**|Add or remove an admin flag|redprotect.admin|
-|/rp flag gui-edit|**fl**|Allow edit positions of FlagGui items|redprotect.admin|
+|/rp flag gui-edit [lines-to-add]|**fl**|Allow edit positions of FlagGui items|redprotect.admin|
 |/rp tp [player] <regionName> [World]||Teleport to region|redprotect.admin|
 |/rp list <player>|**ls**|To see player regions|redprotect.admin|
 |/rp copyflag <regionNameFrom> <regionNameTo>||To copy all flags from a region to other in same world|redprotect.admin|
