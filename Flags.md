@@ -5,7 +5,10 @@ Your players can use a visual gui to change and see easly flag management, and s
 
 New design:  
 ![](http://i.imgur.com/0uEb07h.png)  
-To use this gui the command is **/rp flag** and work only inside region. The player have the permissions to use this command by default but if you need, you can deny the permission **redprotect.own.panel** to deny the visual gui usage.
+
+To use this gui the command is **/rp flag** and work only inside region. The player have the permissions to use this command by default but if you need, you can deny the permission **redprotect.own.panel** to deny the visual gui usage.  
+
+If you are admin, or have the permission **redprotect.gui.edit**, you can change the position of item on Gui using the command **/rp flag gui-edit**.  
 
 Theres 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.  
 
