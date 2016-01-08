@@ -3,8 +3,8 @@ All normal player flags are boolean and dont need a value, but can be used true 
 Your players can use a visual gui to change and see easly flag management, and see a extended description for each flag:  
 ![ResProtect Flags GUI](http://i.gyazo.com/799f7170707b843ad60fd8d8af7a0010.png)
 
-New design:
-![](http://i.imgur.com/0uEb07h.png)
+New design:  
+![](http://i.imgur.com/0uEb07h.png)  
 To use this gui the command is **/rp flag** and work only inside region. The player have the permissions to use this command by default but if you need, you can deny the permission **redprotect.own.panel** to deny the visual gui usage.
 
 Theres 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.  
