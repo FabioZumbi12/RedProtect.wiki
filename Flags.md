@@ -120,6 +120,8 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 ** Allow player to fly in any gamemode on regions with this flag.
 - **gamemode**:
 ** Set the gamemode of player on enter region, and back to default gamemode of world on exit.
+- **forcepvp**:
+** If set on region, force the pvp player based on true/false stato of flag. Require PvPManager plugin..
 
 ## Global Flags
 Global flags is only active if theres no regions on player location. This flags is located on file "**globalflags.yml**" in plugins/RedProtect folder and can changed only by this file, then use **/rp reload** after changes. For global flags, the player will not receive any messsage and notification about this flags. 
