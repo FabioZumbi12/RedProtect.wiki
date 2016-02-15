@@ -8,6 +8,7 @@ You can download the latest versions of RedProtect on [Official BukkitDev page](
 See the index below to get specific help about commands, permissions and more:
 
   - [How to use/Instalation Guide](How-to-use)
+  - [Player Ranks](Player-Ranks)
   - [Permissions](Permissions)
   - [Commands](Commands) 
   - [Flag Information](Flags)
