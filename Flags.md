@@ -22,8 +22,7 @@ If you are admin, or have the permission **redprotect.gui.edit** you can change 
 Theres 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.  
 
 ***
-## Normal Player Flags
-
+## Normal Player Flags:
 The permissions for this flags is garanted for all players by default.  
 - **PvP**:
 ** Deny damage from other players inside regions, including damage from bows and fishing rods.
@@ -63,7 +62,7 @@ The permissions for this flags is garanted for all players by default.
 
 ***
 
-## Admin Flags
+## Admin Flags:
 For players with the permission **redprotect.admin.flag.(flagname)**.  
 Players with admin permissions already have all flag permissions.  
 
@@ -132,7 +131,7 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 - **forcepvp**:
 ** If set on region, force the pvp player based on true/false stato of flag. Require PvPManager plugin..
 
-## Global Flags
+## Global Flags:
 Global flags is only active if theres no regions on player location. This flags is located on file "**globalflags.yml**" in plugins/RedProtect folder and can changed only by this file, then use **/rp reload** after changes. For global flags, the player will not receive any messsage and notification about this flags. 
 - **build**:
 ** Allow player to build in this world;
@@ -158,22 +157,19 @@ Global flags is only active if theres no regions on player location. This flags 
 ** Remove entities on chunk load if the flag spawn-animals/monsters is true. *Remove only where no regions claimed;
 
 ## Give ADMIN flags to normal users:
-
 You (server owner) can give the admin flag permissions to normal users like player flags. This player will change the given flag permission only for your own regions.
 
 Looking into **plugin.yml** inside RedProtect.jar, on **redprotect.flags.all** you can see all player and admin flags permissions to use.
 
 [Click here to acess the plugin.yml now!](https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/plugin.yml#L43)
 
-## Set default flag values
-
+## Set default flag values:
 You can set the default values for new region created by player adding the flag values on **config.yml** file.
 Add the flag like the other flags already on config file and NEVER remove default values of the player flags, only remove and add for admin flags added by you.
 
 See where add your default values [HERE!](https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/config.yml#L179)
 
-## Add ADMIN flags to Flag GUI
-
+## Add ADMIN flags to Flag GUI:
 If you give permissions for admin flags and want your player to access this flags using the flag GUI (/rp flag), you can add the flag to the list on **config.yml**. The flag GUI ONLY support true/false flags and will trown errors if you add admin flags where not accept true/false values.
 
 See the line where you can add the flags to access from flag GUI [HERE!](https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/config.yml#L199)
