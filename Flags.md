@@ -1,3 +1,12 @@
+**Contents:**
+* [Player Flags (Normal)](https://github.com/FabioZumbi12/RedProtect/wiki/Flags#normal-player-flags)
+* [Admin Flags](https://github.com/FabioZumbi12/RedProtect/wiki/Flags#admin-flags)
+* [Global Flags (World Flags)](https://github.com/FabioZumbi12/RedProtect/wiki/Flags#global-flags)
+* [Give ADMIN flags to normal users](https://github.com/FabioZumbi12/RedProtect/wiki/Flags#give-admin-flags-to-normal-users)
+* [Set default flag values](https://github.com/FabioZumbi12/RedProtect/wiki/Flags#set-default-flag-values)
+* [Add ADMIN flags to Flag GUI](https://github.com/FabioZumbi12/RedProtect/wiki/Flags#add-admin-flags-to-flag-gui)
+
+***
 
 All normal player flags are boolean and dont need a value, but can be used true or false. You can find the default flags for new regions on configuration file.  
 Your players can use a visual gui to change and see easly flag management, and see a extended description for each flag:  
