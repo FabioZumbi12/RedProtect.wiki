@@ -1,4 +1,4 @@
-RedProtect have 3 ranks the player can set by the Leaders. This allow the leaders to have more securety if want only player to change flags without risk of remove the region or change the priorities.
+RedProtect have 3 ranks the player can set by the Leaders. This allow the leaders to have more security if want only player to change flags without risk of remove the region or change the priorities. On claim a region, the creator is always the Leader.
 
 * **Member:** _Can build, break blocks, place blocks, open non private chests, interact with all redstones, doors and buttons._
 
