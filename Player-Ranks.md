@@ -4,4 +4,4 @@ RedProtect have 3 ranks the player can set by the Leaders. This allow the leader
 
 * **Admin:** _Can make all of member can, in addition, can change the flags values, add or remove flags and add/remove more admins and members._
 
-* **Leader** _Can make the same as Admin, but can remove and create more regions inside other of same leader, set priority and add others leaders, and add/remove more admins and members. Only the leaders can list regions with **/rp list** and transfer the regio to other players adding other leaders._
+* **Leader** _Can make the same as Admin, but can remove and create more regions inside other of same leader, set priority and add others leaders, and add/remove more admins and members. Only the leaders can list regions with **/rp list** and transfer the region to other players adding other leaders. Only the leaders can put to sell and cancel buys of regions too._
