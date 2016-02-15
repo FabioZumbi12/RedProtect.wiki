@@ -147,3 +147,11 @@ Global flags is only active if theres no regions on player location. This flags 
 ** Deny spawn of animals in this world;
 - **remove-entities-not-allowed-to-spawn**:
 ** Remove entities on chunk load if the flag spawn-animals/monsters is true. *Remove only where no regions claimed;
+
+## Give ADMIN flags to normal users:
+
+You (server owner) can give the admin flag permissions to normal users like player flags. This player will change the given flag permission only for your own regions.
+
+Looking into **plugin.yml** inside RedProtect.jar, on **redprotect.flags.all** you can see all player and admin flags permissions to use.
+
+[Click here to acess the plugin.yml now!](https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/plugin.yml#L43)
