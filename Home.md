@@ -11,6 +11,7 @@ See the index below to get specific help about commands, permissions and more:
   - [Permissions](Permissions)
   - [Commands](Commands) 
   - [Flag Information](Flags)
+  - [Chat Protection](Chat-Protection)
   - [Configuration File](Configuration-File)
   - [Economy System](Economy-System)
   - [Priority System](Priority-System)
