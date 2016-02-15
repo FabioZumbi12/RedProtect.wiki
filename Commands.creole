@@ -11,9 +11,11 @@ All player commands need to be executed inside a region you want to manage and o
 |/rp border||To show the border of region|redprotect.user|
 |/rp rename|**rn**|To rename your region|redprotect.user|
 |/rp addmember <player>|**am**|To add a member in a region|redprotect.user|
-|/rp addowner <player>|**ao**|To promote a member as owner|redprotect.user|
-|/rp removeowner <player>|**ro**|To demote an owner to member|redprotect.user|
+|/rp addadmin <player>|**aa**|To promote a member as admin|redprotect.user|
+|/rp addleader <player>|**al**|To promote a admin or member as leader|redprotect.user|
 |/rp removemember <player>|**rm**|To remove a player from region|redprotect.user|
+|/rp removeadmin <player>|**ra**|To demote an admin to member|redprotect.user|
+|/rp removeleader <player>|**rl**|To demote a player to admin from region|redprotect.user|
 |/rp priority <priority>|**prior**|Set the priority for child regions|redprotect.user|
 |/rp flag info|**fl**|To see the actual flags on your region|redprotect.user|
 |/rp flag|**fl**|Open the flag GUI to change the flags|redprotect.user|
