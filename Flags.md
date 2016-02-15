@@ -155,3 +155,10 @@ You (server owner) can give the admin flag permissions to normal users like play
 Looking into **plugin.yml** inside RedProtect.jar, on **redprotect.flags.all** you can see all player and admin flags permissions to use.
 
 [Click here to acess the plugin.yml now!](https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/plugin.yml#L43)
+
+## Set default flag values
+
+You can set the default values for new region created by player adding the flag values on **config.yml** file.
+Add the flag like the other flags already on config file and neve remove default values of the player flags, only remove and add for admin flags added by you.
+
+See where add your default values [HERE!](https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/config.yml#L179)
