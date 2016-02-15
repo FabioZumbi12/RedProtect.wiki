@@ -3,7 +3,7 @@
 
 Here you can learn how to configure RedProtect to get the maximum RPG experience you can give with your server for your players.
 
-You can download the latest versions of RedProtect on [Official BukkitDev page!](http://dev.bukkit.org/bukkit-plugins/region-protect-plus/)
+You can download the latest versions of RedProtect on [Official BukkitDev page](http://dev.bukkit.org/bukkit-plugins/region-protect-plus/) or on [Spigot Resource Page!](https://www.spigotmc.org/resources/redprotect.15841/)
 
 See the index below to get specific help about commands, permissions and more:
 
