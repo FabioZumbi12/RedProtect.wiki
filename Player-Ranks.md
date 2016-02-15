@@ -1,0 +1,5 @@
+RedProtect have 3 ranks the player can set by the Leaders. This allow the leaders to have more securety if want only player to change flags without risk of remove the region or change the priorities.
+
+* **Member:** _Can build, break blocks, place blocks, open non private chests, interact with all redstones, doors and buttons._
+* **Admin:** _Can make all of member can, in addition, can change the flags values, add or remove flags and add/remove more admins and members._
+* **Leader** _Can make the same as Admin, and can remove and create more regions inside other of same leader, set priority and add others leaders, and add/remove more admins and members. Only the leaders can list regions with **/rp list** and transfer the regio to other players adding other leaders._
