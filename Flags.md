@@ -159,6 +159,12 @@ Looking into **plugin.yml** inside RedProtect.jar, on **redprotect.flags.all** y
 ## Set default flag values
 
 You can set the default values for new region created by player adding the flag values on **config.yml** file.
-Add the flag like the other flags already on config file and neve remove default values of the player flags, only remove and add for admin flags added by you.
+Add the flag like the other flags already on config file and NEVER remove default values of the player flags, only remove and add for admin flags added by you.
 
 See where add your default values [HERE!](https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/config.yml#L179)
+
+## Add ADMIN flags to Flag GUI
+
+If you give permissions for admin flags and want your player to access this flags using the flag GUI (/rp flag), you can add the flag to the list on **config.yml**. The flag GUI ONLY support true/false flags and will trown errors if you add admin flags where not accept true/false values.
+
+See the line where you can add the flags to access from flag GUI [HERE!](https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/config.yml#L199)
