@@ -51,7 +51,8 @@ WARNING - Using convertions tool will write/erase all data where database is tra
 
 ==Regen Command==
 This command uses WorldEdit or AsyncWorldEdit(recommended) to regen regions, and will regen to the world seed. Pay attention: If your world was genareted on old version of minecraft, like 1.7, and you will use this command on 1.8, will generate diferent chunks like generated on 1.7 and where is grass can be water.
-* This command has NO UNDO and regen will regen only RP area, including max y and min y;
+* This command has NO UNDO and regen will regen only RP area, including max y and min y.
+* Theres NO CHANCE of this command regen all your world, but if you turn off the server on regenerating process can damage the world, the risk is same when using //regen command of world edit.
 * Added option to purge regions where on purge you can set to regen that area like as world creation state (if same version from creation of world and regen). This will make a queue to regen the regions in progressive way and if using AWE, will show the status on console. If queue if full, will try to regen on next reboot of server. You can define the max área of regions to regenerate, to avoid server crash on regen big regions. The default value is 1000 of area.
 
 ==Economy:==
