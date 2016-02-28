@@ -38,6 +38,7 @@ All player commands need to be executed inside a region you want to manage and o
 |/rp reload||Reload all configs and language file|redprotect.admin|
 |/rp save-all||To force save all new regions to database|redprotect.admin|
 |/rp load-all||To force load all regions from database|redprotect.admin|
+|/rp regen||Regen a region. Click for more info!|redprotect.admin|
 |/rp ymlToMysql||Transfer all data from yml to Mysql database|Only from console|
 |/rp single-to-files||Convert single world file to regions files|Only from console|
 |/rp files-to-single||Convert region files to single world files|Only from console|
@@ -45,7 +46,12 @@ All player commands need to be executed inside a region you want to manage and o
 |/rp mychunktorp||Convert from MyChunk plugin to RP|Only from console|
 |/rp gptorp||Convert from GriefPrevention plugin to RP|Only from console|
 
-WARNING - Using convertions tool will write/erase all data where database is transfered TO!
+WARNING - Using convertions tool will write/erase all data where database is transfered TO! Then Always make backups of your databases.
+
+==Regen Command==
+This command uses WorldEdit or AsyncWorldEdit(recommended) to regen regions, and will regen to the world seed. Pay attention: If your world was genareted on old version of minecraft, like 1.7, and you will use this command on 1.8, will generate diferent chunks like generated on 1.7 and where is grass can be water.
+** This command has NO UNDO and regen will regen only RP area, including max y and min y;
+** Added option to purge regions where on purge you can set to regen that area like as world creation state (if same version from creation of world and regen). This will make a queue to regen the regions in progressive way and if using AWE, will show the status on console. If queue if full, will try to regen on next reboot of server. You can define the max área of regions to regenerate, to avoid server crash on regen big regions. The default value is 1000 of area.
 
 ==Economy:==
 |=Command|=Alias|=Description|=Permission|
