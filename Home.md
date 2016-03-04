@@ -1,5 +1,5 @@
 ![redprotect-logo](http://areaz12server.net.br/images/red-protect-plus1.png) 
-# Welcome to the RedProtect wiki for KCauldron/Bukkit/Spigot from 1.7.x to 1.8.x!
+# Welcome to the RedProtect wiki for KCauldron/Bukkit/Spigot from 1.7.x to 1.9!
 
 Here you can learn how to configure RedProtect to get the maximum RPG experience you can give with your server for your players.
 
