@@ -30,3 +30,17 @@ Example 1 - Get the region the player is:
         return null;
     }
 If theres no region on player location, the method will return **null**.
+
+Example 2 - Changind a flag:
+
+    Region r = getPlayerRegion(p);
+    if (r != null){
+        r.setFlag("chest",true); //allow others to access chests on region; 
+    }
+
+Example 3 - Allow or deny something if player can build:
+
+    Region r = getPlayerRegion(p);
+    if (r != null && r.canBuild(p)){
+        //do something to allowed players
+    }
