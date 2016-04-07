@@ -1,5 +1,3 @@
-## RedProtect API
-
 RedProtect offer an API to easilly manage the regions, check for flags and player permissions. To start using the API you can import the RedProtect.jar as dependency. No maven atm.
 
 You can check if the Redprotect is present and loaded using the code:
