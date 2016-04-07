@@ -15,14 +15,14 @@ Your players can use a visual gui to change and see easly flag management, and s
 New design:  
 ![](http://i.imgur.com/0uEb07h.png)  
 
-To use this gui the command is **/rp flag** and work only inside region. The player have the permissions to use this command by default but if you need, you can deny the permission **redprotect.own.panel** to deny the visual gui usage.  
+To use this gui the command is **/rp flag** and work only inside region. The player already have the permissions to use this command by default but if you need, you can deny the permission **redprotect.own.panel**.  
 
 If you are admin, or have the permission **redprotect.gui.edit** you can change the position of items and separators on Gui using the command **/rp flag gui-edit [lines-to-add]**.  
 
 Theres 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.  
 
 ***
-## Normal Player Flags:
+## Normal Player Flags (true & false):
 The permissions for this flags is garanted for all players by default.  
 - **PvP**:
 ** Deny damage from other players inside regions, including damage from bows and fishing rods.
@@ -65,6 +65,7 @@ The permissions for this flags is garanted for all players by default.
 ## Admin Flags:
 For players with the permission **redprotect.admin.flag.(flagname)**.  
 Players with admin permissions already have all flag permissions.  
+You can make all admin flags to player flags, only change "admi" to "own" like  **redprotect.own.flag.(flagname)**.  
 
 Any of this flags can be removed using **/rp flag (flag-name) remove**.  
 _For enter-exit command flags you can use {player} and {region} to use region name and player name on commands._
@@ -155,9 +156,11 @@ Global flags is only active if theres no regions on player location. This flags 
 ** Deny spawn of animals in this world;
 - **remove-entities-not-allowed-to-spawn**:
 ** Remove entities on chunk load if the flag spawn-animals/monsters is true. *Remove only where no regions claimed;
+- **Deny-item-usage**:
+** Deny player to use items from list in this world;
+- **Allow-elytra**:
+** Allow/Deny player to equip the elytra. You can configure the elytra boost too;
 
-## Give ADMIN flags to normal users:
-You (server owner) can give the admin flag permissions to normal users like player flags. This player will change the given flag permission only for your own regions.
 
 Looking into **plugin.yml** inside RedProtect.jar, on **redprotect.flags.all** you can see all player and admin flags permissions to use.
 
