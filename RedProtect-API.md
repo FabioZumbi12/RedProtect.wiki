@@ -19,7 +19,7 @@ You can check if the Redprotect is present and loaded using the code on your mai
         }
     }
 
-With we check if the RedProtect is installed and enabled. Now, you need to import the class **RedProtectAPI** to get the region, flags or add flags. 
+With this we check if the RedProtect is installed and enabled. Now, you need to import the class **RedProtectAPI** to get the region, flags or add flags. 
 
 Example 1 - Get the region the player is:
 
