@@ -6,32 +6,29 @@ You can check if the Redprotect is present and loaded using the code:
 
     public static boolean RedProtect;
 
-public MyPluginClass extends JavaPlugin {
-    public void onEnable() {
-        RedProtect = checkRP();
-    }
+    public MyPluginClass extends JavaPlugin {
 
-    private boolean checkRP(){
-    	Plugin pRP = Bukkit.getPluginManager().getPlugin("RedProtect");
-    	if (pRP != null && pRP.isEnabled()){
-    		return true;
-    	}
-    	return false;
+        public void onEnable() {
+            RedProtect = checkRP();
+        }
+
+        private boolean checkRP(){
+        	Plugin pRP = Bukkit.getPluginManager().getPlugin("RedProtect");
+        	if (pRP != null && pRP.isEnabled()){
+        		return true;}
+        	}
+        	return false;}
+        }
     }
-}
 
 With we check if the RedProtect is installed and enabled. Now, you need to import the class **RedProtectAPI** to get the region, flags or add flags. 
 
 Example 1 - Get the region the player is:
 
-public static Region getPlayerRegion(Player p){
-    if (
-}
-
-With we check if the RedProtect is installed and enabled. Now, you need to import the class **RedProtectAPI** to get the region, flags or add flags. 
-
-Example 1 - Get the region the player is:
-
-public static Region getPlayerRegion(Player p){
-    if (
-}
+    public static Region getPlayerRegion(Player p){
+        if (MyPluginClass.RedProtect){
+             return RedProtectAPI.getRegion(p.getLocation());
+        }
+        return null;
+    }
+If theres no region on player location, the method will return **null**.
