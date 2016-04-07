@@ -4,13 +4,12 @@
 # Run the server to generate the configuration, databases and language files.
 # Customize the configuration to all your needs, and use the language file to translate to your localization.
 # Use /rp reload to get changes working.
-# You can use http://dev.bukkit.org/bukkit-plugins/bossbarapi/ to show enter notifications on BossBar.
 
 == - How to protect a region ==
 
-Theres two methods: 
-1 - Claiming with protection blocks;
-2 - With wand tool;
+Theres two methods:\\
+1 - Claiming with protection blocks;\\
+2 - With wand tool;\\
 
 **1 - Claiming with protection blocks:**
 # Surround your house, farm or region with fences or redstone dust (configurable).
