@@ -38,7 +38,7 @@ All player commands need to be executed inside a region you want to manage and o
 |/rp reload||Reload all configs and language file|redprotect.admin|
 |/rp save-all||To force save all new regions to database|redprotect.admin|
 |/rp load-all||To force load all regions from database|redprotect.admin|
-|/rp regen/undo||Regen a region oe undo a regenerated region. [[Click here for more info!|https://github.com/FabioZumbi12/RedProtect/wiki/Commands#regen-command]]|redprotect.admin|
+|/rp regen/undo||Regen a region or undo a regenerated region. [[Click here for more info!|https://github.com/FabioZumbi12/RedProtect/wiki/Commands#regen-command]]|redprotect.admin|
 |/rp ymlToMysql||Transfer all data from yml to Mysql database|Only from console|
 |/rp single-to-files||Convert single world file to regions files|Only from console|
 |/rp files-to-single||Convert region files to single world files|Only from console|
