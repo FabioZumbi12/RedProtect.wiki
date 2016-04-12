@@ -26,6 +26,7 @@ Other permissions:\\
 {{{- redprotect.eco.admin - For admin usage of all commands from economy.}}}\\
 {{{- redprotect.eco.setvalue - To allow set sell value on sell command.}}}\\
 {{{- redprotect.eco.others - To allow sell in name of other player.}}}\\
+{{{- redprotect.eco.bypass- To bypass costs on claim regions.}}}\\
 ----
 
 **Configuration**\\
