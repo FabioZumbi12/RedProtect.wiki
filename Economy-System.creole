@@ -1,6 +1,7 @@
-RedProtect Economy is a new system to allow players to build and sell your ownerd RPs using catalogs, or buying directly on RP location.
-
-This system is in beta and may not be fully implemented at now.
+RedProtect Economy is a new system to allow players to build and sell your ownerd RPs using predefined and customized values per blocks.
+* You can put to sell your regions and if theres more than one leader, the money will be divided to both.
+* You can configure to cost region blocks by player when claiming regions. The value per block is configurable.
+* Hook into Vault to suport the most used aconomy plugins.
 
 ----
 
