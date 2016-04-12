@@ -12,7 +12,7 @@ Theres two methods:\\
 2 - With wand tool;\\
 
 **1 - Claiming with protection blocks:**\\
-//Youtube video: https://www.youtube.com/watch?v=qKIB8UeYiJ4//\\
+//Youtube video: https://www.youtube.com/watch?v=qKIB8UeYiJ4
 
 # Surround your house, farm or region with fences or redstone dust (configurable).
 # Put a sign next or attached to the block you used to surround your region, and write **[rp]** on first line.
