@@ -48,4 +48,5 @@ Example 3 - Allow or deny something if player can build:
 Example 4 - Get the leaders:
 
     Region r = getPlayerRegion(p);
-    List<String> leaders = r.getLeaders(); //If in Online Mode, will return the UUIDs as string!
+    //If in Online Mode, will return the UUIDs as string!
+    List<String> leaders = r.getLeaders();
