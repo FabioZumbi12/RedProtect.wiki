@@ -59,6 +59,10 @@ The permissions for this flags is garanted for all players by default.
 ** Allow mobs to loot block inside regions.
 - **Flow-Damage**:
 ** Allow liquids to damage blocks on flow.
+- **IceForm by Players**:
+** Allow ice form by players using frost walk enchant.
+- **IceForm by Entitys**:
+** Allow ice form by entitys like SnowMan.
 
 ***
 
