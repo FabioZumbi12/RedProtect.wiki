@@ -160,10 +160,12 @@ Global flags is only active if theres no regions on player location. This flags 
 ** Deny spawn of animals in this world;
 - **remove-entities-not-allowed-to-spawn**:
 ** Remove entities on chunk load if the flag spawn-animals/monsters is true. *Remove only where no regions claimed;
-- **Deny-item-usage**:
+- **deny-item-usage**:
 ** Deny player to use items from list in this world;
-- **Allow-elytra**:
+- **allow-elytra**:
 ** Allow/Deny player to equip the elytra. You can configure the elytra boost too;
+- **iceform-by**:
+** Allow/Deny ice form by player/entity on world;
 
 
 Looking into **plugin.yml** inside RedProtect.jar, on **redprotect.flags.all** you can see all player and admin flags permissions to use.
