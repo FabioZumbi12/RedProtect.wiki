@@ -1,8 +1,7 @@
 **Contents:**
-* [Player Flags (Normal)](#normal-player-flags)
+* [Player Flags (Normal)](#normal-player-flags-true--false)
 * [Admin Flags](#admin-flags)
 * [Global Flags (World Flags)](#global-flags)
-* [Give ADMIN flags to normal users](#give-admin-flags-to-normal-users)
 * [Set default flag values](#set-default-flag-values)
 * [Add ADMIN flags to Flag GUI](#add-admin-flags-to-flag-gui)
 
