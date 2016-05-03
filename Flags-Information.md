@@ -1,10 +1,10 @@
 **Contents:**
-* [Player Flags (Normal)](https://github.com/FabioZumbi12/RedProtect/wiki/Flags#normal-player-flags)
-* [Admin Flags](https://github.com/FabioZumbi12/RedProtect/wiki/Flags#admin-flags)
-* [Global Flags (World Flags)](https://github.com/FabioZumbi12/RedProtect/wiki/Flags#global-flags)
-* [Give ADMIN flags to normal users](https://github.com/FabioZumbi12/RedProtect/wiki/Flags#give-admin-flags-to-normal-users)
-* [Set default flag values](https://github.com/FabioZumbi12/RedProtect/wiki/Flags#set-default-flag-values)
-* [Add ADMIN flags to Flag GUI](https://github.com/FabioZumbi12/RedProtect/wiki/Flags#add-admin-flags-to-flag-gui)
+* [Player Flags (Normal)](#normal-player-flags)
+* [Admin Flags](#admin-flags)
+* [Global Flags (World Flags)](#global-flags)
+* [Give ADMIN flags to normal users](#give-admin-flags-to-normal-users)
+* [Set default flag values](#set-default-flag-values)
+* [Add ADMIN flags to Flag GUI](#add-admin-flags-to-flag-gui)
 
 ***
 
