@@ -64,6 +64,8 @@ The permissions for this flags is garanted for all players by default.
 ** Allow ice form by entitys like SnowMan.
 - **Allow Fly**:
 ** If set to false, disable the fly of player on region, and allow again on exit the region.
+- **Deny Teleport**:
+** Allow/Deny player to use enderpearls and chorus fruits in a region.
 
 ***
 
@@ -94,8 +96,6 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 ** To be compatible with other plugins sings and deny bugs like xp sign banks. If you use CHestShop on your server, set the flag in this region to true.
 - **enter**:
 ** Allow/Deny non members to enter in a region. Players with permission "**redprotect.region-enter.(regionName)**" can enter in this region without member or owner state.
-- **enderpearl**:
-** Allow/Deny player to use enderpearls in a region.
 - **mcmmo**:
 ** Allow/Deny leveling and skill abillity usage in a region.
 - **death-back**:
