@@ -5,7 +5,7 @@ All player commands need to be executed inside a region you want to manage and o
 
 |=Command|=Alias|=Description|=Permission|
 |/rp tutorial|**tut**|To show a tutorial on how to protect a region|Default|
-|/rp info|**i**|To see all info about your region(for Owners)|redprotect.own.info/redprotect.infowand|
+|/rp info|**i**|To see all info about your region(for Owners)|redprotect.own.info/ redprotect.infowand|
 |/rp list|**ls**|To see all your regions|redprotect.own.list|
 |/rp delete|**del**|To delete your region|redprotect.own.delete|
 |/rp border||To show the border of region|redprotect.own.border|
