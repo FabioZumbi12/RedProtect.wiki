@@ -25,7 +25,7 @@ Theres two methods:\\
 # Use the command **/rp wand** or give the wand tool with a kit(recommended);
 # With wand tool, choose one corner with right click, and the oposite corner with left click, making a squared region;
 # Use the command **/rp claim [NemoOfRegion] [additional owner]** to claim a region with you as owner. All [] argumments is optional;
-# Admins and OPs can use **/rp define [NemoOfRegion]** to make admin regions with "#server#" as owner. Region name is optional too.
+# Admins and OPs can use **/rp define [NameOfRegion]** or "#server#" to make a server region region (this region will not be removed by purge system and sell system). [NameOfRegion] is optional too.
 
 == - How to make a Village/City ==
 # First, create a big region. Admins can help create this region with wand tool and then set the player as leader with **/rp addleader <playerName>** to be the major of Village/City;
