@@ -67,7 +67,7 @@ The permissions for this flags is garanted for all players by default.
 - **Deny Teleport**:
 ** Allow/Deny player to use enderpearls and chorus fruits in a region.
 - **Clan**:
-** Add or Remove all members of a clan on region as member. Only the clan leader can view and use this flag.
+** Add or Remove all members of a clan on region as member. Only the clan leader can view and use this flag. Requires SimpleClans.
 
 ***
 
@@ -137,7 +137,9 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 - **gamemode**:
 ** Set the gamemode of player on enter region, and back to default gamemode of world on exit.
 - **forcepvp**:
-** If set on region, force the pvp player based on true/false stato of flag. Require PvPManager plugin..
+** If set on region, force the pvp player based on true/false stato of flag. Require PvPManager plugin.
+- **view-distance**:
+** To allow set player view distance per region. Requires latest paperclip.jar.
 
 ## Global Flags:
 Global flags is only active if theres no regions on player location. This flags is located on file "**globalflags.yml**" in plugins/RedProtect folder and can changed only by this file, then use **/rp reload** after changes. For global flags, the player will not receive any messsage and notification about this flags. 
