@@ -1,5 +1,5 @@
 ![redprotect-logo](http://areaz12server.net.br/images/red-protect-plus1.png) 
-# Welcome to the RedProtect wiki for KCauldron/Bukkit/Spigot from 1.7.x to 1.9!
+# Welcome to the RedProtect wiki for KCauldron/Bukkit/Spigot from 1.7.2 to 1.10!
 
 [![down](http://areaz12server.net.br/images/down.png)](http://dev.bukkit.org/bukkit-plugins/region-protect-plus/files/)
 [![source](http://areaz12server.net.br/images/source.png)](https://github.com/FabioZumbi12/RedProtect)
