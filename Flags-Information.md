@@ -66,6 +66,8 @@ The permissions for this flags is garanted for all players by default.
 ** If set to false, disable the fly of player on region, and allow again on exit the region.
 - **Deny Teleport**:
 ** Allow/Deny player to use enderpearls and chorus fruits in a region.
+- **Clan**:
+** Add or Remove all members of a clan on region as member. Only the clan leader can view and use this flag.
 
 ***
 
