@@ -18,7 +18,7 @@ See the index below to get specific help about commands, permissions and more:
   - [Player Ranks](Player-Ranks)
   - [Permissions](Permissions)
   - [Commands](Commands) 
-  - [Flag Information](Flags)
+  - [Region Flag](Region-Flags)
   - [Chat Protection](Chat-Protection)
   - [Configuration File](Configuration-File)
   - [Economy System](Economy-System)
