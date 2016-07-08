@@ -198,7 +198,7 @@ Add the flag like the other flags already on config file and NEVER remove defaul
 See where add your default values [HERE!](https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/config.yml#L179)
 
 ***
-## Add ADMIN flags to Flag GUI:
-If you give permissions for admin flags and want your player to access this flags using the flag GUI (/rp flag), you can add the flag to the list on **config.yml**. The flag GUI ONLY support true/false flags and will trown errors if you add admin flags where not accept true/false values.
+## Set admin flags to Player flags:
+If you give permissions for admin flags and want your players to access this flags using the flag GUI (/rp flag) or command flags, you can add the flag to the list on **config.yml**. The Player flags support true/false flags and will trown errors if you add admin flags where not accept true/false values.
 
 See the line where you can add the flags to access from flag GUI [HERE!](https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/config.yml#L199)
