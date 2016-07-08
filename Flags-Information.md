@@ -28,7 +28,9 @@ The permissions for this flags is garanted for all players by default.
 ** Deny damage from other players inside regions, including damage from bows and fishing rods.
 //This flag can be removed as Admin Flag, to allow other plugins define the pvp in regions, like PvP Diff Timer.//
 - **Chest**:
-** Deny access to chests for non members of a region. Includes protection for all containers.
+** Deny access to chests for non members of a region. Includes protection for all containers except ender chests.
+- **Ender-Chest**:
+** Deny access to ender chests for non members of a region.
 - **Lever**:
 ** Deny use of levers for non members of a region.
 - **Button**:
