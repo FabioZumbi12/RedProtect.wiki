@@ -102,8 +102,8 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 ** Allow/Deny non members to enter in a region. Players with permission "**redprotect.region-enter.(regionName)**" can enter in this region without member or owner state.
 - **mcmmo**:
 ** Allow/Deny leveling and skill abillity usage in a region.
-- **death-back**:
-** To deny player use /back when die and dont back to region with this region, good for games.
+- **can-back**:
+** To deny player use /back when die or exit a region by teleport and dont back to region with this region, good for games.
 - **pvparena**:
 ** Specify if a region is a PvP Arena and deny player with /pvp off enter on this region. PvPManager plugin required.
 - **allow-mod**:
