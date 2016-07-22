@@ -119,9 +119,9 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 - **portal-exit** 
 ** Deny/allow player to across between portal if the region in other side of portal have this flag;
 - **allow-cmds** 
-** This flags work like a WHITELIST and allow only the commands listed on this flags(excluding "/rp"); Eg.: "/rp flag allow-cmds sethome, home, say, backpack"
+** This flags work like a WHITELIST and allow only the commands and argumments listed on this flags(excluding "/rp"); The usage is "/rp flag allow-cmds cmd:[cmd]arg:[argumment] and the "arg:" is optional. Eg.: "/rp flag allow-cmds cmd:sethome arg:home, cmd:home, cmd:say, cmd:backpack".
 - **deny-cmds** 
-** Deny only specified commands on this flag and allow all other commands; Eg.: "/rp flag deny-cmds sethome, home, say, backpack".
+** Deny only specified commands and argumments on this flag and allow all other commands. The usage is "/rp flag deny-cmds cmd:[cmd]arg:[argumment] and the "arg:" is optional. Eg.: "/rp flag deny-cmds cmd:sethome arg:home, cmd:home, cmd:say, cmd:backpack".
 - **allow-place**:
 ** Allow non members to place specific blocks.
 - **allow-break**:
