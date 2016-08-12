@@ -39,17 +39,18 @@ All permissions with "own" can be changed to "admin" to allow non members to man
 |/rp setconfig list||See all changeable configurations sections|redprotect.admin.setconfig|
 |/rp setconfig <configSection> <value>||Change a specified config value|redprotect.admin.setconfig|
 |/rp reload||Reload all configs and language file|redprotect.admin.reload|
+|/rp reload-config||Reload only the configs|redprotect.admin.reload|
 |/rp save-all||To force save all new regions to database|redprotect.admin.save-all|
 |/rp load-all||To force load all regions from database|redprotect.admin.load-all|
 |/rp regen/undo||Regen a region or undo a regenerated region. [[Click here for more info!|https://github.com/FabioZumbi12/RedProtect/wiki/Commands#regen-command]]|redprotect.regen|
 |/rp regenall <player>|**regall**|Regen all player regions|redprotect.regenall|
-|/rp removeall<player>|**remall**|Remove all player regions|redprotect.removeall|
-|/rp ymlToMysql||Transfer all data from yml to Mysql database|Only from console|
+|/rp removeall <player>|**remall**|Remove all player regions|redprotect.removeall|
 |/rp single-to-files||Convert single world file to regions files|Only from console|
 |/rp files-to-single||Convert region files to single world files|Only from console|
 |/rp list-all||Try to list all regions on DB|Only from console|
 |/rp mychunktorp||Convert from MyChunk plugin to RP|Only from console|
 |/rp gptorp||Convert from GriefPrevention plugin to RP|Only from console|
+|/rp ymlToMysql||Transfer all data from yml to Mysql database|Only from console|
 
 
 WARNING - Using convertions tool will write/erase all data where database is transfered TO! Then Always make backups of your databases.
