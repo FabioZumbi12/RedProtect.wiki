@@ -142,6 +142,14 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 ** If set on region, force the pvp player based on true/false stato of flag. Require PvPManager plugin.
 - **view-distance**:
 ** To allow set player view distance per region. Requires latest paperclip.jar.
+- **can-pickup**:
+** Set if players can pickup itens inside a region.
+- **can-drop**:
+** Set if Player can drop itens inside a region.
+- **keep-inventory**:
+** Keep the Player inventory on region.
+- **keep-levels**:
+** Keep the Player levels on region.
 
 ***
 ## Global Flags:
