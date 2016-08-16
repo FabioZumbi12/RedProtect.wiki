@@ -82,6 +82,7 @@ Any of this flags can be removed using **/rp flag (flag-name) remove**.
 _For enter-exit command flags you can use {player} and {region} to use region name and player name on commands._
 - **player-enter-command**:
 ** Execute a command as player when a player enter in a Region.
+>> Usage: /rp flag player-enter-command cmd:<cmd1> arg:<arg1>, cmd:<cmd1> arg:<arg1>, ...
 - **player-exit-command**:
 ** Execute a command as player when a player exit a Region.
 - **server-enter-command**:
