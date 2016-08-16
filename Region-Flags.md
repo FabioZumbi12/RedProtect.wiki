@@ -6,7 +6,7 @@
 * [Set default flag values](#set-default-flag-values)
 * [Set admin flags as Player flags](#set-admin-flags-as-player-flags)
 
-***
+*** ***
 
 All normal player flags are boolean and dont need a value, but can be used true or false. You can find the default flags for new regions on configuration file.  
 Your players can use a visual gui to change and see easly flag management, and see a extended description for each flag:  
@@ -21,7 +21,7 @@ If you are admin, or have the permission **redprotect.gui.edit** you can change 
 
 Theres 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.  
 
-***
+*** ***
 ## Normal Player Flags (true & false):
 The permissions for this flags is garanted for all players by default.  
 
@@ -106,143 +106,143 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 
 ### **player-enter-command:**  
 > Execute a command as player when a player enter in a Region.  
-> Usage: /rp flag player-enter-command cmd1, cmd2, ...  
+> Usage: /rp flag player-enter-command [cmd1], [cmd2], ... 
 
 ### **player-exit-command:**  
 > Execute a command as player when a player exit a Region.  
-> Usage: /rp flag player-exit-command cmd1, cmd2, ...  
+> Usage: /rp flag player-exit-command [cmd1], [cmd2], ... 
 
 ### **server-enter-command:**
 > Execute a command as console when a player enter in a Region.  
-> Usage: /rp flag server-enter-command cmd1, cmd2. ... 
+> Usage: /rp flag server-enter-command [cmd1], [cmd2], ... 
 
 ### **server-exit-command:**
 > Execute a command as console when a player exit a Region.  
-> Usage: /rp flag server-exit-command cmd2, cmd1, ... 
+> Usage: /rp flag server-exit-command [cmd2], [cmd1], ... 
 
 ### **invincible:**
 > Allow players, mobs and villagers to be invincibles on Region.  
-> Usage: /rp flag invincible <true/false> 
+> Usage: /rp flag invincible [true/false] 
 
 ### **minefarm:**
 > Allow players to break all types of blocks ores and only ores.  
-> Usage: /rp flag minefarm <true/false> 
+> Usage: /rp flag minefarm [true/false] 
 
 ### **treefarm:**
 > Allow players to break all types of block trees and only trees.  
-> Usage: /rp flag treefarm <true/false> 
+> Usage: /rp flag treefarm [true/false] 
 
 ### **effetcs:**
 > Allow player inside this regions to have effects when enter the region. On exit clear the effect. The list of effects is [Here!](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html).   
-> Usage: /rp flag effects EFFECT1 AMPLIFFIER, EFFECT2 AMPLIFFIER, ...
+> Usage: /rp flag effects [EFFECT1] [AMPLIFFIER], [EFFECT2] [AMPLIFFIER], ...
 
 ### **sign:**
 > To be compatible with other plugins sings and deny bugs like xp sign banks. If you use CHestShop on your server, set the flag in this region to true.  
-> Usage: /rp flag sign <true/false> 
+> Usage: /rp flag sign [true/false] 
 
 ### **enter:**
 > Allow/Deny non members to enter in a region. Players with permission "**redprotect.region-enter.(regionName)**" can enter in this region without member or owner state.  
-> Usage: /rp flag enter <true/false> 
+> Usage: /rp flag enter [true/false] 
 
 ### **up-skills:**
 > Allow/Deny leveling and skill abillity usage in a region.  
-> Usage: /rp flag up-skills <true/false> 
+> Usage: /rp flag up-skills [true/false] 
 
 ### **can-back:**
 > To deny player use /back when die or exit a region by teleport and dont back to region with this region, good for games.  
-> Usage: /rp flag can-back <true/false> 
+> Usage: /rp flag can-back [true/false] 
 
 ### **pvparena:**
 > Specify if a region is a PvP Arena and deny player with /pvp off enter on this region. PvPManager plugin required.  
-> Usage: /rp flag pvparena <true/false> 
+> Usage: /rp flag pvparena [true/false] 
 
 ### **allow-mod:**
 > This flag is false by default, not allowing interaction with mod itens inside regions. You need to enable only for public machines like spawn, public room, and other public locations. This flag only take effect on Cauldron with mod machines.  
-> Usage: /rp flag allow-mod <true/false> 
+> Usage: /rp flag allow-mod [true/false] 
 
 ### **deny-enter-items:**
 > To deny players with specific itens and armors on inventory to enter on regions.  
-> Usage: /rp flag deny-enter-items <item1>, <item2>, ...
+> Usage: /rp flag deny-enter-items [item1], [item2], ...
 
 ### **allow-enter-items** 
 > To allow players with only specific itens on inventory to enter on regions, other itens on inventory will not allow to enter on region with this flag, including armor.  
-> Usage: /rp flag allow-enter-items <item1>, <item2>, ...
+> Usage: /rp flag allow-enter-items [item1], [item2], ...
 
 ### **allow-create-portal** 
 > This flag deny/allow creation of portals in player regions. This flag deny portal creation if the player is teleporting from nether>overworld too.  
-> Usage: /rp flag allow-create-portal <true/false>
+> Usage: /rp flag allow-create-portal [true/false]
 
 ### **portal-enter** 
 > Deny/allow player to enter on portal.  
-> Usage: /rp flag portal-enter <true/false>
+> Usage: /rp flag portal-enter [true/false]
 
 ### **portal-exit** 
 > Deny/allow player to across between portal if the region in other side of portal have this flag.  
-> Usage: /rp flag portal-exit <true/false>
+> Usage: /rp flag portal-exit [true/false]
 
 ### **allow-cmds** 
 > This flags work like a WHITELIST and allow only the commands and argumments listed on this flags(excluding "/rp"). Using argumments will only check if the command has the argumment, if not the command will run normally.  
-> Usage: /rp flag allow-cmds cmd:<cmd1> arg:<argumment>, cmd:<cmd2> arg:<argumment>, ...
+> Usage: /rp flag allow-cmds cmd:[cmd1] arg:[argumment], cmd:[cmd2] arg:[argumment], ...
 
 ### **deny-cmds** 
 > This flag work like a blacklist and deny only specified commands and argumments on this flag and allow all other commands. Using argumments will only check if the command has the argumment, if not the command will run normally.  
-> Usage: /rp flag deny-cmds cmd:<cmd1> arg:<argumment>, cmd:<cmd2> arg:<argumment>, ...
+> Usage: /rp flag deny-cmds cmd:[cmd1] arg:[argumment], cmd:[cmd2] arg:[argumment], ...
 
 ### **allow-place:**
 > Allow non members to place specific blocks on region. Maybe you need to use Entity Type because entity blocks like itemframes and armor stands. See the block material [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) and entity types [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).  
-> Usage: /rp flag allow-place <BLOCK_TYPE1/ENTITY_TYPE1>, <BLOCK_TYPE2/ENTITY_TYPE2>, ...
+> Usage: /rp flag allow-place [BLOCK_TYPE1/ENTITY_TYPE1], [BLOCK_TYPE2/ENTITY_TYPE2], ...
 
 ### **allow-break:**
 > Allow non members to break specific blocks on region. Maybe you need to use Entity Type because entity blocks like itemframes and armor stands. See the block material [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) and entity types [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).  
-> Usage: /rp flag allow-break <BLOCK_MATERIAL1/ENTITY_TYPE1>, <BLOCK_MATERIAL2/ENTITY_TYPE2>, ...
+> Usage: /rp flag allow-break [BLOCK_MATERIAL1/ENTITY_TYPE1], [BLOCK_MATERIAL2/ENTITY_TYPE2], ...
 
 ### **can-projectiles:**
 > Deny any type of projectiles to be lanched on this region.  
-> Usage: /rp flag can-projectiles <true/false>
+> Usage: /rp flag can-projectiles [true/false]
 
 ### **mob-loot:**
 > Deny any type of grief by monsters, like Enderman and Wither Skull.  
-> Usage: /rp flag mob-loot <true/false>
+> Usage: /rp flag mob-loot [true/false]
 
 ### **can-hunger:**
 > Set to false to deny players hunger up, or down.  
-> Usage: /rp flag can-hunger <true/false>
+> Usage: /rp flag can-hunger [true/false]
 
 ### **player-damage:**
 > Set to false to deny any type of damage to players.  
-> Usage: /rp flag player-damage <true/false>
+> Usage: /rp flag player-damage [true/false]
 
 ### **forcefly:**
 > Force fly in any gamemode on regions with this flag.  
-> Usage: /rp flag forcefly <true/false>
+> Usage: /rp flag forcefly [true/false]
 
 ### **gamemode:**
 > Set the gamemode of player on enter region, and back to default gamemode of world on exit.  
-> Usage: /rp flag gamemode <true/false>
+> Usage: /rp flag gamemode [true/false]
 
 ### **forcepvp:**
 > If set on region, force the pvp player based on true/false stato of flag. Require PvPManager plugin.  
-> Usage: /rp flag forcepvp <true/false>
+> Usage: /rp flag forcepvp [true/false]
 
 ### **view-distance:**
 > To allow set player view distance per region. Requires latest paperclip.jar.  
-> Usage: /rp flag view-distance <true/false>
+> Usage: /rp flag view-distance [true/false]
 
 ### **can-pickup:**
 > Set if players can pickup itens inside a region.  
-> Usage: /rp flag can-pickup <true/false>
+> Usage: /rp flag can-pickup [true/false]
 
 ### **can-drop:**
 > Set if Player can drop itens inside a region.  
-> Usage: /rp flag can-drop <true/false>
+> Usage: /rp flag can-drop [true/false]
 
 ### **keep-inventory:**
 > Keep the Player inventory on region.  
-> Usage: /rp flag keep-inventory <true/false>
+> Usage: /rp flag keep-inventory [true/false]
 
 ### **keep-levels:**
 > Keep the Player levels on region.  
-> Usage: /rp flag keep-levels <true/false>
+> Usage: /rp flag keep-levels [true/false]
 
 
 *** ***
@@ -250,55 +250,55 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 Global flags is only active if theres no regions on player location. This flags is located on file "**globalflags.yml**" in plugins/RedProtect folder and can changed only by this file, then use **/rp reload** after changes. For global flags, the player will not receive any messsage and notification about this flags. 
 
 ### **build:**
-** Allow player to build in this world;
+> Allow player to build in this world;
 
 ### **pvp:**
-** Allow pvp in this world;
+> Allow pvp in this world;
 
 ### **entity-block-damage:**
-** Deny explosive entities to damage blocks in this world;
+> Deny explosive entities to damage blocks in this world;
 
 ### **explosion-block-damage:**
-** Deny tnt to damage blocks in this world;
+> Deny tnt to damage blocks in this world;
 
 ### **fire-block-damage:**
-** Deny fire damage blocks in this world;
+> Deny fire damage blocks in this world;
 
 ### **fire-spread:**
-** Deny fire spread in this world;
+> Deny fire spread in this world;
 
 ### **player-hurt-monsters:**
-** Deny player to hurt monsters in this world;
+> Deny player to hurt monsters in this world;
 
 ### **player-hurt-passives:**
-** Deny player to hurt animals in this world;
+> Deny player to hurt animals in this world;
 
 ### **spawn-monsters:**
-** Deny spawn of monsters in this world;
+> Deny spawn of monsters in this world;
 
 ### **spawn-animals:**
-** Deny spawn of animals in this world;
+> Deny spawn of animals in this world;
 
 ### **remove-entities-not-allowed-to-spawn:**
-** Remove entities on chunk load if the flag spawn-animals/monsters is true. *Remove only where no regions claimed;
+> Remove entities on chunk load if the flag spawn-animals/monsters is true. *Remove only where no regions claimed;
 
 ### **deny-item-usage:**
-** Deny player to use items from list in this world;
+> Deny player to use items from list in this world;
 
 ### **allow-elytra:**
-** Allow/Deny player to equip the elytra. You can configure the elytra boost too;
+> Allow/Deny player to equip the elytra. You can configure the elytra boost too;
 
 ### **iceform-by:**
-** Allow/Deny ice form by player/entity on world;
+> Allow/Deny ice form by player/entity on world;
 
 
 Looking into **plugin.yml** inside RedProtect.jar, on **redprotect.flags.all** you can see all player and admin flags permissions to use.
 
 [Click here to acess the plugin.yml now!](https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/plugin.yml#L43)
 
-***
+*** ***
 ## Change Sign Flags
-Your player can change the flag value using signs, instead of **GUI** and **/rp flag <flag>** command.
+Your player can change the flag value using signs, instead of **GUI** and **/rp flag [flag>** command.
 Put a sign inside RedProtect region to use the sign flags.
 
 Put **[flag]** on first line, and the **flag name** on second line. The other line will be completed on place the sign:
@@ -306,14 +306,14 @@ Put **[flag]** on first line, and the **flag name** on second line. The other li
 
 If you rename the region, you need to place the sign again. if you change the flag using GUI or command, this will update the sign at the same time.
 
-***
+*** ***
 ## Set default flag values:
 You can set the default values for new region created by player adding the flag values on **config.yml** file.
 Add the flag like the other flags already on config file and NEVER remove default values of the player flags, only remove and add for admin flags added by you.
 
 See where add your default values [HERE!](https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/config.yml#L179)
 
-***
+*** ***
 ## Set admin flags as Player flags:
 If you give permissions for admin flags and want your players to access this flags using the flag GUI (/rp flag) or command flags, you can add the flag to the list on **config.yml**. The Player flags support true/false flags and will trown errors if you add admin flags where not accept true/false values.
 
