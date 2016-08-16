@@ -152,7 +152,7 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 ### **enter:**
 > Allow/Deny non members to enter in a region. Players with permission "**redprotect.region-enter.(regionName)**" can enter in this region without member or admin ranks.  
 > **Usage:** /rp flag enter [true/false]  
-> **Permission:** redprotect.admin.flag.enter
+> **Permission:** redprotect.admin.flag.enter  
 > **Permission to enter on region:** redprotect.region-enter.[region-name]
 
 ### **up-skills:**
