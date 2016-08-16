@@ -22,7 +22,7 @@ If you are admin, or have the permission **redprotect.gui.edit** you can change 
 Theres 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.  
 
 *** ***
-## Normal Player Flags (true & false):
+# Normal Player Flags (true & false):
 The permissions for this flags is garanted for all players by default.  
 
 ### **PvP:**
@@ -96,7 +96,7 @@ The permissions for this flags is garanted for all players by default.
 
 
 *** ***
-## Admin Flags:
+# Admin Flags:
 For players with the permission **redprotect.admin.flag.(flagname)**.  
 Players with admin permissions already have all flag permissions.  
 You can make all admin flags to player flags, only change "admi" to "own" like  **redprotect.own.flag.(flagname)**.  
@@ -282,7 +282,7 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 
 
 *** ***
-## Global Flags:
+# Global Flags:
 Global flags is only active if theres no regions on player location. This flags is located on file "**globalflags.yml**" in plugins/RedProtect folder and can changed only by this file, then use **/rp reload** after changes. For global flags, the player will not receive any messsage and notification about this flags. 
 
 ### **build:**
@@ -343,14 +343,14 @@ Put **[flag]** on first line, and the **flag name** on second line. The other li
 If you rename the region, you need to place the sign again. if you change the flag using GUI or command, this will update the sign at the same time.
 
 *** ***
-## Set default flag values:
+# Set default flag values:
 You can set the default values for new region created by player adding the flag values on **config.yml** file.
 Add the flag like the other flags already on config file and NEVER remove default values of the player flags, only remove and add for admin flags added by you.
 
 See where add your default values [HERE!](https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/config.yml#L179)
 
 *** ***
-## Set admin flags as Player flags:
+# Set admin flags as Player flags:
 If you give permissions for admin flags and want your players to access this flags using the flag GUI (/rp flag) or command flags, you can add the flag to the list on **config.yml**. The Player flags support true/false flags and will trown errors if you add admin flags where not accept true/false values.
 
 See the line where you can add the flags to access from flag GUI and flag commands [HERE!](https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/config.yml#L215)
