@@ -121,7 +121,7 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 
 ### **server-exit-command:**
 > Execute a command as console when a player exit a Region.  
-> **Usage:** /rp flag server-exit-command [cmd2], [cmd1], ...  
+> **Usage:** /rp flag server-exit-command [cmd1], [cmd2], ...  
 > **Permission:** redprotect.admin.flag.server-exit-command
 
 ### **invincible:**
