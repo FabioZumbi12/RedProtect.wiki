@@ -114,7 +114,7 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 
 ### **server-enter-command:**
 > Execute a command as console when a player enter in a Region.  
-> Usage: /rp flag player-exit-command cmd1, cmd2. ... 
+> Usage: /rp flag server-enter-command cmd1, cmd2. ... 
 
 ### **server-exit-command:**
 > Execute a command as console when a player exit a Region.  
