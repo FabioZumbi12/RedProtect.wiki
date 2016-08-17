@@ -340,7 +340,7 @@ Global flags is only active if theres no regions on player location. This flags 
 > Execute commands on player exit the world;
 
 ### **command-ranges:**
-> Deny players to use commands out of min y and max y;
+> Deny players to use commands out of min y and max y. Add as many commands you want with miny, maxy and message values;  
 
 
 Looking into **plugin.yml** inside RedProtect.jar, on **redprotect.flags.all** you can see all player and admin flags permissions to use.
