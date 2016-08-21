@@ -287,8 +287,8 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 
 ### **can-death:**
 > Deny player death if the health is equals to 1. The player still getting damage ulteil reach 1 of health(diferent to flag "Invincible").  
-> **Usage:** /rp can-death [true/false] 
-> **Permission:** redprotect.admin.flag.can-death
+> **Usage:** /rp can-death [true/false]  
+> **Permission:** redprotect.admin.flag.can-death  
 
 
 *** ***
