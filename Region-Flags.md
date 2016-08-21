@@ -280,6 +280,16 @@ _For enter-exit command flags you can use {player} and {region} to use region na
 > **Usage:** /rp flag keep-levels [true/false]  
 > **Permission:** redprotect.admin.flag.keep-levels
 
+### **cmd-onhealth:**
+> Execute the commands defined on this flag if the player has health equals or lower than defined on flag.  
+> **Usage:** /rp cmd-onhealth health:[0-20] cmd:[cmd1],health:[0-20] cmd:[cmd2], ...  
+> **Permission:** redprotect.admin.flag.cmd-onhealth
+
+### **can-death:**
+> Deny player death if the health is equals to 1. The player still getting damage ulteil reach 1 of health(diferent to flag "Invincible").  
+> **Usage:** /rp can-death [true/false] 
+> **Permission:** redprotect.admin.flag.can-death
+
 
 *** ***
 # Global Flags:
