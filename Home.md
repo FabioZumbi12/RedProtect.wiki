@@ -22,5 +22,6 @@ See the index below to get specific help about commands, permissions and more:
   - [Chat Protection](Chat-Protection)
   - [Configuration File](Configuration-File)
   - [Economy System](Economy-System)
+  - [Rent System](Rent-System)
   - [Priority System](Priority-System)
   - [Tips](Tips)
