@@ -35,3 +35,13 @@ The file configuration for economy system.
 You can find a default economy.yml file [[https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/economy.yml]]
 
 After change this file, you can reload RedProtect to get the changes work.
+
+**Rent System**\\
+The rent system allow your player to rent for regions and self renew their rented regions.
+
+**Commands**\\
+|=Command|=Alias|=Description|=Permission|
+|/rp renew-rent|ren-rent|To renew a rent|redprotect.renewrent|
+|/rp add-rent|addrent [player] [value] [date]|To add a player in a region for rent|redprotect.addrent|
+|/rp del-rent|delrent [player]|To remove a player from a rented region|redprotect.delrent|
+|/rp edit-rent|editrent [player] [value/date]|To edit a rent on region|redprotect.editrent|
