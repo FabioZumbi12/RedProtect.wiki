@@ -51,5 +51,5 @@ Other options are on **region-settings > rent**. See on config file: [[Click her
 |/rp del-rent [player]|delrent|To remove a player from a rented region|redprotect.delrent|
 |/rp edit-rent [player] [value/date]|editrent|To edit a rent on region|redprotect.editrent|
 
-Other permissions:
+Other permissions:\\
 {{{- redprotect.rent.others- To add, del and edit rent in other player regions.}}}\\
