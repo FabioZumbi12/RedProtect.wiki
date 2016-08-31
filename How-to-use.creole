@@ -28,7 +28,7 @@ Theres two modes:\\
 # Create more regions inside another region to create a village, or a city, then give owner for other player in this regions.
 
 == 2 - With wand tool: ==
-//Permission to use this method not given by default. Give the permission **redprotect.own.claim** to allow players to this method.//
+
 # Use the command **/rp wand** or give the wand tool with a kit(recommended);
 # With wand tool, choose one corner with right click, and the oposite corner with left click, making a squared region;
 # Use the command **/rp claim [NemoOfRegion] [additional owner]** to claim a region with you as owner. All [] argumments is optional;
