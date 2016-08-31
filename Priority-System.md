@@ -5,8 +5,8 @@ The priority system its easy to use:
 ***
 
 _The basic is:_
-* _Main region is the lower priority;_
-* _Children regions is the high priority;_
+* _Main region is the lower priority (bigger regions);_
+* _Children regions is the high priority (little regions inside that bigger);_
 
 
 ***
