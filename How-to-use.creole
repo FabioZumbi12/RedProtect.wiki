@@ -5,7 +5,7 @@
 # Customize the configuration to all your needs, and use the language file to translate to your localization.
 # Use /rp reload to get changes working.
 
-== - How to protect a region ==
+== - How to protect/claim a region ==
 
 Theres two modes:\\
 1 - [[Claiming with protection blocks;|https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#1---claiming-with-protection-blocks]]\\
