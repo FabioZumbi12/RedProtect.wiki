@@ -14,15 +14,15 @@ _The basic is:_
 The priorities are auto assigned based on region sizes.
 
 ## Normal areas getting block limits:
-Are single regions, both as high priorities.
+Are single regions, both as high priorities.  
 ![](http://image.prntscr.com/image/19596c0883ba4be68157d9fd35a5f9e2.jpeg)
 
 ## Main and child NOT getting block limits:
-In this case, te child region dont discount block from player block limits.
+In this case, te child region dont discount block from player block limits. The main region need to be the same leader, othewise will discount both block limits.
 ![](http://image.prntscr.com/image/a16ab7bee25145d6acd2bab8eb66826e.jpeg)
 
 ## Main and child getting block limits:
-If the region is partially inside other region, will discount the full area and not partial.
+If the region is partially inside other region, will discount the full area and not partial.  
 ![](http://image.prntscr.com/image/6e8e7dd574894518ab27443d12641607.jpeg)
 ***
 
