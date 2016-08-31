@@ -11,7 +11,7 @@ Theres two modes:\\
 1 - [[Claiming with protection blocks;|https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#1---claiming-with-protection-blocks]]\\
 2 - [[With wand tool;|https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#2---with-wand-tool]]\\
 
-//* Change the claim method on configuration file in "region-settings > claim-mode"//\\
+//* Change the claim method on configuration file in "region-settings > claim-mode". The permissions is not necessary and was removed.//\\
 
 
 ----
