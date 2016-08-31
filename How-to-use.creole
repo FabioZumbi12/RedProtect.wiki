@@ -1,4 +1,4 @@
-== - Installation ==
+= - Installation =
 
 # Download and copy the RedProtect.jar to your plugins folder.
 # Run the server to generate the configuration, databases and language files.
@@ -18,7 +18,7 @@ Theres two modes:\\
 
 
 
-== 1 - Claiming with protection blocks: ==
+=== 1 - Claiming with protection blocks: ===
 //Youtube video: https://www.youtube.com/watch?v=qKIB8UeYiJ4
 
 # Surround your house, farm or region with fences or redstone dust (configurable).
@@ -27,7 +27,7 @@ Theres two modes:\\
 # Use the 3 and 4 lines to add friends as owners on your region, or leave blank if you want to add after.
 # Create more regions inside another region to create a village, or a city, then give owner for other player in this regions.
 
-== 2 - With wand tool: ==
+=== 2 - With wand tool: ===
 
 # Use the command **/rp wand** or give the wand tool with a kit(recommended);
 # With wand tool, choose one corner with right click, and the oposite corner with left click, making a squared region;
