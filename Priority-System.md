@@ -2,7 +2,7 @@ Priority system allow players to create villages, comunities, cities or big regi
 
 The priority system its easy to use:
 
-1. Regions insde other regions dont discount the block values fo player limits.
+1. Regions insde other regions dont discount the block values of player limits.
 1. When you create a region, the priority is automatic assigned to 0(zero).
 1. If you is creating a region inside other (child region), your new region will get positive priority.
 1. Positive PRIORITY will give the player all effects from this child region, ignoring all flags from main region, including allow to build, break and all as same of single region.
