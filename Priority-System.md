@@ -2,9 +2,14 @@ Priority system allow players to create villages, comunities, cities or big regi
 
 The priority system its easy to use:
 
+***
+
 _The basic is:_
-_* Main region is the lower priority;_
-_* Children regions is the high priority;_
+* _Main region is the lower priority;_
+* _Children regions is the high priority;_
+
+
+***
 
 1. Regions insde other regions dont discount the block values of player limits.
 1. When you create a region, the priority is automatic assigned to 0(zero).
