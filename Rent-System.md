@@ -8,10 +8,10 @@ Other options are on **region-settings > rent**. See on config file: [[Click her
 
 Command|Alias|Description|Permission
 ------ | --- | --------- | --------
-/rp renew-rent | ren-rent | To renew a rent | redprotect.renewrent
-/rp add-rent [player] [value] [date] [member,admin or leader]|addrent|To add a player in a region for rent|redprotect.addrent
-/rp del-rent [player]|delrent|To remove a player from a rented region|redprotect.delrent
-/rp edit-rent [player] [value/date]|editrent|To edit a rent on region|redprotect.editrent
+/rp renew-rent | ren-rent | To renew a rent | redprotect.renew-rent
+/rp add-rent [player] [value] [date] [member,admin or leader]|addrent|To add a player in a region for rent|redprotect.add-rent
+/rp del-rent [player]|delrent|To remove a player from a rented region|redprotect.del-rent
+/rp edit-rent [player] [value/date]|editrent|To edit a rent on region|redprotect.edit-rent
 
 Other permissions:  
 > redprotect.rent.others - To add, del and edit rent in other player regions.
