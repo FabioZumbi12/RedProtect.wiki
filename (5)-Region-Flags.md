@@ -102,7 +102,7 @@ Players with admin permissions already have all flag permissions.
 You can make all admin flags to player flags, only change "admi" to "own" like  **redprotect.own.flag.(flagname)**.  
 
 Any of this flags can be removed using **/rp flag (flag-name) remove**.  
-_For enter-exit command flags you can use {player} and {region} to use region name and player name on commands._
+_For some flags you can use {player} and {region} to use region name and player name on commands._
 
 ### **player-enter-command:**  
 > Execute a command as player when a player enter in a Region.  
