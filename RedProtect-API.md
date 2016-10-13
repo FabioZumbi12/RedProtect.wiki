@@ -13,9 +13,9 @@ You can check if the Redprotect is present and loaded using the code on your mai
         private boolean checkRP(){
         	Plugin pRP = Bukkit.getPluginManager().getPlugin("RedProtect");
         	if (pRP != null && pRP.isEnabled()){
-        		return true;}
+        		return true;
         	}
-        	return false;}
+        	return false;
         }
     }
 
