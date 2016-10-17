@@ -11,3 +11,5 @@
 Here you can learn how to configure RedProtect to get the maximum RPG experience you can give with your server for your players.
 
 You can download the latest versions of RedProtect on [Official BukkitDev page](http://dev.bukkit.org/bukkit-plugins/region-protect-plus/) or on [Spigot Resource Page!](https://www.spigotmc.org/resources/redprotect.15841/)
+
+### Warning: Some info in this WIKI its only for Bukkit/Spigot version! For sponge permissions and commands follow the [RedProtect Sponge Page](https://forums.spongepowered.org/t/shield-anti-grief-redprotect-1-8-9-1-10-2/11846)!
