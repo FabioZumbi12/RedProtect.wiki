@@ -1,6 +1,10 @@
 ![redprotect-logo](http://dev.bukkit.org/media/images/90/211/red-protect-plus1.png) 
 # Welcome to the RedProtect wiki for KCauldron/Bukkit/Spigot from 1.7.2 to 1.10+!
 
+
+### _Warning: Some info in this WIKI only applys for Bukkit/Spigot version! For sponge permissions and commands follow the [RedProtect Sponge Page](https://forums.spongepowered.org/t/shield-anti-grief-redprotect-1-8-9-1-10-2/11846)!_
+
+
 [![down](http://dev.bukkit.org/media/images/90/204/down.png)](http://dev.bukkit.org/bukkit-plugins/region-protect-plus/files/)
 [![source](http://dev.bukkit.org/media/images/90/208/source.png)](https://github.com/FabioZumbi12/RedProtect)
 [![snaps](http://dev.bukkit.org/media/images/90/207/snaps.png)](https://app.wercker.com/#applications/56d88e7b9d5cf1b573178c87)  
@@ -11,5 +15,3 @@
 Here you can learn how to configure RedProtect to get the maximum RPG experience you can give with your server for your players.
 
 You can download the latest versions of RedProtect on [Official BukkitDev page](http://dev.bukkit.org/bukkit-plugins/region-protect-plus/) or on [Spigot Resource Page!](https://www.spigotmc.org/resources/redprotect.15841/)
-
-### Warning: Some info in this WIKI its only for Bukkit/Spigot version! For sponge permissions and commands follow the [RedProtect Sponge Page](https://forums.spongepowered.org/t/shield-anti-grief-redprotect-1-8-9-1-10-2/11846)!
