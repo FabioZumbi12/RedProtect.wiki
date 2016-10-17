@@ -2,7 +2,7 @@
 # Welcome to the RedProtect wiki for KCauldron/Bukkit/Spigot from 1.7.2 to 1.10+!
 
 
-### _Warning: Some info in this WIKI only applys for Bukkit/Spigot version! For sponge permissions and commands follow the [RedProtect Sponge Page](https://forums.spongepowered.org/t/shield-anti-grief-redprotect-1-8-9-1-10-2/11846)!_
+### _Warning: Some info in this WIKI only apply for Bukkit/Spigot version! For sponge permissions and commands follow the [RedProtect Sponge Page](https://forums.spongepowered.org/t/shield-anti-grief-redprotect-1-8-9-1-10-2/11846)!_
 
 
 [![down](http://dev.bukkit.org/media/images/90/204/down.png)](http://dev.bukkit.org/bukkit-plugins/region-protect-plus/files/)
