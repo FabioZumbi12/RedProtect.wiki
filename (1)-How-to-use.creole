@@ -13,6 +13,11 @@ Theres two modes:\\
 
 //* Change the claim method on configuration file in "region-settings > claim-mode". The permissions is not necessary and was removed.//\\
 
+**The claim modes are:**
+* **BLOCK**: Use blocks to claim region;
+* **WAND**: Use wand tool to claim regions;
+* **BOTH**: Use blocks and wnad to claim regions;
+
 
 ----
 
