@@ -99,7 +99,7 @@ The permissions for this flags is garanted for all players by default.
 # Admin Flags:
 For players with the permission **redprotect.admin.flag.(flagname)**.  
 Players with admin permissions already have all flag permissions.  
-You can make all admin flags to player flags, only change "admi" to "own" like  **redprotect.own.flag.(flagname)**.  
+You can make all admin flags available to normal player flags, only remove"admin" from admin permission like  **redprotect.flag.(flagname)**.  
 
 Any of this flags can be removed using **/rp flag (flag-name) remove**.  
 _For some flags you can use {player} and {region} to use region name and player name on commands._
