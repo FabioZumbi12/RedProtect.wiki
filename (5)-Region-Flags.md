@@ -294,7 +294,7 @@ _For some flags you can use {player} and {region} to use region name and player 
 > **Permission:** redprotect.admin.flag.can-death  
 
 ### **max-players:**
-> Will alow players to enter in this region until the tptal of players inside dont reach the max-players set in this flag. Region members will bypass this flag, but will kick a random non member of region.  
+> Will allow players to enter in this region until the total of players inside dont reach the max-players set in this flag. Region members will bypass this flag, but will kick a random non member of region.  
 > **Usage:** /rp flag max-players [positive number]  
 > **Permission:** redprotect.admin.flag.max-players
 
