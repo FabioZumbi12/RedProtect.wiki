@@ -94,6 +94,9 @@ The permissions for this flags is garanted for all players by default.
 ### **Clan:**
 > Add or Remove all members of a clan on region as member. Only the clan leader can view and use this flag. Requires SimpleClans.
 
+### **Can-Grow:**
+> Change if farms inside this region can grow or not.
+
 
 *** ***
 # Admin Flags:
@@ -290,6 +293,15 @@ _For some flags you can use {player} and {region} to use region name and player 
 > **Usage:** /rp flag can-death [true/false]  
 > **Permission:** redprotect.admin.flag.can-death  
 
+### **max-players:**
+> Will alow players to enter in this region until the tptal of players inside dont reach the max-players set in this flag. Region members will bypass this flag, but will kick a random non member of region.  
+> **Usage:** /rp flag max-players [positive number]  
+> **Permission:** redprotect.admin.flag.max-players
+
+### **cropsfarm:**
+> Allow player to break all types of crops and suggar cane farms.  
+> **Usage:** /rp flag cropsfarm [true/false]  
+> **Permission:** redprotect.admin.flag.cropsfarm
 
 *** ***
 # Global Flags:
