@@ -16,7 +16,7 @@ Redprotect comes with a pre-maded house in schematic format (WorldEdit exported 
 * A claim will be created following the size of schematic (yes, you can use any schematic you want);
 * The house will be pasted only on ground and if the base have 50% of solid blocks;
 * The player can delete this claim following the claims amount set on config.yml;
-* On config.yml you can choose if will use worldedit or own RedProtect system to paste the schematic. For, using RP system will not paste sign lines, chest items and other tile entities dependent blocks. Its recomended to use WorldEdit option.
+* On config.yml you can choose if will use worldedit or own RedProtect system to paste the schematic. For now, using RP system will not paste sign lines, chest items and other thinks like tile entities dependent blocks. Its recomended to use WorldEdit option.
 
 == - How to protect/claim a region ==
 
