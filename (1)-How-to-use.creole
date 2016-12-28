@@ -5,6 +5,19 @@
 # Customize the configuration to all your needs, and use the language file to translate to your localization.
 # Use /rp reload to get changes working.
 
+== - Allow players to paste your first House ==
+{{http://image.prntscr.com/image/6536804780c34757949b0351a78e1ec7.jpeg|first house}}
+
+Redprotect comes with a pre-maded house in schematic format (WorldEdit exported file) to allow players to place your first PROTECTED home in your servers.
+
+* To allow player to use this feature you only need to give to your players/default group the permission **redprotect.start**;
+* The player need to have 0 (zero) claims to use this command, and this action cant be undone and can be use only one time;
+* To paste, the player need to use **/rp start**, and then **/rp ok** after read the note and confirm;
+* A claim will be created following the size of schematic (yes, you can use any schematic you want);
+* The house will be pasted only on ground and if the base have 50% of solid blocks;
+* The player can delete this claim following the claims amount set on config.yml;
+* On config.yml you can choose if will use worldedit or own RedProtect system to paste the schematic. For, using RP system will not paste sign lines, chest items and other tile entities dependent blocks. Its recomended to use WorldEdit option.
+
 == - How to protect/claim a region ==
 
 Theres two modes:\\
