@@ -11,7 +11,7 @@
 Redprotect comes with a pre-maded house in schematic format (WorldEdit exported file) to allow players to place your first PROTECTED home in your servers.
 
 * To allow player to use this feature you only need to give to your players/default group the permission **redprotect.start**;
-* The player need to have 0 (zero) claims to use this command, and this action cant be undone and can be use only one time;
+* The player need to have 0 (zero) claims to use this command, and this action cant be undone and can be used only one time;
 * To paste, the player need to use **/rp start**, and then **/rp ok** after read the note and confirm;
 * A claim will be created following the size of schematic (yes, you can use any schematic you want);
 * The house will be pasted only on ground and if the base have 50% of solid blocks;
