@@ -303,6 +303,11 @@ _For some flags you can use {player} and {region} to use region name and player 
 > **Usage:** /rp flag cropsfarm [true/false]  
 > **Permission:** redprotect.admin.flag.cropsfarm
 
+### **spawn-wither:**
+> Allow player to spawn a wither using blocks.  
+> **Usage:** /rp flag spawn-wither [true/false]  
+> **Permission:** redprotect.admin.flag.spawn-wither
+
 *** ***
 # Global Flags:
 Global flags is only active if theres no regions on player location. This flags is located on file "**globalflags.yml**" in plugins/RedProtect folder and can changed only by this file, then use **/rp reload** after changes. For global flags, the player will not receive any messsage and notification about this flags. 
