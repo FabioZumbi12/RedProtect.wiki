@@ -23,7 +23,8 @@ Theres 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.
 
 *** ***
 # Normal Player Flags (true & false):
-The permissions for this flags is garanted for all players by default.  
+- The permissions for this flags is garanted for all players by default.  
+- The default values for this flags in on configuration file.  
 
 ### **PvP:**
 > Deny damage from other players inside regions, including damage from bows and fishing rods. _This flag can be removed as Admin Flag, to allow other plugins define the pvp in regions, like PvP Diff Timer._
