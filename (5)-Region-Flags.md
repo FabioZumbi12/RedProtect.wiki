@@ -370,6 +370,18 @@ Global flags is only active if theres no regions on player location. This flags 
 ### **command-ranges:**
 > Deny players to use commands out of min y and max y. Add as many commands you want with miny, maxy and message values;  
 
+### **allow-changes-of|water-flow|lava-flow|leaves-decay|flow-damage:**
+> Allow/deny fluids or fisics change the world.  
+
+### **invincible:**
+> Set if players and passive mobs can death or get damage on wilderness.   
+
+### **player-canpickup:**
+> Set if players can pickup itens in wilderness.   
+
+### **player-candrop:**
+> Set if players can drop itens in wilderness.  
+
 
 Looking into **plugin.yml** inside RedProtect.jar, on **redprotect.flags.all** you can see all player and admin flags permissions to use.
 
