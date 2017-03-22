@@ -370,8 +370,11 @@ Global flags is only active if theres no regions on player location. This flags 
 ### **command-ranges:**
 > Deny players to use commands out of min y and max y. Add as many commands you want with miny, maxy and message values;  
 
+### **liquid-flow:**
+> Allow/deny liquid to flow. 
+
 ### **allow-changes-of|water-flow|lava-flow|leaves-decay|flow-damage:**
-> Allow/deny fluids or fisics change the world.  
+> Allow/deny fluids or fisics change/damage the world.  
 
 ### **invincible:**
 > Set if players and passive mobs can death or get damage on wilderness.   
