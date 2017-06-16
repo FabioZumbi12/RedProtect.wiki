@@ -409,6 +409,6 @@ See where add your default values [HERE!](https://github.com/FabioZumbi12/RedPro
 
 *** ***
 # Set admin flags as Player flags:
-If you give permissions for admin flags and want your players to access this flags using the flag GUI (/rp flag) or command flags, you can add the flag to the list on **config.yml**. The Player flags support true/false flags and will trown errors if you add admin flags where not accept true/false values.
+If you give permissions for admin flags and want your players to access this flags using the flag GUI (/rp flag) or command flags, you can add the flag to the **enabled-flags** list on **config.yml** and adding a default flag value. The Player flags support true/false flags and will trown errors if you add admin flags where not accept true/false values.
 
 See the line where you can add the flags to access from flag GUI and flag commands [HERE!](https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/config.yml#L215)
