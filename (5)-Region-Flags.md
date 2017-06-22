@@ -26,77 +26,86 @@ Theres 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.
 - The permissions for this flags is garanted for all players by default.  
 - The default values for this flags in on configuration file.  
 
-### **PvP:**
+### **pvp:**
 > Deny damage from other players inside regions, including damage from bows and fishing rods. _This flag can be removed as Admin Flag, to allow other plugins define the pvp in regions, like PvP Diff Timer._
 
-### **Chest:**
+### **chest:**
 > Deny access to chests for non members of a region. Includes protection for all containers except ender chests.
 
-### **Ender-Chest:**
+### **ender-chest:**
 > Deny access to ender chests for non members of a region.
 
-### **Lever:**
+### **lever:**
 > Deny use of levers for non members of a region.
 
-### **Button:**
+### **button:**
 > Deny use of Wood and Stone Buttons for non members of a region.
 
-### **Door:**
+### **door:**
 > Deny open/close all doors in a region for non members of a region. Include trapdoors and all fences gates types.
 
-### **Spawn-Monsters:**
+### **spawn-monsters:**
 > Deny Monsters spawning in a protected region. Include Monsters Spawners.
 
-### **Spawn-Animals:**
+### **spawn-animals:**
 > Deny anima spawning in a protected region. Include Animals Spawners.
 
-### **Passive:**
+### **passives:**
 > Deny interact, damage or mount on passive mobs in a region from non members.
 
-### **Flow:**
+### **flow:**
 > Deny Water and Lava flows in a region. Include protection for child regions, where flow from child region dont overlaps master regions.
 
-### **Fire:**
+### **fire:**
 > Deny fire spread, fire and explosions damage for all blocks in a region.
 
-### **Minecart:**
+### **minecart:**
 > Allow non members to place and break Minecart/Boats on region.
 
-### **Allow-Home:**
+### **allow-home:**
 > Allow non members use the command /sethome and teleport to region using /home.
 
-### **Allow-MagicCarpet:**
+### **allow-magiccarpet:**
 > Allow non members to walk with MagicCarpets inside a region.
 
-### **Smart-Door:**
+### **smart-door:**
 > Allow players with door or build permissions to open iron doors/trapdoors without redstone, and open all types of doors as double doors.
 
-### **Allow-Potions:**
-> Allow usage od potions and splash potin on region.
+### **use-potions:**
+> Allow usage of potions and splash potin on region.
 
-### **Mob-Loot:**
+### **mob-loot:**
 > Allow mobs to loot block inside regions.
 
-### **Flow-Damage:**
+### **flow-damage:**
 > Allow liquids to damage blocks on flow.
 
-### **IceForm by Players:**
+### **iceform-player:**
 > Allow ice form by players using frost walk enchant.
 
-### **IceForm by Entitys:**
+### **iceform-world:**
 > Allow ice form by entitys like SnowMan.
 
-### **Allow Fly:**
+### **allow-fly:**
 > If set to false, disable the fly of player on region, and allow again on exit the region.
 
-### **Deny Teleport:**
+### **teleport:**
 > Allow/Deny player to use enderpearls and chorus fruits in a region.
 
-### **Clan:**
+### **clan:**
 > Add or Remove all members of a clan on region as member. Only the clan leader can view and use this flag. Requires SimpleClans.
 
-### **Can-Grow:**
+### **can-grow:**
 > Change if farms inside this region can grow or not.
+
+### **allow-spawners:**
+> Allow non members of a region to place or remove Spanwers(If allowed by plug-ins. This will not force to drop the spawners).
+
+### **leaves-decay:**
+> Change if leaves will decay or not inside regions.
+
+### **allow-effects:**
+> Allow player to have effects (by potion or region effects) inside regions. Any potion effects will be removed if **false**.
 
 
 *** ***
