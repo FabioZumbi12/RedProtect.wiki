@@ -19,6 +19,7 @@ All permissions with "own" can be changed to "admin" to allow non members to man
 |/rp removemember <player>|**rm**|To remove a player from region|redprotect.own.removemember|
 |/rp removeadmin <player>|**ra**|To demote an admin to member|redprotect.own.removeadmin|
 |/rp removeleader <player>|**rl**|To demote a player to admin from region|redprotect.own.removeleader|
+|/rp kick <player>|**k**|To kick a player and temporary deny this player to enter on region|redprotect.own.kick|
 |/rp priority <priority>|**prior**|Set the priority for child regions|redprotect.own.priority|
 |/rp flag info|**fl**|To see the actual flags on your region|Default|
 |/rp flag|**fl**|Open the flag GUI to change the flags|redprotect.own.flaggui|
