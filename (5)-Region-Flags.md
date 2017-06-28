@@ -27,7 +27,7 @@ Theres 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.
 - The default values for this flags in on configuration file.  
 
 ### **build:**
-> Allow non members of a region to place and remove blocks. _This does not override other flags_
+> Allow non members of a region to place and remove blocks. _This does not override other flags._
 
 ### **pvp:**
 > Deny damage from other players inside regions, including damage from bows and fishing rods. _This flag can be removed as Admin Flag, to allow other plugins define the pvp in regions, like PvP Diff Timer._
