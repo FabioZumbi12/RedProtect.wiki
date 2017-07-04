@@ -9,7 +9,7 @@ All permissions with "own" can be changed to "admin" to allow non members to man
 |/rp info [region] [world]|**i**|To see all info about your region(for Owners)|redprotect.own.info/ redprotect.infowand|
 |/rp list|**ls**|To see all your regions|redprotect.own.list|
 |/rp delete|**del**|To delete your region|redprotect.own.delete|
-|/rp border||To show the border of region|redprotect.own.border|
+|/rp border|**b**|To show the border of region|redprotect.own.border|
 |/rp rename|**rn**|To rename your region|redprotect.own.rename|
 |/rp claimlimit|**cl**|See the claim limit|redprotect.own.claimlimit|
 |/rp limit|**lm**|See block limit|redprotect.own.limit|
