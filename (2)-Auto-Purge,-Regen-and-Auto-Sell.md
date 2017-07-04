@@ -28,7 +28,7 @@ If regen is enabled, RedProtect will use WorldEdit to regen that region to world
 
 ***
 
-# Sell options:
+## Sell options:
 
 This is the auto sell options:  
 
