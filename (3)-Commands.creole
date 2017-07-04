@@ -6,7 +6,7 @@ All permissions with "own" can be changed to "admin" to allow non members to man
 
 |=Command|=Alias|=Description|=Permission|
 |/rp tutorial|**tut**|To show a tutorial on how to protect a region|Default|
-|/rp info|**i**|To see all info about your region(for Owners)|redprotect.own.info/ redprotect.infowand|
+|/rp info [region] [world]|**i**|To see all info about your region(for Owners)|redprotect.own.info/ redprotect.infowand|
 |/rp list|**ls**|To see all your regions|redprotect.own.list|
 |/rp delete|**del**|To delete your region|redprotect.own.delete|
 |/rp border||To show the border of region|redprotect.own.border|
@@ -21,12 +21,12 @@ All permissions with "own" can be changed to "admin" to allow non members to man
 |/rp removeleader <player>|**rl**|To demote a player to admin from region|redprotect.own.removeleader|
 |/rp kick <player>|**k**|To kick a player and temporary deny this player to enter on region|redprotect.own.kick|
 |/rp priority <priority>|**prior**|Set the priority for child regions|redprotect.own.priority|
-|/rp flag info|**fl**|To see the actual flags on your region|Default|
+|/rp flag info [region] [world]|**fl**|To see the actual flags on your region|Default|
 |/rp flag|**fl**|Open the flag GUI to change the flags|redprotect.own.flaggui|
-|/rp flag <FlagName>|**fl**|Change a flag state to true/false|redprotect.own.<flag>|
+|/rp flag [region] <FlagName> [value] [world]|**fl**|Change a flag state to true/false|redprotect.own.<flag>|
 |/rp welcome <message/off/hide>|**wel**|Set welcome message of region|redprotect.own.welcome|
 |/rp near|**nr**|To see all regions near 40 blocks|redprotect.near|
-|/rp wand||Get Magic Wand tool|redprotect.magicwand|
+|/rp wand|**w**|Get Magic Wand tool|redprotect.magicwand|
 |/rp define <regionName>||Create new region with SelectionWand|redprotect.own.define|
 |/rp redefine <regionName>||Redefine the area of a region with SelectionWand|redprotect.own.redefine|
 |/rp expand-vert [regionName] [world]|**ev**|Expand the vertical size of region to 0 and max y allowed|redprotect.own.exoandvert|
@@ -34,8 +34,8 @@ All permissions with "own" can be changed to "admin" to allow non members to man
 |/rp setminy [regionName] [world]||Set the min vertical size of region|redprotect.own.setminy|
 |/rp flag <FlagName> <flag/remove> <value>|**fl**|Add or remove an admin flag|redprotect.admin.flag|
 |/rp flag gui-edit [lines-to-add]|**fl**|Allow edit positions of FlagGui items|redprotect.gui.edit|
-|/rp tp [player] <regionName> [World]||Teleport to region|redprotect.own.teleport|
-|/rp list <player>|**ls**|To see player regions|redprotect.admin.list|
+|/rp teleport [player] <regionName> [World]|**tp**|Teleport to region|redprotect.own.teleport|
+|/rp list <player> [page]|**ls**|To see player regions|redprotect.admin.list|
 |/rp copyflag <regionNameFrom> <regionNameTo>||To copy all flags from a region to other in same world|redprotect.admin.copyflag|
 |/rp setconfig list||See all changeable configurations sections|redprotect.admin.setconfig|
 |/rp setconfig <configSection> <value>||Change a specified config value|redprotect.admin.setconfig|
@@ -52,6 +52,7 @@ All permissions with "own" can be changed to "admin" to allow non members to man
 |/rp mychunktorp||Convert from MyChunk plugin to RP|Only from console|
 |/rp gptorp||Convert from GriefPrevention plugin to RP|Only from console|
 |/rp ymlToMysql||Transfer all data from yml to Mysql database|Only from console|
+|/rp mysqlTpYml||Transfer all data from Mysql to yml database|Only from console|
 
 
 WARNING - Using convertions tool will write/erase all data where database is transfered TO! Then Always make backups of your databases.
