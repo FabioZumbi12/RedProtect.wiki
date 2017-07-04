@@ -40,7 +40,7 @@ All permissions with "own" can be changed to "admin" to allow non members to man
 |/rp setconfig list||See all changeable configurations sections|redprotect.admin.setconfig|
 |/rp setconfig <configSection> <value>||Change a specified config value|redprotect.admin.setconfig|
 |/rp reload||Reload all configs and language file|redprotect.admin.reload|
-|/rp reload-config||Reload only the configs|redprotect.admin.reload|
+|/rp reload-config||Reload only the config and language|redprotect.admin.reload|
 |/rp save-all||To force save all new regions to database|redprotect.admin.save-all|
 |/rp load-all||To force load all regions from database|redprotect.admin.load-all|
 |/rp regen/undo||Regen a region or undo a regenerated region. [[Click here for more info!|https://github.com/FabioZumbi12/RedProtect/wiki/Commands#regen-command]]|redprotect.regen|
