@@ -1,0 +1,42 @@
+# Auto Purge, Regen and Auto Sell
+
+RedProtect can remove or put to seel regions where the leaders or admins don't join anymore on server based on out time. This can be enabled on configuration.
+
+
+***
+## Purge Options:
+
+This is the purge options:
+
+```purge:
+  enabled: false
+  remove-oldest: 90
+  regen:
+    enable: false
+    max-area-regen: 500
+    awe-logs: false
+  ignore-regions-from-players: []
+```
+
+Purge option will remove the region based on the configured time. All itens and builded blocs will be public/wilderbess after purge.  
+If regen is enabled, RedProtect will use WorldEdit to regen that region to world seed, including ores and dungeons.  
+
+**regen**: Hook with WorldEdit, will regen only the region areas to bedrock to sky. Theres no undo for this action!  
+**max-area-regen**: Max area size to automatic regen the region.  
+**awe-logs**: Show regen logs if using AsyncWorldEdit.  
+
+
+***
+
+# Sell options:
+
+This is the auto sell options:  
+
+```sell:
+  enabled: false
+  sell-oldest: 90
+  ignore-regions-from-players:
+```
+
+Sell option wil put to sell regions and set the owner to #server#. The old owner of region cant get the region again and will not get the Money of region.
+
