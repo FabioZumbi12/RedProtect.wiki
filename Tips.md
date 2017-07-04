@@ -7,4 +7,4 @@
 1. Using "Anti-Hopper" protection will deny player without name on sign to break block under chests, dont allowing hoppers and rails to be placed.
 1. Some actions can only be executed by the owners of region, like procriation of animlas, delete, and rename.
 1. The sign of a private chest can only be broke only by the owner, with name on second line.
-1. If using Sponge with mods, set the flag **allow-mod** to **true** to allow Interact with NPCs and mod machines.
+1. If using Sponge with mods, set the flag **allow-mod** to **true** to allow Interact with NPCs and mod machines on public locations.
