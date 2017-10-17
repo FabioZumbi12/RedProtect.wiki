@@ -119,7 +119,9 @@ For players with the permission **redprotect.admin.flag.(flagname)**.
 Players with admin permissions already have all flag permissions.  
 You can make all admin flags available to normal player flags, only remove"admin" from admin permission like  **redprotect.flag.(flagname)**.  
 
+
 > **Some flags based on commands or enter/leave actions can be bypassed with permissions. OPs will bypass this flags by default. Bypass permissions its the same flag permissions, with `.bypass` at the end of permission.**  
+
 
 Any of this flags can be removed using **/rp flag (flag-name) remove**.  
 _For some flags you can use {player} and {region} to use region name and player name on commands._
