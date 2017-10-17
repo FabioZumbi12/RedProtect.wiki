@@ -6,6 +6,8 @@
 * [Set default flag values](#set-default-flag-values)
 * [Set admin flags as Player flags](#set-admin-flags-as-player-flags)
 
+The brackets represents command arguments. Remove the brackets for commands!
+
 *** ***
 
 All normal player flags are boolean and dont need a value, but can be used true or false. You can find the default flags for new regions on configuration file.  
@@ -123,21 +125,25 @@ _For some flags you can use {player} and {region} to use region name and player 
 ### **player-enter-command:**  
 > Execute a command as player when a player enter in a Region.  
 > **Usage:** /rp flag player-enter-command [cmd1], [cmd2], ...  
+> **Example:** /rp flag player-enter-command g I in on region {region}  
 > **Permission:** redprotect.admin.flag.player-enter-command
 
 ### **player-exit-command:**  
 > Execute a command as player when a player exit a Region.  
 > **Usage:** /rp flag player-exit-command [cmd1], [cmd2], ...  
+> **Example:** /rp flag player-enter-command g I leaving the region {region}  
 > **Permission:** redprotect.admin.flag.player-exit-command
 
 ### **server-enter-command:**
 > Execute a command as console when a player enter in a Region.  
 > **Usage:** /rp flag server-enter-command [cmd1], [cmd2], ...  
+> **Example:** /rp flag server-enter-command say The player {player} is in region {region}  
 > **Permission:** redprotect.admin.flag.server-enter-command
 
 ### **server-exit-command:**
 > Execute a command as console when a player exit a Region.  
 > **Usage:** /rp flag server-exit-command [cmd1], [cmd2], ...  
+> **Example:** /rp flag server-exit-command say The player {player} leave the region {region}  
 > **Permission:** redprotect.admin.flag.server-exit-command
 
 ### **invincible:**
