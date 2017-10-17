@@ -125,25 +125,25 @@ _For some flags you can use {player} and {region} to use region name and player 
 ### **player-enter-command:**  
 > Execute a command as player when a player enter in a Region.  
 > **Usage:** /rp flag player-enter-command [cmd1], [cmd2], ...  
-> **Example:** /rp flag player-enter-command g I in on region {region}  
+> **Example:** /rp flag player-enter-command g I in on region {region}, say Other command line, ...  
 > **Permission:** redprotect.admin.flag.player-enter-command
 
 ### **player-exit-command:**  
 > Execute a command as player when a player exit a Region.  
 > **Usage:** /rp flag player-exit-command [cmd1], [cmd2], ...  
-> **Example:** /rp flag player-enter-command g I leaving the region {region}  
+> **Example:** /rp flag player-enter-command g I leaving the region {region}, say Other command line, ...  
 > **Permission:** redprotect.admin.flag.player-exit-command
 
 ### **server-enter-command:**
 > Execute a command as console when a player enter in a Region.  
 > **Usage:** /rp flag server-enter-command [cmd1], [cmd2], ...  
-> **Example:** /rp flag server-enter-command say The player {player} is in region {region}  
+> **Example:** /rp flag server-enter-command say The player {player} is in region {region}, say Other command line, ...  
 > **Permission:** redprotect.admin.flag.server-enter-command
 
 ### **server-exit-command:**
 > Execute a command as console when a player exit a Region.  
 > **Usage:** /rp flag server-exit-command [cmd1], [cmd2], ...  
-> **Example:** /rp flag server-exit-command say The player {player} leave the region {region}  
+> **Example:** /rp flag server-exit-command say The player {player} leave the region {region}, say Other command line, ...  
 > **Permission:** redprotect.admin.flag.server-exit-command
 
 ### **invincible:**
