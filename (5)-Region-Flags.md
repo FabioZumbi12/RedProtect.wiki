@@ -246,6 +246,11 @@ _For some flags you can use {player} and {region} to use region name and player 
 > **Usage:** /rp flag allow-break [BLOCK_MATERIAL1/ENTITY_TYPE1], [BLOCK_MATERIAL2/ENTITY_TYPE2], ...  
 > **Permission:** redprotect.admin.flag.allow-break
 
+### **can-pet:**
+> Deny (and despawn) "My Pets" to be spawned inside regions with this flag on false.  
+> **Usage:** /rp flag can-pet [true/false]  
+> **Permission:** redprotect.admin.flag.can-pet
+
 ### **can-projectiles:**
 > Deny any type of projectiles to be lanched on this region.  
 > **Usage:** /rp flag can-projectiles [true/false]  
