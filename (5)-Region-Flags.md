@@ -247,7 +247,7 @@ _For some flags you can use {player} and {region} to use region name and player 
 > **Permission:** redprotect.admin.flag.allow-break
 
 ### **can-pet:**
-> Deny (and despawn) "My Pets" to be spawned inside regions with this flag on false.  
+> Deny (and despawn) [My Pets](https://www.spigotmc.org/resources/mypet-premium.17566/) to be spawned inside regions with this flag on false.  
 > **Usage:** /rp flag can-pet [true/false]  
 > **Permission:** redprotect.admin.flag.can-pet
 
