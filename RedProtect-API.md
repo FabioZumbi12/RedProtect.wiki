@@ -19,13 +19,13 @@ You can check if the Redprotect is present and loaded using the code on your mai
         }
     }
 
-With this we check if the RedProtect is installed and enabled. Now, you need to import the class **RedProtectAPI** to get the region, flags or add flags. 
+With this we check if the RedProtect is installed and enabled. Now, you can use the method **RedProtect.get().getAPI()** to get the region, flags or add flags, and all other API methods from api. 
 
 Example 1 - Get the region the player is:
 
     public static Region getPlayerRegion(Player p){
         if (MyPluginClass.RedProtect){
-             return RedProtectAPI.getRegion(p.getLocation());
+             return RedProtect.get().getAPI().getRegion(p.getLocation());
         }
         return null;
     }
