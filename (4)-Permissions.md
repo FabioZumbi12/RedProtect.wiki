@@ -1,4 +1,4 @@
-## General permissions (not commands):
+## General Permissions (not commands):
 This is the nodes from "plugin.yml" inside RedProtect.jar.
 
 - Using permissions groups you dont need to give single permissions.
