@@ -182,7 +182,7 @@ _For some flags you can use {player} and {region} to use region name and player 
 > **Permission to enter on region:** redprotect.region-enter.[region-name]
 
 ### **exit:**
-> Allow/Deny non members to exit the a region. Players with permission "**redprotect.region-exit.(regionName)**" can exit the region without member or admin ranks.  
+> Allow/Deny non members to exit the region. Players with permission "**redprotect.region-exit.(regionName)**" can exit the region without member or admin ranks.  
 > **Usage:** /rp flag exit [true/false]  
 > **Permission:** redprotect.admin.flag.exit  
 > **Permission to enter on region:** redprotect.region-exit.[region-name]
