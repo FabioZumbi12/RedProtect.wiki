@@ -9,8 +9,8 @@
 ### Bukkit/Spigot version:
 [![down](https://media-elerium.cursecdn.com/attachments/123/822/down.png)](https://www.spigotmc.org/resources/redprotect.15841/)
 
-### Sponge version:
-[![down](https://media-elerium.cursecdn.com/attachments/123/822/down.png)](https://forums.spongepowered.org/t/shield-anti-grief-with-flag-gui-redprotect-1-8-9-1-11/11846/)
+### Sponge Ore version:
+[![down](https://media-elerium.cursecdn.com/attachments/123/822/down.png)](https://ore.spongepowered.org/FabioZumbi12/RedProtect)
 
 Here you can learn how to configure RedProtect to get the maximum RPG experience you can give with your server for your players.
 
