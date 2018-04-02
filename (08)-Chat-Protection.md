@@ -5,7 +5,7 @@ Player name citations is possible too. You can personalize nickmane color, tag o
 
 You can see all features on file **protections.yml**.
 
-[Click here to go to commented file!](https://github.com/FabioZumbi12/RedProtect/blob/master/RedProtect-Spigot/src/main/resources/protections.yml)
+[Click here to go to commented file!](https://github.com/FabioZumbi12/RedProtect/blob/master/RedProtect-Spigot/src/main/resources/assets/redprotect/protections.yml)
 
 ## Permissions:
 This permissions allow by-pass chat protections.
