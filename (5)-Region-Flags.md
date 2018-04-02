@@ -181,6 +181,12 @@ _For some flags you can use {player} and {region} to use region name and player 
 > **Permission:** redprotect.admin.flag.enter  
 > **Permission to enter on region:** redprotect.region-enter.[region-name]
 
+### **exit:**
+> Allow/Deny non members to exit the a region. Players with permission "**redprotect.region-exit.(regionName)**" can exit the region without member or admin ranks.  
+> **Usage:** /rp flag exit [true/false]  
+> **Permission:** redprotect.admin.flag.exit  
+> **Permission to enter on region:** redprotect.region-exit.[region-name]
+
 ### **up-skills:**
 > Allow/Deny leveling and skill abillity usage in a region.  
 > **Usage:** /rp flag up-skills [true/false]  
@@ -335,6 +341,11 @@ _For some flags you can use {player} and {region} to use region name and player 
 > Allow player to spawn a wither using blocks.  
 > **Usage:** /rp flag spawn-wither [true/false]  
 > **Permission:** redprotect.admin.flag.spawn-wither
+
+### **dynmap:** (bukkit/spigot only)
+> Allow player hide or show your region on dynmap.  
+> **Usage:** /rp flag dynmap [true/false]  
+> **Permission:** redprotect.admin.flag.dynmap 
 
 *** ***
 # Global Flags:
