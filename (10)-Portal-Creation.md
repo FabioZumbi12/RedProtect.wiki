@@ -7,8 +7,8 @@ With RedProtect you can create portals from one location directly to an other rp
 1. Using the wand tool (`/rp wand`) hit the two points where will be your portal. Can be vertical or horizontal.
 1. Use the command `/rp createportal [new/existing region name] [destiny region name] [world]`. The destiny region dont need to exist to create the first portal, but later you need to create to connect the first portal. The destiny region can be a normal region, just set the tppoint with `/rp settp` on destiny region.
 
-Its easy and very intuitive! This command is just a shortcut to creation of a new region + set the flag `/rp tp [player] [region] [world]`. 
+Its easy and very intuitive! This command is just a shortcut to creation of a new region + set the flag `/rp set-portal  [region] [world]`. 
 You can setup the portal region flags like any other regions.
 
 ## Remove the Portal
-You can just delete the region, or remove the flag `teleport` with the command `/rp flag teleport remove`.
+You can just delete the region, or remove the flag `set-portal` with the command `/rp flag set-portal remove`.
