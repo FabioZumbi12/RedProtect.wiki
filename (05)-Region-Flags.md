@@ -347,6 +347,11 @@ _For some flags you can use {player} and {region} to use region name and player 
 > **Usage:** /rp flag dynmap [true/false]  
 > **Permission:** redprotect.admin.flag.dynmap 
 
+### **particles:**
+> Allow spawn particles inside all region area. You can set ammount as `1-10` and will not low server tps or client fps.  
+> **Usage:** /rp flag particles [type name] [amount] [offsetx] [offsety] [offsetz] [velocity]  
+> **Permission:** redprotect.admin.flag.particles 
+
 *** ***
 # Global Flags:
 Global flags is only active if theres no regions on player location. This flags is located on file "**globalflags.yml**" in plugins/RedProtect folder and can changed only by this file, then use **/rp reload** after changes. For global flags, the player will not receive any messsage and notification about this flags. 
