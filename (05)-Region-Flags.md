@@ -448,8 +448,6 @@ If you rename the region, you need to place the sign again. if you change the fl
 You can set the default values for new region created by player adding the flag values on **config.yml** file.
 Add the flag like the other flags already on config file and NEVER remove default values of the player flags, only remove and add for admin flags added by you.
 
-See where add your default values [HERE!](https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/config.yml#L179)
-
 *** ***
 # Set admin flags as Player flags:
 If you give permissions for admin flags and want your players to access this flags using the flag GUI (/rp flag) or command flags, you can add the flag to the **enabled-flags** list on **config.yml** and adding a default flag value. The Player flags support true/false flags and will trown errors if you add admin flags where not accept true/false values.
