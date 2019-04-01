@@ -115,7 +115,7 @@ Theres 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.
 
 *** ***
 # Admin Flags:
-For players with the permission **redprotect.admin.flag.(flagname)**.  
+For players with the permission **redprotect.flag.admin.(flagname)**.  
 Players with admin permissions already have all flag permissions.  
 You can make all admin flags available to normal player flags, only remove"admin" from admin permission like  **redprotect.flag.(flagname)**.  
 
@@ -130,227 +130,227 @@ _For some flags you can use {player} and {region} to use region name and player 
 > Execute a command as player when a player enter in a Region.  
 > **Usage:** /rp flag player-enter-command [cmd1], [cmd2], ...  
 > **Example:** /rp flag player-enter-command g I in on region {region}, say Other command line, ...  
-> **Permission:** redprotect.admin.flag.player-enter-command
+> **Permission:** redprotect.flag.admin.player-enter-command
 
 ### **player-exit-command:**  
 > Execute a command as player when a player exit a Region.  
 > **Usage:** /rp flag player-exit-command [cmd1], [cmd2], ...  
 > **Example:** /rp flag player-exit-command g I leaving the region {region}, say Other command line, ...  
-> **Permission:** redprotect.admin.flag.player-exit-command
+> **Permission:** redprotect.flag.admin.player-exit-command
 
 ### **server-enter-command:**
 > Execute a command as console when a player enter in a Region.  
 > **Usage:** /rp flag server-enter-command [cmd1], [cmd2], ...  
 > **Example:** /rp flag server-enter-command say The player {player} is in region {region}, say Other command line, ...  
-> **Permission:** redprotect.admin.flag.server-enter-command
+> **Permission:** redprotect.flag.admin.server-enter-command
 
 ### **server-exit-command:**
 > Execute a command as console when a player exit a Region.  
 > **Usage:** /rp flag server-exit-command [cmd1], [cmd2], ...  
 > **Example:** /rp flag server-exit-command say The player {player} leave the region {region}, say Other command line, ...  
-> **Permission:** redprotect.admin.flag.server-exit-command
+> **Permission:** redprotect.flag.admin.server-exit-command
 
 ### **invincible:**
 > Allow players, mobs and villagers to be invincibles on Region.  
 > **Usage:** /rp flag invincible [true/false]  
-> **Permission:** redprotect.admin.flag.invincible
+> **Permission:** redprotect.flag.admin.invincible
 
 ### **minefarm:**
 > Allow players to break all types of blocks ores and only ores.  
 > **Usage:** /rp flag minefarm [true/false]  
-> **Permission:** redprotect.admin.flag.minefarm
+> **Permission:** redprotect.flag.admin.minefarm
 
 ### **treefarm:**
 > Allow players to break all types of block trees and only trees.  
 > **Usage:** /rp flag treefarm [true/false]  
-> **Permission:** redprotect.admin.flag.treefarm
+> **Permission:** redprotect.flag.admin.treefarm
 
 ### **effetcs:**
 > Allow player inside this regions to have effects when enter the region. On exit clear the effect. The list of effects is [Here!](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html).   
 > **Usage:** /rp flag effects [EFFECT1] [AMPLIFFIER], [EFFECT2] [AMPLIFFIER], ...  
-> **Permission:** redprotect.admin.flag.effects
+> **Permission:** redprotect.flag.admin.effects
 
 ### **sign:**
 > To be compatible with other plugins sings and deny bugs like xp sign banks. If you use CHestShop on your server, set the flag in this region to true.  
 > **Usage:** /rp flag sign [true/false]  
-> **Permission:** redprotect.admin.flag.sign
+> **Permission:** redprotect.flag.admin.sign
 
 ### **enter:**
 > Allow/Deny non members to enter in a region. Players with permission "**redprotect.region-enter.(regionName)**" can enter in this region without member or admin ranks.  
 > **Usage:** /rp flag enter [true/false]  
-> **Permission:** redprotect.admin.flag.enter  
+> **Permission:** redprotect.flag.admin.enter  
 > **Permission to enter on region:** redprotect.region-enter.[region-name]
 
 ### **exit:**
 > Allow/Deny non members to exit the region. Players with permission "**redprotect.region-exit.(regionName)**" can exit the region without member or admin ranks.  
 > **Usage:** /rp flag exit [true/false]  
-> **Permission:** redprotect.admin.flag.exit  
+> **Permission:** redprotect.flag.admin.exit  
 > **Permission to enter on region:** redprotect.region-exit.[region-name]
 
 ### **up-skills:**
 > Allow/Deny leveling and skill abillity usage in a region.  
 > **Usage:** /rp flag up-skills [true/false]  
-> **Permission:** redprotect.admin.flag.up-skills
+> **Permission:** redprotect.flag.admin.up-skills
 
 ### **can-back:**
 > To deny player use /back when die or exit a region by teleport and dont back to region with this region, good for games.  
 > **Usage:** /rp flag can-back [true/false]  
-> **Permission:** redprotect.admin.flag.can-back
+> **Permission:** redprotect.flag.admin.can-back
 
 ### **pvparena:**
 > Specify if a region is a PvP Arena and deny player with /pvp off enter on this region. PvPManager plugin required.  
 > **Usage:** /rp flag pvparena [true/false]  
-> **Permission:** redprotect.admin.flag.pvparena
+> **Permission:** redprotect.flag.admin.pvparena
 
 ### **allow-mod:**
 > This flag is false by default, not allowing interaction with mod itens inside regions. You need to enable only for public machines like spawn, public room, and other public locations. This flag only take effect on Cauldron with mod machines.  
 > **Usage:** /rp flag allow-mod [true/false]  
-> **Permission:** redprotect.admin.flag.allow-mod
+> **Permission:** redprotect.flag.admin.allow-mod
 
 ### **deny-enter-items:**
 > To deny players with specific itens and armors on inventory to enter on regions.  
 > **Usage:** /rp flag deny-enter-items [item1], [item2], ...  
-> **Permission:** redprotect.admin.flag.deny-enter-items
+> **Permission:** redprotect.flag.admin.deny-enter-items
 
 ### **allow-enter-items** 
 > To allow players with only specific itens on inventory to enter on regions, other itens on inventory will not allow to enter on region with this flag, including armor.  
 > **Usage:** /rp flag allow-enter-items [item1], [item2], ...  
-> **Permission:** redprotect.admin.flag.allow-enter-items
+> **Permission:** redprotect.flag.admin.allow-enter-items
 
 ### **allow-create-portal** 
 > This flag deny/allow creation of portals in player regions. This flag deny portal creation if the player is teleporting from nether>overworld too.  
 > **Usage:** /rp flag allow-create-portal [true/false]  
-> **Permission:** redprotect.admin.flag.allow-create-portal
+> **Permission:** redprotect.flag.admin.allow-create-portal
 
 ### **portal-enter** 
 > Deny/allow player to enter on portal.  
 > **Usage:** /rp flag portal-enter [true/false]  
-> **Permission:** redprotect.admin.flag.portal-enter
+> **Permission:** redprotect.flag.admin.portal-enter
 
 ### **portal-exit** 
 > Deny/allow player to across between portal if the region in other side of portal have this flag.  
 > **Usage:** /rp flag portal-exit [true/false]  
-> **Permission:** redprotect.admin.flag.portal-exit
+> **Permission:** redprotect.flag.admin.portal-exit
 
 ### **allow-cmds** 
 > This flags work like a WHITELIST and allow only the commands and argumments listed on this flags(excluding "/rp"). Using argumments will only check if the command has the argumment, if not the command will run normally.  
 > **Usage:** /rp flag allow-cmds cmd:[cmd1] arg:[argumment], cmd:[cmd2] arg:[argumment], ...  
-> **Permission:** redprotect.admin.flag.allow-cmds
+> **Permission:** redprotect.flag.admin.allow-cmds
 
 ### **deny-cmds** 
 > This flag work like a blacklist and deny only specified commands and argumments on this flag and allow all other commands. Using argumments will only check if the command has the argumment, if not the command will run normally.  
 > **Usage:** /rp flag deny-cmds cmd:[cmd1] arg:[argumment], cmd:[cmd2] arg:[argumment], ...  
-> **Permission:** redprotect.admin.flag.deny-cmds
+> **Permission:** redprotect.flag.admin.deny-cmds
 
 ### **allow-place:**
 > Allow non members to place specific blocks on region. Maybe you need to use Entity Type because entity blocks like itemframes and armor stands. See the block material [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) and entity types [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).  
 > **Usage:** /rp flag allow-place [BLOCK_TYPE1/ENTITY_TYPE1], [BLOCK_TYPE2/ENTITY_TYPE2], ...  
-> **Permission:** redprotect.admin.flag.allow-place
+> **Permission:** redprotect.flag.admin.allow-place
 
 ### **allow-break:**
 > Allow non members to break specific blocks on region. Maybe you need to use Entity Type because entity blocks like itemframes and armor stands. See the block material [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) and entity types [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).  
 > **Usage:** /rp flag allow-break [BLOCK_MATERIAL1/ENTITY_TYPE1], [BLOCK_MATERIAL2/ENTITY_TYPE2], ...  
-> **Permission:** redprotect.admin.flag.allow-break
+> **Permission:** redprotect.flag.admin.allow-break
 
 ### **can-pet:**
 > Deny (and despawn) [My Pets](https://www.spigotmc.org/resources/mypet-premium.17566/) to be spawned inside regions with this flag on false.  
 > **Usage:** /rp flag can-pet [true/false]  
-> **Permission:** redprotect.admin.flag.can-pet
+> **Permission:** redprotect.flag.admin.can-pet
 
 ### **can-projectiles:**
 > Deny any type of projectiles to be lanched on this region.  
 > **Usage:** /rp flag can-projectiles [true/false]  
-> **Permission:** redprotect.admin.flag.can-projectiles
+> **Permission:** redprotect.flag.admin.can-projectiles
 
 ### **mob-loot:**
 > Deny any type of grief by monsters, like Enderman and Wither Skull.  
 > **Usage:** /rp flag mob-loot [true/false]  
-> **Permission:** redprotect.admin.flag.mob-loot
+> **Permission:** redprotect.flag.admin.mob-loot
 
 ### **can-hunger:**
 > Set to false to deny players hunger up, or down.  
 > **Usage:** /rp flag can-hunger [true/false]  
-> **Permission:** redprotect.admin.flag.can-hunger
+> **Permission:** redprotect.flag.admin.can-hunger
 
 ### **player-damage:**
 > Set to false to deny any type of damage to players.  
 > **Usage:** /rp flag player-damage [true/false]  
-> **Permission:** redprotect.admin.flag.player-damage
+> **Permission:** redprotect.flag.admin.player-damage
 
 ### **forcefly:**
 > Force fly in any gamemode on regions with this flag.  
 > **Usage:** /rp flag forcefly [true/false]  
-> **Permission:** redprotect.admin.flag.forcefly
+> **Permission:** redprotect.flag.admin.forcefly
 
 ### **gamemode:**
 > Set the gamemode of player on enter region, and back to default gamemode of world on exit.  
 > **Usage:** /rp flag gamemode [true/false]  
-> **Permission:** redprotect.admin.flag.gamemode
+> **Permission:** redprotect.flag.admin.gamemode
 
 ### **forcepvp:**
 > If set on region, force the pvp player based on true/false stato of flag. Require PvPManager plugin.  
 > **Usage:** /rp flag forcepvp [true/false]  
-> **Permission:** redprotect.admin.flag.forcepvp
+> **Permission:** redprotect.flag.admin.forcepvp
 
 ### **view-distance:**
 > To allow set player view distance per region. Requires latest paperclip.jar.  
 > **Usage:** /rp flag view-distance [true/false]  
-> **Permission:** redprotect.admin.flag.view-distance
+> **Permission:** redprotect.flag.admin.view-distance
 
 ### **can-pickup:**
 > Set if players can pickup itens inside a region.  
 > **Usage:** /rp flag can-pickup [true/false]  
-> **Permission:** redprotect.admin.flag.can-pickup
+> **Permission:** redprotect.flag.admin.can-pickup
 
 ### **can-drop:**
 > Set if Player can drop itens inside a region.  
 > **Usage:** /rp flag can-drop [true/false]  
-> **Permission:** redprotect.admin.flag.can-drop
+> **Permission:** redprotect.flag.admin.can-drop
 
 ### **keep-inventory:**
 > Keep the Player inventory on region.  
 > **Usage:** /rp flag keep-inventory [true/false]  
-> **Permission:** redprotect.admin.flag.keep-inventory
+> **Permission:** redprotect.flag.admin.keep-inventory
 
 ### **keep-levels:**
 > Keep the Player levels on region.  
 > **Usage:** /rp flag keep-levels [true/false]  
-> **Permission:** redprotect.admin.flag.keep-levels
+> **Permission:** redprotect.flag.admin.keep-levels
 
 ### **cmd-onhealth:**
 > Execute the commands defined on this flag if the player has health equals or lower than defined on flag.  
 > **Usage:** /rp flag cmd-onhealth health:[0-20] cmd:[cmd1],health:[0-20] cmd:[cmd2], ...  
-> **Permission:** redprotect.admin.flag.cmd-onhealth
+> **Permission:** redprotect.flag.admin.cmd-onhealth
 
 ### **can-death:**
 > Deny player death if the health is equals to 1. The player still getting damage ulteil reach 1 of health(diferent to flag "Invincible").  
 > **Usage:** /rp flag can-death [true/false]  
-> **Permission:** redprotect.admin.flag.can-death  
+> **Permission:** redprotect.flag.admin.can-death  
 
 ### **max-players:**
 > Will allow players to enter in this region until the total of players inside dont reach the max-players set in this flag. Region members will bypass this flag, but will kick a random non member of region.  
 > **Usage:** /rp flag max-players [positive number]  
-> **Permission:** redprotect.admin.flag.max-players
+> **Permission:** redprotect.flag.admin.max-players
 
 ### **cropsfarm:**
 > Allow player to break all types of crops and suggar cane farms.  
 > **Usage:** /rp flag cropsfarm [true/false]  
-> **Permission:** redprotect.admin.flag.cropsfarm
+> **Permission:** redprotect.flag.admin.cropsfarm
 
 ### **spawn-wither:**
 > Allow player to spawn a wither using blocks.  
 > **Usage:** /rp flag spawn-wither [true/false]  
-> **Permission:** redprotect.admin.flag.spawn-wither
+> **Permission:** redprotect.flag.admin.spawn-wither
 
 ### **dynmap:** (bukkit/spigot only)
 > Allow player hide or show your region on dynmap.  
 > **Usage:** /rp flag dynmap [true/false]  
-> **Permission:** redprotect.admin.flag.dynmap 
+> **Permission:** redprotect.flag.admin.dynmap 
 
 ### **particles:**
 > Allow spawn particles inside all region area. You can set ammount as `1-10` and will not low server tps or client fps.  
 > **Usage:** /rp flag particles [type name] [amount] [offsetx] [offsety] [offsetz] [velocity]  
-> **Permission:** redprotect.admin.flag.particles 
+> **Permission:** redprotect.flag.admin.particles 
 
 *** ***
 # Global Flags:
