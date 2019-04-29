@@ -31,13 +31,8 @@ purge {
 }
 ```
 
-Purge option will remove the region based on the configured time. All itens and builded blocs will be public/wilderbess after purge.  
-If regen is enabled, RedProtect will use WorldEdit to regen that region to world seed, including ores and dungeons.  
-
-**regen**: Hook with WorldEdit, will regen only the region areas to bedrock to sky. Theres no undo for this action!  
-**max-area-regen**: Max area size to automatic regen the region.  
-**awe-logs**: Show regen logs if using AsyncWorldEdit.  
-
+Purge option will remove the region based on the configured time. All items and builded blocks will be public ro removed/regenated after purge.  
+If regen is enabled, RedProtect will use WorldEdit to regen that region to world seed, including ores and dungeons, as its your original chunk state, including dungeons and ocean temples.  
 
 ***
 
@@ -45,11 +40,18 @@ If regen is enabled, RedProtect will use WorldEdit to regen that region to world
 
 This is the auto sell options:  
 
-```sell:
-  enabled: false
-  sell-oldest: 90
-  ignore-regions-from-players:
+```
+sell {
+    enabled=false
+    # Names or UUIDs if in online mode, to bypass purge and regen.
+    # *That default uuid its a random one and you can remove*
+    ignore-regions-from-players=[
+        FabioZumbi12
+    ]
+    # Put to sell regions not visited by their leader after x days.
+    sell-oldest=60
+}
 ```
 
-Sell option wil put to sell regions and set the owner to #server#. The old owner of region cant get the region again and will not get the Money of region.
+Sell option will put to sell regions and set the owner to #server#. The old owner of region cant get the region again and will not get the Money of region.
 
