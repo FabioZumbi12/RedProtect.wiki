@@ -31,7 +31,7 @@ Example 1 - Get the region the player is:
     }
 If theres no region on player location, the method will return **null**.
 
-Example 2 - Changind a flag:
+Example 2 - Changing a flag:
 
     Region r = getPlayerRegion(p);
     if (r != null){
@@ -49,4 +49,8 @@ Example 4 - Get the leaders:
 
     Region r = getPlayerRegion(p);
     //If in Online Mode, will return the UUIDs as string!
-    List<String> leaders = r.getLeaders();
+    List<PlayerRegion> leaders = r.getLeaders();
+    if (!leaders.isEmpty()){
+      String uuid= leaders.get(0).getUUID();
+      String player = leaders.get(0).getPlayerName();
+    }
