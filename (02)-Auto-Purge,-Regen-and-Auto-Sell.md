@@ -8,14 +8,27 @@ RedProtect can remove or put to seel regions where the leaders or admins don't j
 
 This is the purge options:
 
-```purge:
-  enabled: false
-  remove-oldest: 90
-  regen:
-    enable: false
-    max-area-regen: 500
-    awe-logs: false
-  ignore-regions-from-players: []
+```
+purge {
+    enabled=false
+    # Names or UUIDs if in online mode, to bypass purge and regen.
+    # *That default uuid its a random one and you can remove*
+    ignore-regions-from-players=[
+        FabioZumbi12
+    ]
+    regen {
+        # If worldedit is installed, regen the region instead remove?
+        enable=false
+        # Regions with an area greater than this will be ignored.
+        max-area-regen=500
+        # Stop server on every x regions regenerated (if you is using a script to reboot your server)
+        stop-server-every=-1
+        # Enable whitelist when regenerating regions?
+        whitelist-server-regen=true
+    }
+    # Remove regions where the leader not logged in for more than x days?
+    remove-oldest=90
+}
 ```
 
 Purge option will remove the region based on the configured time. All itens and builded blocs will be public/wilderbess after purge.  
