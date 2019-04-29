@@ -1,58 +1,54 @@
 All player commands need to be executed inside a region you want to manage and only admin commands can be used with region name.\\
-All permissions with "own" can be changed to "admin" to allow non members to manage te region, like server moderators and aministrators.\\
+
+The in-game command permissions need to be like following:\\
+
+-> Normal: **redprotect.command.<commandName>**\\
+-> Admin: **redprotect.command.admin.<commandName>**\\
 
 //Tip: <> = needed | [] = optional | Only from console
 
+|**Command**|**Alias**|**Description**|
+|/rp addadmin <player>|**aa**|To promote a member to admin|
+|/rp addleader <player>|**al**|Promote a admin or member to leader|
+|/rp addmember <player>|**am**|To add a member in a region|
+|/rp admin | **ad** |Admin commands|
+|/rp blocklimit [other]|**blimit**|See block limits|
+|/rp border|**b**|To show the border of region|
+|/rp claim [regionName]|**cla**|To claim a region usgin wand tool|
+|/rp claimlimit [other]|**cl**|See the claim limit|
+|/rp copyflag [from] [tp]|**cf**|To copy flags from one region to other|
+|/rp createportal <newRegionName> <regionTo> <world>|**newportal**|To crete a portal using wand tool or from an existing region|
+|/rp define <regionName>|**def**|Create new region with wand tool|
+|/rp delete|**del**|To delete a region|
+|/rp deltp|**dtp**|To delete a teleport point form region|
+|/rp expand-vert [regionName] [world]|**ev**|Expand a region to min and max world height|
+|/rp flag [flag] [value]|**fl**|Open a visual flag gui or change the value of a flag|
+|/rp info [region] [world]|**i**|Get info about a region|
+|/rp kick <player>|**k**|To kick a player and temporary deny this player to enter on region|
+|/rp list|**ls**|To see all your regions|
+|/rp pos1|**p1**|Set first position as wand tool|
+|/rp pos2|**p2**|Set second position as wand tool|
+|/rp priority <priority>|**prior**|Set the priority for child regions|
+|/rp redefine <regionName>|**rdef**|Redefine the area of a region with wand tool|
+|/rp regen/undo|**regen**|Regen a region or undo a regenerated region. [[Click Here|https://github.com/FabioZumbi12/RedProtect/wiki/Commands#regen-command]]|
+|/rp removemember <player>|**rm**|To remove a player from region|
+|/rp removeadmin <player>|**ra**|To demote an admin to member|
+|/rp removeleader <player>|**rl**|To demote a player to admin from region|
+|/rp rename <newName>|**rn**|To rename a region|
+|/rp select-we|**swe**|Make a world edit selection based on RedProtect wand tool|
+|/rp setmaxy/setminy <height>|**maxy/miny**|Set region heights|
+|/rp settp|**stp**|Set the tp point of a region|
+|/rp start|**st**|Paste on world a starter schematic for new players|
+|/rp teleport [region] [world]|**tp**|Teleport to a region|
+|/rp tutorial|**tut**|To show a tutorial on how to protect a region|
+|/rp value|**v**|Calculates the value of region based on economy file configuration|
+|/rp wand|**w**|Get the Wand tool if not on BLOCK claim mode|
+|/rp welcome <message/off/hide>|**wel**|Set a welcome message on enter the region|
 
-|=Command|=Alias|=Description|=Permission|
-|/rp tutorial|**tut**|To show a tutorial on how to protect a region|Default|
-|/rp info [region] [world]|**i**|To see all info about your region(for Owners)|redprotect.own.info/ redprotect.infowand|
-|/rp list|**ls**|To see all your regions|redprotect.own.list|
-|/rp delete|**del**|To delete your region|redprotect.own.delete|
-|/rp border|**b**|To show the border of region|redprotect.own.border|
-|/rp rename|**rn**|To rename your region|redprotect.own.rename|
-|/rp claimlimit|**cl**|See the claim limit|redprotect.own.claimlimit|
-|/rp limit|**lm**|See block limit|redprotect.own.limit|
-|/rp addmember <player>|**am**|To add a member in a region|redprotect.own.addmember|
-|/rp addadmin <player>|**aa**|To promote a member as admin|redprotect.own.addadmin|
-|/rp addleader <player>|**al**|(Send request...)To promote a admin or member as leader|redprotect.own.addleader|
-|/rp removemember <player>|**rm**|To remove a player from region|redprotect.own.removemember|
-|/rp removeadmin <player>|**ra**|To demote an admin to member|redprotect.own.removeadmin|
-|/rp removeleader <player>|**rl**|To demote a player to admin from region|redprotect.own.removeleader|
-|/rp kick <player>|**k**|To kick a player and temporary deny this player to enter on region|redprotect.own.kick|
-|/rp priority <priority>|**prior**|Set the priority for child regions|redprotect.own.priority|
-|/rp flag info [region] [world]|**fl**|To see the actual flags on your region|Default|
-|/rp flag|**fl**|Open the flag GUI to change the flags|redprotect.own.flaggui|
-|/rp flag [region] <FlagName> [value] [world]|**fl**|Change a flag state to true/false|redprotect.own.<flag>|
-|/rp welcome <message/off/hide>|**wel**|Set welcome message of region|redprotect.own.welcome|
-|/rp near|**nr**|To see all regions near 40 blocks|redprotect.near|
-|/rp wand|**w**|Get Magic Wand tool|redprotect.magicwand|
-|/rp define <regionName>||Create new region with SelectionWand|redprotect.own.define|
-|/rp redefine <regionName>||Redefine the area of a region with SelectionWand|redprotect.own.redefine|
-|/rp expand-vert [regionName] [world]|**ev**|Expand the vertical size of region to 0 and max y allowed|redprotect.own.exoandvert|
-|/rp setmaxy [regionName] [world]||Set the top vertical size of region|redprotect.own.setmaxy|
-|/rp setminy [regionName] [world]||Set the min vertical size of region|redprotect.own.setminy|
-|/rp flag <FlagName> <flag/remove> <value>|**fl**|Add or remove an admin flag|redprotect.admin.flag|
-|/rp flag gui-edit [lines-to-add]|**fl**|Allow edit positions of FlagGui items|redprotect.gui.edit|
-|/rp teleport [player] <regionName> [World]|**tp**|Teleport to region|redprotect.own.teleport|
-|/rp list <player> [page]|**ls**|To see player regions|redprotect.admin.list|
-|/rp copyflag <regionNameFrom> <regionNameTo>||To copy all flags from a region to other in same world|redprotect.admin.copyflag|
-|/rp setconfig list||See all changeable configurations sections|redprotect.admin.setconfig|
-|/rp setconfig <configSection> <value>||Change a specified config value|redprotect.admin.setconfig|
-|/rp reload||Reload all configs and language file|redprotect.admin.reload|
-|/rp reload-config||Reload only the config and language|redprotect.admin.reload|
-|/rp save-all||To force save all new regions to database|redprotect.admin.save-all|
-|/rp load-all||To force load all regions from database|redprotect.admin.load-all|
-|/rp regen/undo||Regen a region or undo a regenerated region. [[Click here for more info!|https://github.com/FabioZumbi12/RedProtect/wiki/Commands#regen-command]]|redprotect.regen|
-|/rp regenall <player>|**regall**|Regen all player regions|redprotect.regenall|
-|/rp removeall <player>|**remall**|Remove all player regions|redprotect.removeall|
-|/rp single-to-files||Convert single world file to regions files|Only from console|
-|/rp files-to-single||Convert region files to single world files|Only from console|
-|/rp list-all||Try to list all regions on DB|Only from console|
-|/rp mychunktorp||Convert from MyChunk plugin to RP|Only from console|
-|/rp gptorp||Convert from GriefPrevention plugin to RP|Only from console|
-|/rp ymlToMysql||Transfer all data from yml to Mysql database|Only from console|
-|/rp mysqlTpYml||Transfer all data from Mysql to yml database|Only from console|
+
+Console Commands:
+
+{{https://image.prntscr.com/image/dpD3I0o6S4OwrBBdBpVbow.png|console}}
 
 
 WARNING - Using convertions tool will write/erase all data where database is transfered TO! Then Always make backups of your databases.
@@ -62,12 +58,3 @@ This command uses WorldEdit or AsyncWorldEdit(recommended) to regen regions, and
 * You can UNDo with **/rp undo** but only the region exists and will regen only the RP area, including max y and min y.
 * Theres NO CHANCE of this command regen all your world, but if you turn off the server on regenerating process can damage the world, the risk is same when using //regen command of world edit.
 * Added option to purge regions. On purge you can set to regen that area like as world creation state (if same version from creation of world and regen). This will make a queue to regen the regions in progressive way and if using AWE, will show the status on console. If queue if full, will try to regen on next reboot of server. You can define the max área of regions to regenerate, to avoid server crash on regen big regions. The default value is 500 blocks of area.
-
-==Economy:==
-|=Command|=Alias|=Description|=Permission|
-|/rp buy||To buy a region|redprotect.eco.buy|
-|/rp sell||To sell your region|redprotect.eco.sell|
-|/rp sell <value>||To sell your region with value|redprotect.eco.setvalue|
-|/rp sell <player> [value]||To sell a in name of other player with value|redprotect.eco.others|
-|/rp cancelbuy||Cancel selling your region|redprotect.eco.cancelbuy|
-|/rp value||To calculate the value of region based on blocks|redprotect.admin|
