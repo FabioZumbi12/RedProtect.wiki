@@ -30,7 +30,7 @@ The in-game command permissions need to be like following:\\
 |/rp pos2|**p2**|Set second position as wand tool|
 |/rp priority <priority>|**prior**|Set the priority for child regions|
 |/rp redefine <regionName>|**rdef**|Redefine the area of a region with wand tool|
-|/rp regen/undo|**regen**|Regen a region or undo a regenerated region. [[Click Here|#regen-command]]|
+|/rp regen/undo|**regen**|Regen a region or undo a regenerated region. [[Click Here|(03)-Commands#regen-command]]|
 |/rp removemember <player>|**rm**|To remove a player from region|
 |/rp removeadmin <player>|**ra**|To demote an admin to member|
 |/rp removeleader <player>|**rl**|To demote a player to admin from region|
