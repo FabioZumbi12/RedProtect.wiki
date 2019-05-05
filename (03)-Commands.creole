@@ -43,7 +43,7 @@ All player commands need to be executed inside a region you want to manage and o
 |/rp welcome <message/off/hide>|**wel**|Set a welcome message on enter the region|
 
 
-Console Commands:
+Console (or admin) Commands:
 
 {{https://image.prntscr.com/image/dpD3I0o6S4OwrBBdBpVbow.png|console}}
 
