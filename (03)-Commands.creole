@@ -8,7 +8,6 @@ All player commands need to be executed inside a region you want to manage and o
 |/rp addadmin <player>|**aa**|To promote a member to admin|
 |/rp addleader <player>|**al**|Promote a admin or member to leader|
 |/rp addmember <player>|**am**|To add a member in a region|
-|/rp admin | **ad** |Admin commands|
 |/rp blocklimit [other]|**blimit**|See block limits|
 |/rp border|**b**|To show the border of region|
 |/rp claim [regionName]|**cla**|To claim a region usgin wand tool|
