@@ -43,9 +43,10 @@ All player commands need to be executed inside a region you want to manage and o
 |/rp welcome <message/off/hide>|**wel**|Set a welcome message on enter the region|
 
 
-Console (or admin) Commands:
+Console Commands:
 
-{{https://image.prntscr.com/image/dpD3I0o6S4OwrBBdBpVbow.png|console}}
+
+{{https://cdn.discordapp.com/attachments/321959107550511104/584287245163298817/unknown.png|console}}
 
 
 WARNING - Using convertions tool will write/erase all data where database is transfered TO! Then Always make backups of your databases.
