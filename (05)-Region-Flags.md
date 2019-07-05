@@ -107,7 +107,7 @@ There's 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.
 |keep-levels|Keep the Player levels on death in a region|`/rp flag keep-levels [true/false]`|
 |cmd-onhealth|Execute the commands defined on this flag if the player has health equals or lower than defined on flag|`/rp flag cmd-onhealth health:[0-20] cmd:[cmd1],health:[0-20] cmd:[cmd2], ...`|
 |can-death|Deny player death if the health is equals to 1. The player still getting damage until reach 1 of health(different to flag "Invincible")|`/rp flag can-death [true/false]`|
-|max-players|Will allow players to enter in this region until the total of players inside dont reach the max-players set in this flag. Region members will bypass this flag, but will kick a random non member of region|`/rp flag max-players [true/false]`|
+|max-players|Will allow players to enter in this region until the total of players inside dont reach the max-players set in this flag. Region members will bypass this flag, but will kick a random non member of region|`/rp flag max-players [number]`|
 |cropsfarm|Allow player to break all types of crops and farms|`/rp flag cropsfarm [true/false]`|
 |spawn-wither|Allow player to spawn a wither using blocks|`/rp flag spawn-wither [true/false]`|
 |dynmap|Allow player hide or show your region on dynmap|`/rp flag dynmap [true/false]`|
