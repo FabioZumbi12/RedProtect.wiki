@@ -93,112 +93,25 @@ There's 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.
 |deny-cmds|This flag work like a blacklist and deny only specified commands and arguments on this flag and allow all other commands. Using arguments will only check if the command has the argument, if not the command will run normally|`/rp flag deny-cmds cmd:[cmd1] arg:[argument], cmd:[cmd2] arg:[argument], ...`|
 |allow-place|Allow non members to place specific blocks on region. Maybe you need to use Entity Type because entity blocks like itemframes and armor stands|`/rp flag allow-place (will open a gui)`|
 |allow-break|Allow players, mobs and villagers to be invincible on Region|`/rp flag allow-break (will open a gui)`|
-|invincible|Allow players, mobs and villagers to be invincible on Region|`/rp flag invincible [true/false]`|
-
-### **allow-break:**
-> Allow non members to break specific blocks on region. Maybe you need to use Entity Type because entity blocks like itemframes and armor stands. See the block material [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) and entity types [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).  
-> **Usage:** /rp flag allow-break [BLOCK_MATERIAL1/ENTITY_TYPE1], [BLOCK_MATERIAL2/ENTITY_TYPE2], ...  
-> **Permission:** redprotect.flag.admin.allow-break
-
-### **can-pet:**
-> Deny (and despawn) [My Pets](https://www.spigotmc.org/resources/mypet-premium.17566/) to be spawned inside regions with this flag on false.  
-> **Usage:** /rp flag can-pet [true/false]  
-> **Permission:** redprotect.flag.admin.can-pet
-
-### **can-projectiles:**
-> Deny any type of projectiles to be lanched on this region.  
-> **Usage:** /rp flag can-projectiles [true/false]  
-> **Permission:** redprotect.flag.admin.can-projectiles
-
-### **mob-loot:**
-> Deny any type of grief by monsters, like Enderman and Wither Skull.  
-> **Usage:** /rp flag mob-loot [true/false]  
-> **Permission:** redprotect.flag.admin.mob-loot
-
-### **can-hunger:**
-> Set to false to deny players hunger up, or down.  
-> **Usage:** /rp flag can-hunger [true/false]  
-> **Permission:** redprotect.flag.admin.can-hunger
-
-### **player-damage:**
-> Set to false to deny any type of damage to players.  
-> **Usage:** /rp flag player-damage [true/false]  
-> **Permission:** redprotect.flag.admin.player-damage
-
-### **forcefly:**
-> Force fly in any gamemode on regions with this flag.  
-> **Usage:** /rp flag forcefly [true/false]  
-> **Permission:** redprotect.flag.admin.forcefly
-
-### **gamemode:**
-> Set the gamemode of player on enter region, and back to default gamemode of world on exit.  
-> **Usage:** /rp flag gamemode [true/false]  
-> **Permission:** redprotect.flag.admin.gamemode
-
-### **forcepvp:**
-> If set on region, force the pvp player based on true/false stato of flag. Require PvPManager plugin.  
-> **Usage:** /rp flag forcepvp [true/false]  
-> **Permission:** redprotect.flag.admin.forcepvp
-
-### **view-distance:**
-> To allow set player view distance per region. Requires latest paperclip.jar.  
-> **Usage:** /rp flag view-distance [true/false]  
-> **Permission:** redprotect.flag.admin.view-distance
-
-### **can-pickup:**
-> Set if players can pickup itens inside a region.  
-> **Usage:** /rp flag can-pickup [true/false]  
-> **Permission:** redprotect.flag.admin.can-pickup
-
-### **can-drop:**
-> Set if Player can drop itens inside a region.  
-> **Usage:** /rp flag can-drop [true/false]  
-> **Permission:** redprotect.flag.admin.can-drop
-
-### **keep-inventory:**
-> Keep the Player inventory on region.  
-> **Usage:** /rp flag keep-inventory [true/false]  
-> **Permission:** redprotect.flag.admin.keep-inventory
-
-### **keep-levels:**
-> Keep the Player levels on region.  
-> **Usage:** /rp flag keep-levels [true/false]  
-> **Permission:** redprotect.flag.admin.keep-levels
-
-### **cmd-onhealth:**
-> Execute the commands defined on this flag if the player has health equals or lower than defined on flag.  
-> **Usage:** /rp flag cmd-onhealth health:[0-20] cmd:[cmd1],health:[0-20] cmd:[cmd2], ...  
-> **Permission:** redprotect.flag.admin.cmd-onhealth
-
-### **can-death:**
-> Deny player death if the health is equals to 1. The player still getting damage ulteil reach 1 of health(diferent to flag "Invincible").  
-> **Usage:** /rp flag can-death [true/false]  
-> **Permission:** redprotect.flag.admin.can-death  
-
-### **max-players:**
-> Will allow players to enter in this region until the total of players inside dont reach the max-players set in this flag. Region members will bypass this flag, but will kick a random non member of region.  
-> **Usage:** /rp flag max-players [positive number]  
-> **Permission:** redprotect.flag.admin.max-players
-
-### **cropsfarm:**
-> Allow player to break all types of crops and suggar cane farms.  
-> **Usage:** /rp flag cropsfarm [true/false]  
-> **Permission:** redprotect.flag.admin.cropsfarm
-
-### **spawn-wither:**
-> Allow player to spawn a wither using blocks.  
-> **Usage:** /rp flag spawn-wither [true/false]  
-> **Permission:** redprotect.flag.admin.spawn-wither
-
-### **dynmap:** (bukkit/spigot only)
-> Allow player hide or show your region on dynmap.  
-> **Usage:** /rp flag dynmap [true/false]  
-> **Permission:** redprotect.flag.admin.dynmap 
-
-### **particles:**
-> Allow spawn particles inside all region area. You can set ammount as `1-10` and will not low server tps or client fps.  
-> **Usage:** /rp flag particles [type name] [amount] [offsetx] [offsety] [offsetz] [velocity]  
-> **Permission:** redprotect.flag.admin.particles 
+|can-pet|Deny (and despawn) [My Pets](https://www.spigotmc.org/resources/mypet-premium.17566/) to be spawned inside regions with this flag on false|`/rp flag can-pet [true/false]`|
+|can-projectiles|Deny any type of projectiles to be launched on this region|`/rp flag can-projectiles [true/false]`|
+|mob-loot|Deny any type of grief by monsters, like Enderman and Wither Skull|`/rp flag mob-loot [true/false]`|
+|can-hunger|Set to false to deny players be hungry|`/rp flag can-hunger [true/false]`|
+|player-damage|Set to false to deny any type of damage to players|`/rp flag player-damage [true/false]`|
+|forcefly|Force fly in any gamemode on regions with this flag|`/rp flag forcefly [true/false]`|
+|gamemode|Set the gamemode of player on enter region, and back to default gamemode of world on exit|`/rp flag gamemode [true/false]`|
+|forcepvp|If set on region, force the pvp player based on true/false stato of flag. Require PvPManager plugin|`/rp flag forcepvp [true/false]`|
+|can-pickup|Set if players can pickup itens inside a region|`/rp flag can-pickup [true/false]`|
+|can-drop|Set if Player can drop itens inside a region|`/rp flag can-drop [true/false]`|
+|keep-inventory|Keep the Player inventory on death in a region|`/rp flag keep-inventory [true/false]`|
+|keep-levels|Keep the Player levels on death in a region|`/rp flag keep-levels [true/false]`|
+|cmd-onhealth|Execute the commands defined on this flag if the player has health equals or lower than defined on flag|`/rp flag cmd-onhealth health:[0-20] cmd:[cmd1],health:[0-20] cmd:[cmd2], ...`|
+|can-death|Deny player death if the health is equals to 1. The player still getting damage until reach 1 of health(different to flag "Invincible")|`/rp flag can-death [true/false]`|
+|max-players|Will allow players to enter in this region until the total of players inside dont reach the max-players set in this flag. Region members will bypass this flag, but will kick a random non member of region|`/rp flag max-players [true/false]`|
+|cropsfarm|Allow player to break all types of crops and farms|`/rp flag cropsfarm [true/false]`|
+|spawn-wither|Allow player to spawn a wither using blocks|`/rp flag spawn-wither [true/false]`|
+|dynmap|Allow player hide or show your region on dynmap|`/rp flag dynmap [true/false]`|
+|particles|Allow spawn particles inside all region area. You can set amount as `1-10` and will not low server tps or client fps|`/rp flag particles [type name] [amount] [offsetx] [offsety] [offsetz] [velocity]`|
 
 *** ***
 # Global Flags:
