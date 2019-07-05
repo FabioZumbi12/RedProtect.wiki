@@ -2,9 +2,8 @@
 * [Player Flags (Normal)](#normal-player-flags-true--false)
 * [Admin Flags](#admin-flags)
 * [Global Flags (World Flags)](#global-flags)
-* [Change Sign Flags](#change-sign-flags)
+* [Sign Flags](#change-sign-flags)
 * [Set default flag values](#set-default-flag-values)
-* [Set admin flags as Player flags](#set-admin-flags-as-player-flags)
 
 The brackets represents command arguments. Remove the brackets for commands!
 
@@ -200,19 +199,13 @@ Your player can change the flag value using signs, instead of **GUI** and **/rp 
 Put a sign inside RedProtect region to use the sign flags.
 
 Put **[flag]** on first line, and the **flag name** on second line. The other line will be completed on place the sign:
+
+
 ![flag sign](http://image.prntscr.com/image/2f12a6fd615a4e2198f8034e26934cbb.png)
 
 If you rename the region, you need to place the sign again. if you change the flag using GUI or command, this will update the sign at the same time.
 
 *** ***
 # Set default flag values:
-You can set the default values for new region created by player adding the flag values on **config.yml** file.
+You can set the default values for new region created by player adding the flag values on **config.conf** file.
 Add the flag like the other flags already on config file and NEVER remove default values of the player flags, only remove and add for admin flags added by you.
-
-*** ***
-# Set admin flags as Player flags:
-If you give permissions for admin flags and want your players to access this flags using the flag GUI (/rp flag) or command flags, you can add the flag to the **enabled-flags** list on **config.yml** and adding a default flag value. The Player flags support true/false flags and will trown errors if you add admin flags where not accept true/false values.
-
-Dont forget to give the flag permission to your players or groups. The permission is something like **redprotect.flag.[flag-name]**
-
-See the line where you can add the flags to access from flag GUI and flag commands [HERE!](https://github.com/FabioZumbi12/RedProtect/blob/master/RedProtect-Spigot/src/main/resources/config.yml#L230)
