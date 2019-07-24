@@ -18,7 +18,7 @@ New design:
 
 To use this gui the command is **/rp flag** and work only inside region. The player already have the permissions to use this command by default but if you need, you can deny the permission **redprotect.own.panel**.  
 
-If you are admin, or have the permission **redprotect.gui.edit** you can change the position of items and separators on Gui using the command **/rp flag gui-edit [lines-to-add]**.  
+If you are admin, or have the permission **redprotect.command.gui.edit** you can change the position of items and separators on Gui using the command **/rp flag gui-edit [lines-to-add]**.  
 
 There's 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.  
 
