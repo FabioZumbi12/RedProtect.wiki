@@ -25,7 +25,7 @@ There's 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.
 *** ***
 # Normal Player Flags (true & false):
 - Permission: `redprotect.flag.(flagname)`
-- To bypass a flag: `redprotect.flag.(flagname).bypass`
+- To bypass a flag: `redprotect.flag.bypass.(flagname)`
 - The permissions for this flags is granted for all players by default.  
 - The default values for this flags in on configuration file.  
 
