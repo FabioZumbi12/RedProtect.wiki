@@ -54,3 +54,5 @@ Example 4 - Get the leaders:
       String uuid= leaders.get(0).getUUID();
       String player = leaders.get(0).getPlayerName();
     }
+
+You can see more info on API class with cometed methods: https://github.com/FabioZumbi12/RedProtect/blob/master/RedProtect-Spigot/src/main/java/br/net/fabiozumbi12/RedProtect/Bukkit/API/RedProtectAPI.java
