@@ -113,7 +113,7 @@ There's 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.
 |spawn-wither|Allow player to spawn a wither using blocks|`/rp flag spawn-wither [true/false]`|
 |dynmap|Allow player hide or show your region on dynmap|`/rp flag dynmap [true/false]`|
 |particles|Allow spawn particles inside all region area. You can set amount as `1-10` and will not low server tps or client fps|`/rp flag particles [type name] [amount] [offsetx] [offsety] [offsetz] [velocity]`|
-|**can-move**|Deny player to move in a region.The player gets frozen if inside a region.|`/rp flag can-mode [true/false]`|
+|can-move|Deny player to move in a region.The player gets frozen if inside a region.|`/rp flag can-mode [true/false]`|
 
 *** ***
 # Global Flags:
