@@ -3,7 +3,9 @@
 ## Command permissisons:
 RedProtect uses one permissison per command. The command perms is all equals and has a relative admin permisisons too.
 
-Example:  
+The default permissions, to allow all basic commands is: `redprotect.command.user`
+
+Other commands example:  
 Normal: `redprotect.command.teleport`  
 Admin: `redprotect.command.admin.teleport`  
 
