@@ -1,7 +1,7 @@
 # Permissions
 
 ## Command permissisons:
-RedProtect uses one permissison per command. The command perms is all equals and has a relative admin permisisons too.
+RedProtect uses one permission per command. The command perms is all equals and has a relative admin permissions too.
 
 The default permissions, to allow all basic commands is: `redprotect.command.user`
 
