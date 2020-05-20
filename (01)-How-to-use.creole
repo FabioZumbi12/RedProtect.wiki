@@ -7,6 +7,9 @@ PT-BR - By Farcrono's
 * Deletar o Terreno: [[https://youtu.be/ov3iNz_qKwY?t=193|https://youtu.be/ov3iNz_qKwY?t=193]]
 * Expandir o Terreno: [[https://youtu.be/ov3iNz_qKwY?t=235|https://youtu.be/ov3iNz_qKwY?t=235]]
 * Adicionar Player no Terreno: [[https://youtu.be/ov3iNz_qKwY?t=425|https://youtu.be/ov3iNz_qKwY?t=425]]
+* Baú Privado: [[https://youtu.be/ov3iNz_qKwY?t=522|https://youtu.be/ov3iNz_qKwY?t=522]]
+* Vender Terreno (com plugin [[BuyRegion|https://www.spigotmc.org/resources/buyregion-1-13.60189/]]): [[https://youtu.be/ov3iNz_qKwY?t=616|https://youtu.be/ov3iNz_qKwY?t=616]]
+* Alugar Terreno (com plugin [[BuyRegion|https://www.spigotmc.org/resources/buyregion-1-13.60189/]]): [[https://youtu.be/ov3iNz_qKwY?t=732|https://youtu.be/ov3iNz_qKwY?t=732]]
 
 = - Installation =
 
