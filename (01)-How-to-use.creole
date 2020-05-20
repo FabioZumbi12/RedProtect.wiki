@@ -1,3 +1,13 @@
+= - Video Tutorials - =
+
+PT-BR - By Farcrono's
+* Protegendo Terreno: [[https://youtu.be/ov3iNz_qKwY?t=16|https://youtu.be/ov3iNz_qKwY?t=16]]
+* Alterando Flags: [[https://youtu.be/ov3iNz_qKwY?t=124|https://youtu.be/ov3iNz_qKwY?t=124]]
+* Mensagem de Boas-Vindas: [[https://youtu.be/ov3iNz_qKwY?t=162|https://youtu.be/ov3iNz_qKwY?t=162]]
+* Deletar o Terreno: [[https://youtu.be/ov3iNz_qKwY?t=193|https://youtu.be/ov3iNz_qKwY?t=193]]
+* Expandir o Terreno: [[https://youtu.be/ov3iNz_qKwY?t=235|https://youtu.be/ov3iNz_qKwY?t=235]]
+* Adicionar Player no Terreno: [[https://youtu.be/ov3iNz_qKwY?t=425|https://youtu.be/ov3iNz_qKwY?t=425]]
+
 = - Installation =
 
 # Download and copy the RedProtect.jar to your plugins folder.
