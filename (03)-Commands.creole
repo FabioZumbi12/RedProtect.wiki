@@ -10,6 +10,7 @@ All player commands need to be executed inside a region you want to manage and o
 |/rp addmember <player>|**am**|To add a member in a region|
 |/rp blocklimit [other]|**blimit**|See block limits|
 |/rp border|**b**|To show the border of region|
+|/rp can-purge|**cp**|Enable purge for a region|
 |/rp claim [regionName]|**cla**|To claim a region usgin wand tool|
 |/rp claimlimit [other]|**cl**|See the claim limit|
 |/rp copyflag [from] [tp]|**cf**|To copy flags from one region to other|
@@ -27,6 +28,7 @@ All player commands need to be executed inside a region you want to manage and o
 |/rp near|**n**|Liste regions near 50 blocks|
 |/rp pos1|**p1**|Set first position as wand tool|
 |/rp pos2|**p2**|Set second position as wand tool|
+|/rp purge-limit|**pl**|Check the limit of disabled purge regions|
 |/rp priority <priority>|**prior**|Set the priority for child regions|
 |/rp redefine <regionName>|**rdef**|Redefine the area of a region with wand tool|
 |/rp regen/undo|**regen**|Regen a region or undo a regenerated region. [[Click Here|(03)-Commands#regen-command]]|
