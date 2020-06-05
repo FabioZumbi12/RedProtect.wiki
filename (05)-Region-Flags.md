@@ -69,6 +69,7 @@ There's 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.
 * To bypass a flag: `redprotect.flag.admin.(flagname).bypass`  
 * Perm to allow players to use an admin perm: `redprotect.flag.(flagname)`  
 * To remove an admin flag, use the command `\rp flag (flagname) remove`
+* All flags related to players like enter/exit region, uses the placeholder `{player}` to get the player
 
 |**=    Flag    =**|**=    Description    =**|**=    Usage    =**|
 |:-:|:-:|:-:|
