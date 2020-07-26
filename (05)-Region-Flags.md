@@ -103,7 +103,7 @@ There's 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.
 |can-hunger|Set to false to deny players be hungry|`/rp flag can-hunger [true/false]`|
 |player-damage|Set to false to deny any type of damage to players|`/rp flag player-damage [true/false]`|
 |forcefly|Force fly in any gamemode on regions with this flag|`/rp flag forcefly [true/false]`|
-|gamemode|Set the gamemode of player on enter region, and back to default gamemode of world on exit|`/rp flag gamemode [true/false]`|
+|gamemode|Set the gamemode of player on enter region, and back to default gamemode of world on exit|`/rp flag gamemode gamemode-name`|
 |forcepvp|If set on region, force the pvp player based on true/false stato of flag. Require PvPManager plugin|`/rp flag forcepvp [true/false]`|
 |can-pickup|Set if players can pickup itens inside a region|`/rp flag can-pickup [true/false]`|
 |can-drop|Set if Player can drop itens inside a region|`/rp flag can-drop [true/false]`|
