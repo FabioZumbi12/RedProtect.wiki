@@ -34,8 +34,8 @@ Redprotect comes with a pre-maded house in schematic format (WorldEdit exported 
 ## How to protect/claim a region
 
 There's two modes:
-1. [Claim with protection Blocks](https://github.com/FabioZumbi12/RedProtect/wiki/(01)-How-to-use#claiming-with-protection-blocks)
-1. [Claim with wand tool](https://github.com/FabioZumbi12/RedProtect/wiki/(01)-How-to-use#with-wand-tool)
+1. [Claim with protection Blocks](https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#claiming-with-protection-blocks)
+1. [Claim with wand tool](https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#with-wand-tool)
 
 **The claim modes are:**
 * **BLOCK**: Use blocks to claim region;
@@ -74,6 +74,7 @@ On config file `config.conf`, use `ctrl+f` to search for `world-types` and in yo
 1. You don't need to add the other players as admin or member in the big region, only on childs(own regions);
 
 ## Optional steps:
-If you add more players in your region, you can make your chests private.\\
+If you add more players in your region, you can make your chests private.
+
 1. Put a sing on your chest and write **[private]** on first line.
 1. Leave the second line blank and add more players to acces that chest using the 3 and 4 lines.
