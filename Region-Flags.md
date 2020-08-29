@@ -22,8 +22,7 @@ If you are admin, or have the permission **redprotect.command.gui.edit** you can
 
 There's 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.  
 
-*** ***
-# Normal Player Flags (true & false):
+## Normal Player Flags (true & false):
 - Permission: `redprotect.flag.(flagname)`
 - To bypass a flag: `redprotect.flag.bypass.(flagname)`
 - The permissions for this flags is granted for all players by default.  
@@ -63,8 +62,7 @@ There's 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.
 |**redstone**|Allow player to have effects (by potion or region effects) inside regions. Any potion effects will be removed if **false**|
 |**block-transform**|Allow or deny block transformations like concrete|
 
-*** ***
-# Admin Flags:
+## Admin Flags:
 * Permission: `redprotect.flag.admin.(flagname)`  
 * To bypass a flag: `redprotect.flag.admin.(flagname).bypass`  
 * Perm to allow players to use an admin perm: `redprotect.flag.(flagname)`  
@@ -118,8 +116,7 @@ There's 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.
 |particles|Allow spawn particles inside all region area. You can set amount as `1-10` and will not low server tps or client fps|`/rp flag particles [type name] [amount] [offsetx] [offsety] [offsetz] [velocity]`|
 |can-move|Deny player to move in a region.The player gets frozen if inside a region.|`/rp flag can-mode [true/false]`|
 
-*** ***
-# Global Flags:
+## Global Flags:
 Global flags is only active if theres no regions on player location. This flags is located on file "**globalflags.yml**" in plugins/RedProtect folder and can changed only by this file, then use **/rp reload** after changes. For global flags, the player will not receive any messsage and notification about this flags. 
 
 ### **build:**
@@ -197,10 +194,10 @@ Global flags is only active if theres no regions on player location. This flags 
 
 Looking into **plugin.yml** inside RedProtect.jar, on **redprotect.flags.all** you can see all player and admin flags permissions to use.
 
-[Click here to acess the plugin.yml now!](https://github.com/FabioZumbi12/RedProtect/blob/master/src/main/resources/plugin.yml#L43)
+[Click here to acess the plugin.yml now!](https://github.com/FabioZumbi12/RedProtect/blob/master/RedProtect-Spigot/src/main/resources/plugin.yml#L13)
 
-*** ***
-# Change Sign Flags
+
+## Change Sign Flags
 Your player can change the flag value using signs, instead of **GUI** and **/rp flag [flag]** command.
 Put a sign inside RedProtect region to use the sign flags.
 
@@ -211,7 +208,6 @@ Put **[flag]** on first line, and the **flag name** on second line. The other li
 
 If you rename the region, you need to place the sign again. if you change the flag using GUI or command, this will update the sign at the same time.
 
-*** ***
-# Set default flag values:
+## Set default flag values:
 You can set the default values for new region created by player adding the flag values on **config.conf** file.
 Add the flag like the other flags already on config file and NEVER remove default values of the player flags, only remove and add for admin flags added by you.
