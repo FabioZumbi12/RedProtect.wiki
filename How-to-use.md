@@ -77,7 +77,7 @@ On config file `config.conf`, use `ctrl+f` to search for `world-types` and in yo
 1. This other players can manage their regions like a single region, and with this, your streets and other builds inside this big region still protected;
 1. You don't need to add the other players as admin or member in the big region, only on childs(own regions);
 
-## Optional steps:
+## Private Chests (and other inventory blocks):
 If you add more players in your region, you can make your chests private.
 
 1. Put a sing on your chest and write **[private]** on first line.
