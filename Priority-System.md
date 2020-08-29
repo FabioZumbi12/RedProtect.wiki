@@ -1,4 +1,4 @@
-Priority system allow players to create villages, comunities, cities or big regions with other regions inside to define priorities, effects, flags, gamemode and etc.
+Priority system allow players to create villages, communities, cities or big regions with other regions inside to define priorities, effects, flags, game mode and etc.
 
 The priority system its easy to use:
 
