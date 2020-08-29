@@ -17,3 +17,5 @@
 * [Util Commands](https://github.com/FabioZumbi12/RedProtect/wiki/Commands#util-commands)
 * [Admin or Mod Commands](https://github.com/FabioZumbi12/RedProtect/wiki/Commands#admin-or-mod-commands)
 * [Portal Creation](https://github.com/FabioZumbi12/RedProtect/wiki/Commands#portal-creation)
+* [Console Commands](https://github.com/FabioZumbi12/RedProtect/wiki/Commands#console-commands)
+* [Regen Command](https://github.com/FabioZumbi12/RedProtect/wiki/Commands#regen-command)
