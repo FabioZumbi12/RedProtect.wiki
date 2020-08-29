@@ -21,4 +21,4 @@
 * [Regen Command](https://github.com/FabioZumbi12/RedProtect/wiki/Commands#regen-command)
 ## [Auto Purge, Regen and Auto Sell](https://github.com/FabioZumbi12/RedProtect/wiki/Auto-Purge,-Regen-and-Auto-Sell)
 * [Purge Options](https://github.com/FabioZumbi12/RedProtect/wiki/Auto-Purge,-Regen-and-Auto-Sell#purge-options)
-* [Sell options](https://github.com/FabioZumbi12/RedProtect/wiki/Auto-Purge,-Regen-and-Auto-Sell#sell-options)
+* [Sell Options](https://github.com/FabioZumbi12/RedProtect/wiki/Auto-Purge,-Regen-and-Auto-Sell#sell-options)
