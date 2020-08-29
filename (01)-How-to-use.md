@@ -50,30 +50,30 @@ There's two modes:
 
 
 ### Claiming with protection blocks:
-//Video showing how to protect using fences: https://www.youtube.com/watch?v=qKIB8UeYiJ4
+Video showing how to protect using fences: https://www.youtube.com/watch?v=qKIB8UeYiJ4
 
-# Surround your house, farm or region with fences or redstone dust (configurable).
-# Put a sign next or attached to the block you used to surround your region, and write **[rp]** on first line.
-# Leave the second line blank or give a name for your region.
-# Use the 3 and 4 lines to add friends as owners on your region, or leave blank if you want to add after.
-# Create more regions inside another region to create a village, or a city, then give owner for other player in this regions.
+1. Surround your house, farm or region with fences or redstone dust (configurable).
+1. Put a sign next or attached to the block you used to surround your region, and write **[rp]** on first line.
+1. Leave the second line blank or give a name for your region.
+1. Use the 3 and 4 lines to add friends as owners on your region, or leave blank if you want to add after.
+1. Create more regions inside another region to create a village, or a city, then give owner for other player in this regions.
 
 ### With wand tool:
-//Video showing how to claim using wand tool: https://www.youtube.com/watch?v=4sOey5vcarw
+Video showing how to claim using wand tool: https://www.youtube.com/watch?v=4sOey5vcarw
 
-# Use the command **/rp wand** or give the wand tool with a kit(recommended);
-# With wand tool, choose one corner with right click, and the oposite corner with left click, making a squared region;
-# Use the command **/rp claim [NemoOfRegion] [additional owner]** to claim a region with you as owner. All [] argumments is optional;
-# Admins and OPs can use **/rp define [NameOfRegion]** or "#server#" to make a server region region (this region will not be removed by purge system and sell system). [NameOfRegion] is optional too.
+1. Use the command **/rp wand** or give the wand tool with a kit(recommended);
+1. With wand tool, choose one corner with right click, and the oposite corner with left click, making a squared region;
+1. Use the command **/rp claim [NemoOfRegion] [additional owner]** to claim a region with you as owner. All [] argumments is optional;
+1. Admins and OPs can use **/rp define [NameOfRegion]** or "#server#" to make a server region region (this region will not be removed by purge system and sell system). [NameOfRegion] is optional too.
 
 ## How to make a Village/City
-# First, create a big region. Admins can help create this region with wand tool and then set the player as leader with **/rp addleader <playerName>** to be the major of Village/City;
-# Now you(as leader of the big region) can create other regions as you want inside this big region;
-# Adding others regions, you can add other players as admin in this others regions. This players CAN'T remove the "major" as leader of this child regions, once the major is owner of the big region. The admins can change the flags and adde other Admins and Members, but cant remove the regions, cant change the priority and cant add/remove the leaders.
-# This other players can manage their regions like a single region, and with this, your streets and other builds inside this big region still protected;
-# You dont need to add the other players as admin or member in the big region, only on childs(own regions);
+1. First, create a big region. Admins can help create this region with wand tool and then set the player as leader with **/rp addleader <playerName>** to be the major of Village/City;
+1. Now you(as leader of the big region) can create other regions as you want inside this big region;
+1. Adding others regions, you can add other players as admin in this others regions. This players CAN'T remove the "major" as leader of this child regions, once the major is owner of the big region. The admins can change the flags and adde other Admins and Members, but cant remove the regions, cant change the priority and cant add/remove the leaders.
+1. This other players can manage their regions like a single region, and with this, your streets and other builds inside this big region still protected;
+1. You don't need to add the other players as admin or member in the big region, only on childs(own regions);
 
 ## Optional steps:
 If you add more players in your region, you can make your chests private.\\
-# Put a sing on your chest and write **[private]** on first line.
-# Leave the second line blank and add more players to acces that chest using the 3 and 4 lines.
+1. Put a sing on your chest and write **[private]** on first line.
+1. Leave the second line blank and add more players to acces that chest using the 3 and 4 lines.
