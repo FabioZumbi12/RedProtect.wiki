@@ -22,7 +22,7 @@ You can check if the Redprotect is present and loaded using the code on your mai
 
 With this we check if the RedProtect is installed and enabled. Now, you can use the method **RedProtect.get().getAPI()** to get the region, flags or add flags, and all other API methods from api. 
 
-## Example 1 - Get the region the player is
+## Example 1 - Get region the player is
 
     public static Region getPlayerRegion(Player p){
         if (MyPluginClass.RedProtect){
@@ -39,7 +39,7 @@ If there's no region on player location, the method will return **null**.
         r.setFlag("chest",true); //allow others to access chests on region; 
     }
 
-## Example 3 - Allow or deny something if player can build
+## Example 3 - Allow or deny something, checking if a player can build
 
     Region r = getPlayerRegion(p);
     if (r != null && r.canBuild(p)){
