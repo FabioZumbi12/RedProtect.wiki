@@ -6,7 +6,7 @@ The priority system its easy to use:
 * _Main region is the lower priority (bigger regions);_
 * _Children regions is the high priority (little regions inside that bigger);_
 
-## Limit Blocks Sumary
+## Limit Blocks Summary
 The priorities are auto assigned based on region sizes.
 
 ## Normal Areas Getting Block Limits
