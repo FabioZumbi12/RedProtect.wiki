@@ -41,3 +41,6 @@
 * [Region Getting Block Limits](https://github.com/FabioZumbi12/RedProtect/wiki/Priority-System#normal-areas-getting-block-limits)
 * [Main and Child NOT Getting Limits](https://github.com/FabioZumbi12/RedProtect/wiki/Priority-System#main-and-child-not-getting-block-limits)
 * [Main and Child Getting Limits](https://github.com/FabioZumbi12/RedProtect/wiki/Priority-System#main-and-child-getting-block-limits)
+## [Portal Creation](https://github.com/FabioZumbi12/RedProtect/wiki/Portal-Creation)
+* [Instruções](https://github.com/FabioZumbi12/RedProtect/wiki/Portal-Creation#instructions)
+* [Remove Portals](https://github.com/FabioZumbi12/RedProtect/wiki/Portal-Creation#remove-the-portal)
