@@ -1,7 +1,5 @@
 RedProtect can remove or put to seel regions where the leaders or admins don't join anymore on server based on out time. This can be enabled on configuration.
 
-
-***
 ## Purge Options:
 
 This is the purge options:
