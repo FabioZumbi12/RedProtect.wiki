@@ -10,7 +10,7 @@ _Can make all of member can, in addition, can change the flags values, add or re
 ## Leader
 _Can make the same as Admin, but can remove and create more regions inside others of same leader, set priority and add others leaders, and add/remove more admins and members. Only the leaders can list regions with **/rp list** and transfer the region to other players adding other leaders._
 
-The permission to bypass the request and directly add the leader without need to use `/rp lyes/lno` is **redprotect.bypass.addleader**
+The permission to bypass the request and directly add the leader without need to use `/rp lyes/lno` is **redprotect.command.addleader.bypass**
 
 
 **Go to [commands page](Commands) to see the commands to promote/demote players!**
