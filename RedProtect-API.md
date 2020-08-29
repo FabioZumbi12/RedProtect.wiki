@@ -1,6 +1,7 @@
 RedProtect offer an API to easily manage the regions, check for flags and player permissions.  
 Use the Github maven api in your pom.xml:
 
+## Maven Repository
 **Repository:**  
 ```xml
 <repositories>  
