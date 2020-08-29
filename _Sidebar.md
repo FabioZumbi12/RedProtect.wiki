@@ -22,3 +22,6 @@
 ## [Auto Purge, Regen and Auto Sell](https://github.com/FabioZumbi12/RedProtect/wiki/Auto-Purge,-Regen-and-Auto-Sell)
 * [Purge Options](https://github.com/FabioZumbi12/RedProtect/wiki/Auto-Purge,-Regen-and-Auto-Sell#purge-options)
 * [Sell Options](https://github.com/FabioZumbi12/RedProtect/wiki/Auto-Purge,-Regen-and-Auto-Sell#sell-options)
+## [Permissions](https://github.com/FabioZumbi12/RedProtect/wiki/Permissions)
+* [Command Permissions](https://github.com/FabioZumbi12/RedProtect/wiki/Permissions#command-permissisons)
+* [Claim and Block Limits](https://github.com/FabioZumbi12/RedProtect/wiki/Permissions#claim-and-block-limits)
