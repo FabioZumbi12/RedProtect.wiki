@@ -10,3 +10,4 @@
   * [With Wand Tool](https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#with-wand-tool)
 * [Creating Villages and Cities](https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#how-to-make-a-villagecity)
 * [Private Chests](https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#private-chests-and-other-inventory-blocks)
+## [Commands](https://github.com/FabioZumbi12/RedProtect/wiki/Commands)
