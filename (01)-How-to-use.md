@@ -13,13 +13,13 @@ PT-BR - By Farcrono's
 
 ## Installation
 
-# Download and copy the RedProtect.jar to your plugins folder.
-# Run the server to generate the configuration, databases and language files.
-# Customize the configuration to all your needs, and use the language file to translate to your localization.
-# Use /rp reload to get changes working.
+1. Download and copy the RedProtect.jar to your plugins folder.
+1. Run the server to generate the configuration, databases and language files.
+1. Customize the configuration to all your needs, and use the language file to translate to your localization.
+1. Use /rp reload to get changes working.
 
 ## Allow players to paste your first House
-{{http://image.prntscr.com/image/6536804780c34757949b0351a78e1ec7.jpeg|first house}}
+![first house](http://image.prntscr.com/image/6536804780c34757949b0351a78e1ec7.jpeg)
 
 Redprotect comes with a pre-maded house in schematic format (WorldEdit exported file) to allow players to place your first PROTECTED home in your servers.
 
@@ -33,11 +33,11 @@ Redprotect comes with a pre-maded house in schematic format (WorldEdit exported 
 
 ## How to protect/claim a region
 
-There's two modes:\\
-1 - [[Claiming with protection blocks;|https://github.com/FabioZumbi12/RedProtect/wiki/(01)-How-to-use#1---claiming-with-protection-blocks]]\\
-2 - [[With wand tool;|https://github.com/FabioZumbi12/RedProtect/wiki/(01)-How-to-use#2---with-wand-tool]]\\
+There's two modes:
+1. [Claim with protection Blocks](https://github.com/FabioZumbi12/RedProtect/wiki/(01)-How-to-use#claiming-with-protection-blocks)
+1. [Claim with wand tool](https://github.com/FabioZumbi12/RedProtect/wiki/(01)-How-to-use#with-wand-tool)
 
-//* Change the claim method on configuration file in "region-settings > claim-mode". The permissions is not necessary and was removed.//\\
+* Change the claim method on configuration file in "region-settings > claim-mode". The permissions is not necessary and was removed.
 
 **The claim modes are:**
 * **BLOCK**: Use blocks to claim region;
