@@ -37,8 +37,6 @@ There's two modes:
 1. [Claim with protection Blocks](https://github.com/FabioZumbi12/RedProtect/wiki/(01)-How-to-use#claiming-with-protection-blocks)
 1. [Claim with wand tool](https://github.com/FabioZumbi12/RedProtect/wiki/(01)-How-to-use#with-wand-tool)
 
-* Change the claim method on configuration file in "region-settings > claim-mode". The permissions is not necessary and was removed.
-
 **The claim modes are:**
 * **BLOCK**: Use blocks to claim region;
 * **WAND**: Use wand tool to claim regions;
@@ -50,16 +48,18 @@ There's two modes:
 
 
 ### Claiming with protection blocks:
-Video showing how to protect using fences: https://www.youtube.com/watch?v=qKIB8UeYiJ4
+Video showing how to protect using fences: https://www.youtube.com/watch?v=qKIB8UeYiJ4  
+Claim blocks its the default configuration and will work by default without need to change any configuration.
 
-1. Surround your house, farm or region with fences or redstone dust (configurable).
+1. Surround your house with a retangular or square fences or redstone dust (configurable).
 1. Put a sign next or attached to the block you used to surround your region, and write **[rp]** on first line.
 1. Leave the second line blank or give a name for your region.
-1. Use the 3 and 4 lines to add friends as owners on your region, or leave blank if you want to add after.
-1. Create more regions inside another region to create a village, or a city, then give owner for other player in this regions.
+1. Use the 3 and 4 lines to add friends as leader on your region, or leave blank if you want to add after.
+1. Create more regions inside another region to create a village, or a city, then give member or admin to other players in this regions.
 
 ### With wand tool:
-Video showing how to claim using wand tool: https://www.youtube.com/watch?v=4sOey5vcarw
+Video showing how to claim using wand tool: https://www.youtube.com/watch?v=4sOey5vcarw  
+On config file `config.conf`, use `ctrl+f` to search for `world-types` and in your world properties set to `BLOCK`, `WAND` or `BOTH`. The config comments will help with more details.
 
 1. Use the command **/rp wand** or give the wand tool with a kit(recommended);
 1. With wand tool, choose one corner with right click, and the oposite corner with left click, making a squared region;
