@@ -1,5 +1,3 @@
-## RedProtect Portals
-
 With RedProtect you can create portals from one location directly to an other rp (region).
 
 ## Instructions
