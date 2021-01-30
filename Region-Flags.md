@@ -115,6 +115,7 @@ There's 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.
 |dynmap|Allow player hide or show your region on dynmap|`/rp flag dynmap [true/false]`|
 |particles|Allow spawn particles inside all region area. You can set amount as `1-10` and will not low server tps or client fps|`/rp flag particles [type name] [amount] [offsetx] [offsety] [offsetz] [velocity]`|
 |can-move|Deny player to move in a region.The player gets frozen if inside a region.|`/rp flag can-mode [true/false]`|
+|can-collide|Disable player collisions on a regions. Out of a region the collision is enabled again.|`/rp flag can-collide [true/false]`| 
 
 ## Global Flags:
 Global flags is only active if theres no regions on player location. This flags is located on file "**globalflags.yml**" in plugins/RedProtect folder and can changed only by this file, then use **/rp reload** after changes. For global flags, the player will not receive any messsage and notification about this flags. 
