@@ -129,7 +129,7 @@ Global flags is only active if theres no regions on player location. This flags 
 ### **entity-block-damage:**
 > Deny explosive entities to damage blocks in this world;
 
-### **fore-block-damage:**
+### **fire-block-damage:**
 > Deny tnt and fire to damage blocks in this world;
 
 ### **fire-block-damage:**
