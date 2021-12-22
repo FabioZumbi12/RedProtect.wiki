@@ -5,7 +5,7 @@
 * [Video Tutorials](https://github.com/FabioZumbi12/RedProtect/How-to-use#video-tutorials)
 * [Installation](https://github.com/FabioZumbi12/RedProtect/How-to-use#installation)
 * [Paste a First House](https://github.com/FabioZumbi12/RedProtect/How-to-use##allow-players-to-paste-your-first-house)
-* [Protecting/Claiming a Region](https://github.com/FabioZumbi12/RedProtect/How-to-use#how-to-protectclaim-a-region)
+* [Protecting/Claiming a Region](https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#how-to-protectclaim-a-region)
   * [With Protection Blocks](https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#claiming-with-protection-blocks)
   * [With Wand Tool](https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#with-wand-tool)
 * [Creating Villages and Cities](https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#how-to-make-a-villagecity)
