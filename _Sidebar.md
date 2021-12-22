@@ -8,6 +8,7 @@
 * [Protecting/Claiming a Region](https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#how-to-protectclaim-a-region)
   * [With Protection Blocks](https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#claiming-with-protection-blocks)
   * [With Wand Tool](https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#with-wand-tool)
+  * [Expanding a Region](https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#expanding-e-region)
 * [Creating Villages and Cities](https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#how-to-make-a-villagecity)
 * [Private Chests](https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#private-chests-and-other-inventory-blocks)
 ## [Commands](https://github.com/FabioZumbi12/RedProtect/wiki/Commands)
