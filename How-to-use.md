@@ -70,6 +70,10 @@ On config file `config.conf`, use `ctrl+f` to search for `world-types` and in yo
 1. Use the command **/rp claim [NemoOfRegion] [additional owner]** to claim a region with you as owner. All [] argumments is optional;
 1. Admins and OPs can use **/rp define [NameOfRegion]** or "#server#" to make a server region region (this region will not be removed by purge system and sell system). [NameOfRegion] is optional too.
 
+## Expanding e Region
+If the player has the permission `redprotect.command.redefine`, with the wand tool, the player can clik with left and right buttons on the corners top be expanded, and then use the command `/rp redefine [regionName]`.
+The player need to have block limit to do this.
+
 ## How to make a Village/City
 1. First, create a big region. Admins can help create this region with wand tool and then set the player as leader with **/rp addleader <playerName>** to be the major of Village/City;
 1. Now you(as leader of the big region) can create other regions as you want inside this big region;
