@@ -71,7 +71,7 @@ On config file `config.conf`, use `ctrl+f` to search for `world-types` and in yo
 1. Admins and OPs can use **/rp define [NameOfRegion]** or "#server#" to make a server region region (this region will not be removed by purge system and sell system). [NameOfRegion] is optional too.
 
 ## Expanding e Region
-If the player has the permission `redprotect.command.redefine`, with the wand tool, the player can clik with left and right buttons on the corners top be expanded, and then use the command `/rp redefine [regionName]`.
+If the player has the permission `redprotect.command.redefine`, with the wand tool, the player can clik with left and right buttons on the corners top be expanded, and then use the command `/rp redefine [regionName]`.  
 The player need to have block limit to do this.
 
 ## How to make a Village/City
