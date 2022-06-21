@@ -94,7 +94,7 @@ There's 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.
 |allow-cmds|This flags work like a WHITELIST and allow only the commands and arguments listed on this flags(excluding "/rp"). Using arguments will only check if the command has the arguments , if not the command will run normally|`/rp flag allow-cmds cmd:[cmd1] arg:[argument], cmd:[cmd2] arg:[argument], ...`|
 |deny-cmds|This flag work like a blacklist and deny only specified commands and arguments on this flag and allow all other commands. Using arguments will only check if the command has the argument, if not the command will run normally|`/rp flag deny-cmds cmd:[cmd1] arg:[argument], cmd:[cmd2] arg:[argument], ...`|
 |allow-place|Allow non members to place specific blocks on region. Maybe you need to use Entity Type because entity blocks like itemframes and armor stands|`/rp flag allow-place (will open a gui)`|
-|allow-break|Allow players, mobs and villagers to be invincible on Region|`/rp flag allow-break (will open a gui)`|
+|allow-break|Allow non members to break specific blocks on region. Maybe you need to use Entity Type because entity blocks like itemframes and armor stands|`/rp flag allow-break (will open a gui)`|
 |can-pet|Deny (and despawn) [My Pets](https://www.spigotmc.org/resources/mypet-premium.17566/) to be spawned inside regions with this flag on false|`/rp flag can-pet [true/false]`|
 |can-projectiles|Deny any type of projectiles to be launched on this region|`/rp flag can-projectiles [true/false]`|
 |mob-loot|Deny any type of grief by monsters, like Enderman and Wither Skull|`/rp flag mob-loot [true/false]`|
