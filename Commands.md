@@ -55,7 +55,7 @@ Subtitles:
 |**Command**|**Alias**|**Description**|
 |---|---|---|
 |/rp can-purge|**cp**|Enable purge for a region|
-|/rp copyflag [from] [tp]|**cf**|To copy flags from one region to other|
+|/rp copyflag [from] [to]|**cf**|To copy flags from one region to other|
 |/rp expand-vert [regionName] [world]|**ev**|Expand a region to min and max world height|
 |/rp kill [world] [entity]|**kill**|To kill all entities on all worlds, or specific|
 |/rp purge-limit|**pl**|Check the limit of disabled purge regions|
