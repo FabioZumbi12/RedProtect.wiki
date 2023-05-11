@@ -40,7 +40,7 @@ Subtitles:
 |/rp blocklimit [other player]|**blimit**|See block limits|
 |/rp claimlimit [other player]|**cl**|See the claim limit|
 |/rp addblock [player] [amount]|**ab**|Add block limit to player|
-|/rp delblock [player] [amount]|**db**|Remove block limit of a region|
+|/rp delblock [player] [amount]|**db**|Remove block limit of a player|
 
 ## Util Commands
 |**Command**|**Alias**|**Description**|
