@@ -65,6 +65,8 @@ Subtitles:
 |/rp setmaxy/setminy <height>|**maxy/miny**|Set region heights|
 |/rp settp|**stp**|Set the tp point of a region|
 |/rp teleport [region] [world]|**tp**|Teleport to a region|
+|/rp addblock [player] [amount]|**ab**|Add block limit to player|
+|/rp delblock [player] [amount]|**db**|Remove block limit of a region|
 
 ## Portal Creation
 |**Command**|**Alias**|**Description**|
