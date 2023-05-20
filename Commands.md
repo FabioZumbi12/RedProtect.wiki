@@ -79,6 +79,7 @@ This commands need to be used from console or with the "redprotect.admin" permis
 
 |**Command**|**Description**|
 |---|---|
+|/rp addon [addon name] [download/enable/disable]|Install addon from cloud and load|
 |/rp debug-item|Prints the player's hand material name on chat to use on redprotect configurations|
 |/rp reset-uuids|Update and reset player UUIDs based on Mojang (if in online mode) or on players offline uuids|
 |/rp test-uuid [player name]|Test the player uuid to compare Mojang uuid and server uuid|
@@ -95,7 +96,6 @@ This commands need to be used from console or with the "redprotect.admin" permis
 |/rp save-all|Save all regions to disk|
 |/rp reload|Disable and re-enable redprotect reloading regions and configs|
 |/rp reload-config|Reload all configs files from disk|
-|/rp addon [addon name] [download/enable/disable]|Install addon from cloud and load|
 
 ## Regen Command
 * This command uses WorldEdit to regen regions, and will regen to the world seed. Pay attention: If your world was generated on old versions of minecraft, like 1.7, and you will use this command, will generate different chunks like generated on 1.7 and where is grass can be water.
