@@ -59,7 +59,7 @@ There's 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.
 |**allow-spawners**|Allow non members of a region to place or remove Spanwers(If allowed by plug-ins. This will not force to drop the spawners)|
 |**leaves-decay**|Change if leaves will decay or not inside regions|
 |**allow-effects**|Allow player to have effects (by potion or region effects) inside regions. Any potion effects will be removed if **false**|
-|**redstone**|Allow player to have effects (by potion or region effects) inside regions. Any potion effects will be removed if **false**|
+|**redstone**|Allow other players to interact with redstone systems. _Lever and buttons have your own flag_|
 |**block-transform**|Allow or deny block transformations like concrete|
 
 ## Admin Flags:
