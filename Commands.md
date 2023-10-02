@@ -79,7 +79,7 @@ This commands need to be used from console or with the "redprotect.admin" permis
 
 |**Command**|**Description**|
 |---|---|
-|/rp addon [addon name] [download/enable/disable]|Install addons from cloud and can load/unload (need the plugin PlugManX to unload/load the addon witout restart the server)|
+|/rp addon [addon name] [download/enable/disable]|Install addons from cloud and can load/unload (need the plugin PlugManX to unload/load the addon without restart the server)|
 |/rp debug-item|Prints the player's hand material name on chat to use on redprotect configurations|
 |/rp reset-uuids|Update and reset player UUIDs based on Mojang (if in online mode) or on players offline uuids|
 |/rp test-uuid [player name]|Test the player uuid to compare Mojang uuid and server uuid|
