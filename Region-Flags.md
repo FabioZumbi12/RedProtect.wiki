@@ -212,3 +212,25 @@ If you rename the region, you need to place the sign again. if you change the fl
 ## Set default flag values:
 You can set the default values for new region created by player adding the flag values on **config.conf** file.
 Add the flag like the other flags already on config file and NEVER remove default values of the player flags, only remove and add for admin flags added by you.
+
+## Allow Entity from MODs into spawn-monster/animals flag:
+With the new version of RedProtect builds > 440, you can add entity from mods to be allowed/blocked on flag gui for `spawn-monster/animals`.
+
+Go to the following configuration and add the entity names to the list, like the example with Vampirism mobs:
+```
+flags-configuration {
+    # Add MOD entities names for Animal or Monster spawn flags.
+    # Check "textures.conf" for entity names.
+    mod-entities {
+        animals=[
+            EXAMPLE
+        ]
+        monsters=[
+            "VAMPIRISM_ADVANCED_HUNTER",
+            "VAMPIRISM_ADVANCED_VAMPIRE"
+        ]
+    }
+}
+```
+The corresponding list mean the flag that will appear.
+Also, you can see the mob names and add textures for your flag GUI heads on `textures.conf` file.
