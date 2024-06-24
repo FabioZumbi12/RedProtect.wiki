@@ -199,7 +199,7 @@ Looking into **plugin.yml** inside RedProtect.jar, on **redprotect.flags.all** y
 [Click here to acess the plugin.yml now!](https://github.com/FabioZumbi12/RedProtect/blob/master/RedProtect-Spigot/src/main/resources/plugin.yml#L13)
 
 
-## Change Sign Flags
+## Change Sign Flags:
 Your player can change the flag value using signs, instead of **GUI** and **/rp flag [flag]** command.
 Put a sign inside RedProtect region to use the sign flags.
 
