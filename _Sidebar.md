@@ -32,6 +32,7 @@
 * [Global Flags](https://github.com/FabioZumbi12/RedProtect/wiki/Region-Flags#global-flags)
 * [Sign Flags](https://github.com/FabioZumbi12/RedProtect/wiki/Region-Flags#change-sign-flags)
 * [Default Flags](https://github.com/FabioZumbi12/RedProtect/wiki/Region-Flags#set-default-flag-values)
+* [MOD Entities on Flags](https://github.com/FabioZumbi12/RedProtect/wiki/Region-Flags#allow-entity-from-mods-into-spawn-monsteranimals-flag)
 ## [Player Region Hierarchy](https://github.com/FabioZumbi12/RedProtect/wiki/Player-Region-Hierarchy)
 * [Member](https://github.com/FabioZumbi12/RedProtect/wiki/Player-Region-Hierarchy#member)
 * [Admin](https://github.com/FabioZumbi12/RedProtect/wiki/Player-Region-Hierarchy#admin)
