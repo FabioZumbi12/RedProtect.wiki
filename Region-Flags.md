@@ -4,6 +4,7 @@
 * [Global Flags (World Flags)](#global-flags)
 * [Sign Flags](#change-sign-flags)
 * [Set default flag values](#set-default-flag-values)
+* [Allow MOD Entities](#allow-entity-from-mods-into-spawn-monsteranimals-flag)
 
 The brackets represents command arguments. Remove the brackets for commands!
 
