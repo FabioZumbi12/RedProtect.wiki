@@ -2,7 +2,7 @@
 * [Bukkit/Spigot](https://github.com/FabioZumbi12/RedProtect/wiki#bukkitspigot-version)
 * [Sponge](https://github.com/FabioZumbi12/RedProtect/wiki#sponge-ore-version)
 ## [How to use](https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use)
-* [Video Tutorials](https://github.com/FabioZumbi12/RedProtect/How-to-use#video-tutorials)
+* [Video Tutorials](https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#video-tutorials)
 * [Installation](https://github.com/FabioZumbi12/RedProtect/How-to-use#installation)
 * [Paste a First House](https://github.com/FabioZumbi12/RedProtect/How-to-use##allow-players-to-paste-your-first-house)
 * [Protecting/Claiming a Region](https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#how-to-protectclaim-a-region)
