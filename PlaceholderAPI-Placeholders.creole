@@ -1,8 +1,8 @@
-## Available Placeholders without additional download:
+** Available Placeholders without additional download**
+
 Placeholders to use with [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
 
 |**Placeholder**|**Info**|
-|:-:|:-:|
 |%redprotect_player_in_region%|The name of region the player is in|
 |%redprotect_player_used_claims%|Number of used claims used by player|
 |%redprotect_player_used_blocks%|Number of used blocks used by player|
