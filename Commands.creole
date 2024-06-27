@@ -15,22 +15,22 @@ Subtitles:
 |/rp removeadmin <player> [regionName] [worldName]|**ra**|To demote an admin to member|
 |/rp removeleader <player> [regionName] [worldName]|**rl**|To demote a player to admin from region|
 
-**Region Management**
+**Region Management (optional args require admin permissions)**
 |**Command**|**Alias**|**Description**|
 |/rp pos1|**p1**|Set first position as wand tool (if using wand type)|
 |/rp pos2|**p2**|Set second position as wand tool (if using wand type)|
-|/rp claim [regionName]|**cla**|To claim a region using wand tool as player|
+|/rp claim [regionName] [playerName]|**cla**|To claim a region using wand tool as player|
 |/rp define <regionName>|**def**|Create new region with wand tool as \#server\#|
 |/rp redefine <regionName>|**rdef**|Redefine the area of a region with wand tool|
-|/rp priority <priority>|**prior**|Set the priority for child regions|
+|/rp priority <priority> [regionName]|**prior**|Set the priority for child regions|
 |/rp rename <newName>|**rn**|To rename a region|
 |/rp deltp|**dtp**|To delete a teleport point form region|
 |/rp info [region] [world]|**i**|Get info about a region|
 |/rp border|**b**|To show the border of region|
-|/rp flag [flag] [value]|**fl**|Open a visual flag gui or change the value of a flag|
+|/rp flag [regionName(used with worldName)] [flag] [value] [worldName(used with regionName)]|**fl**|Open a visual flag gui or change the value of a flag|
 |/rp welcome <message/off/hide>|**wel**|Set a welcome message on enter the region|
-|/rp kick <player>|**k**|To kick a player and temporary deny this player to enter on region|
-|/rp delete|**del**|To delete a region|
+|/rp kick <player> [regionName] [worldName]|**k**|To kick a player and temporary deny this player to enter on region|
+|/rp delete [regionName] [worldName]|**del**|To delete a region|
 
 **Block and Region Limits**
 |**Command**|**Alias**|**Description**|
