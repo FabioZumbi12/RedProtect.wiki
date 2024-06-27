@@ -3,17 +3,17 @@ All player commands need to be executed inside a region you want to manage and o
 **Check the info about permissions [[Here|https://github.com/FabioZumbi12/RedProtect/wiki/Permissions]]**
 ----
 Subtitles:
-> <> = needed  
-> [] = optional
+<> = needed
+[] = optional
 
-**Member Management**
+**Member Management (optional args require admin permissions)**
 |**Command**|**Alias**|**Description**|
-|/rp addadmin <player>|**aa**|To promote a member to admin|
-|/rp addleader <player>|**al**|Promote a admin or member to leader|
-|/rp addmember <player>|**am**|To add a member in a region|
-|/rp removemember <player>|**rm**|To remove a player from region|
-|/rp removeadmin <player>|**ra**|To demote an admin to member|
-|/rp removeleader <player>|**rl**|To demote a player to admin from region|
+|/rp addadmin <player> [regionName] [worldName]|**aa**|To promote a member to admin|
+|/rp addleader <player> [regionName] [worldName]|**al**|Promote a admin or member to leader|
+|/rp addmember <player> [regionName] [worldName]|**am**|To add a member in a region|
+|/rp removemember <player> [regionName] [worldName]|**rm**|To remove a player from region|
+|/rp removeadmin <player> [regionName] [worldName]|**ra**|To demote an admin to member|
+|/rp removeleader <player> [regionName] [worldName]|**rl**|To demote a player to admin from region|
 
 **Region Management**
 |**Command**|**Alias**|**Description**|
