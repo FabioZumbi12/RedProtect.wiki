@@ -1,4 +1,5 @@
 All player commands need to be executed inside a region you want to manage and only admin commands can be used with region name.
+Some of this commands are granted by default without permission setup.
 
 **Check the info about permissions [[Here|https://github.com/FabioZumbi12/RedProtect/wiki/Permissions]]**
 ----
