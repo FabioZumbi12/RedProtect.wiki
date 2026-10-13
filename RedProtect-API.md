@@ -1,110 +1,170 @@
-RedProtect offer an API to easily manage the regions, check for flags and player permissions.  
-Use the Github maven api in your pom.xml:
+# RedProtect Developer API
 
-## Maven Repository
-**Repository:**  
+RedProtect provides an extensive Java API allowing third-party plugins to query regions, check player build permissions, read and modify flags, and hook into land management events.
+
+---
+
+## Contents
+* [Maven Dependency](#maven-dependency)
+* [Checking if RedProtect is Enabled](#checking-if-redprotect-is-enabled)
+* [Getting a Region at a Location](#getting-a-region-at-a-location)
+* [Checking Build Permissions](#checking-build-permissions)
+* [Reading and Modifying Flags](#reading-and-modifying-flags)
+* [Retrieving Region Leaders and Members](#retrieving-region-leaders-and-members)
+
+---
+
+## Maven Dependency
+
+Add the RedProtect repository and core dependency to your project's `pom.xml`:
+
 ```xml
-<repositories>  
-    <repository>  
-        <id>redprotect-repo</id>  
-        <url>https://raw.githubusercontent.com/FabioZumbi12/RedProtect/mvn-repo/</url>  
-    </repository>  
-</repositories>  
-```
+<repositories>
+    <repository>
+        <id>redprotect-repo</id>
+        <url>https://raw.githubusercontent.com/FabioZumbi12/RedProtect/mvn-repo/</url>
+    </repository>
+</repositories>
 
-**Dependency:**  
-```xml
-<dependencies>  
-    <dependency>  
-        //Core is needed
-        <groupId>br.net.fabiozumbi12.RedProtect</groupId>  
-        <artifactId>RedProtect-Core</artifactId>  
-        <version>LATEST</version>  
-        <scope>provided</scope>  
-    </dependency>
-
-    <dependency>  
-        <groupId>br.net.fabiozumbi12.RedProtect</groupId>  
-        <artifactId>RedProtect-[Check below for dependency names]</artifactId>  
-        <version>LATEST</version>  
-        <scope>provided</scope>  
-    </dependency>
-    <dependency>  
-        <groupId>br.net.fabiozumbi12.RedProtect</groupId>  
-        <artifactId>RedProtect-[Check below for dependency names]</artifactId>  
+<dependencies>
+    <!-- RedProtect Core -->
+    <dependency>
+        <groupId>br.net.fabiozumbi12.RedProtect</groupId>
+        <artifactId>RedProtect-Core</artifactId>
         <version>LATEST</version>
-        <classifier>javadoc</classifier>
-    </dependency>   
-</dependencies>  
+        <scope>provided</scope>
+    </dependency>
+
+    <!-- RedProtect Spigot Implementation -->
+    <dependency>
+        <groupId>br.net.fabiozumbi12.RedProtect</groupId>
+        <artifactId>RedProtect-Spigot</artifactId>
+        <version>LATEST</version>
+        <scope>provided</scope>
+    </dependency>
+</dependencies>
 ```
-**Check the dependency names and APIs:** [Click here](https://github.com/FabioZumbi12/RedProtect/tree/mvn-repo/br/net/fabiozumbi12/RedProtect)
 
+Also add `RedProtect` to `softdepend` or `depend` in your `plugin.yml`.
 
-## Check if a Region exists
-You can check if the Redprotect is present and loaded using the code on your main class:
+---
+
+## Checking if RedProtect is Enabled
+
+Verify that RedProtect is present and ready before interacting with the API:
 
 ```java
-    public static boolean redProtect;
+import br.net.fabiozumbi12.RedProtect.Bukkit.RedProtect;
+import org.bukkit.Bukkit;
+import org.bukkit.plugin.Plugin;
 
-    public MyPluginClass extends JavaPlugin {
+public class MyPlugin {
 
-        public void onEnable() {
-            redProtect = checkRP();
+    public static boolean isRedProtectAvailable() {
+        Plugin plugin = Bukkit.getPluginManager().getPlugin("RedProtect");
+        return plugin != null && plugin.isEnabled();
+    }
+}
+```
+
+---
+
+## Getting a Region at a Location
+
+Retrieve the highest-priority region at a player's position:
+
+```java
+import br.net.fabiozumbi12.RedProtect.Bukkit.RedProtect;
+import br.net.fabiozumbi12.RedProtect.Bukkit.Region;
+import org.bukkit.Location;
+import org.bukkit.entity.Player;
+
+public class RegionHelper {
+
+    public static Region getRegion(Player player) {
+        if (!MyPlugin.isRedProtectAvailable()) {
+            return null;
         }
+        return RedProtect.get().getAPI().getRegion(player.getLocation());
+    }
 
-        private boolean checkRP(){
-        	Plugin pRP = Bukkit.getPluginManager().getPlugin("RedProtect");
-        	if (pRP != null && pRP.isEnabled()){
-        		return true;
-        	}
-        	return false;
+    public static Region getRegionAt(Location location) {
+        if (!MyPlugin.isRedProtectAvailable()) {
+            return null;
         }
+        return RedProtect.get().getAPI().getRegion(location);
     }
+}
 ```
+*(Returns `null` if the location resides in the wilderness).*
 
-With this we check if the RedProtect is installed and enabled. Now, you can use the method **RedProtect.get().getAPI()** to get the region, flags or add flags, and all other API methods from api. 
+---
 
-## Example 1 - Get region the player is
+## Checking Build Permissions
+
+Validate whether a player has permission to build, break, or modify blocks at a given location:
 
 ```java
-    public static Region getPlayerRegion(Player p){
-        if (MyPluginClass.redProtect){
-             return RedProtect.get().getAPI().getRegion(p.getLocation());
-        }
-        return null;
+Region region = RegionHelper.getRegion(player);
+
+if (region != null) {
+    if (region.canBuild(player)) {
+        // Player is a member/admin/leader or bypasses build restrictions
+    } else {
+        // Player is restricted from building in this region
     }
+} else {
+    // Wilderness - check global wilderness build rules if applicable
+}
 ```
 
-If there's no region on player location, the method will return **null**.
+---
 
-## Example 2 - Changing a flag
+## Reading and Modifying Flags
+
+Query active flag values or alter them programmatically:
 
 ```java
-    Region r = getPlayerRegion(p);
-    if (r != null){
-        r.setFlag("chest",true); //allow others to access chests on region; 
-    }
+Region region = RegionHelper.getRegion(player);
+
+if (region != null) {
+    // Check if PvP is allowed
+    boolean pvpAllowed = region.getFlagBool("pvp");
+
+    // Check custom container access
+    boolean canOpenChest = region.canChest(player);
+
+    // Modify a flag value programmatically
+    region.setFlag(player, "chest", true);
+}
 ```
 
-## Example 3 - Allow or deny something, checking if a player can build
+---
+
+## Retrieving Region Leaders and Members
+
+Access region ownership and member lists:
 
 ```java
-    Region r = getPlayerRegion(p);
-    if (r != null && r.canBuild(p)){
-        //do something to allowed players
+Region region = RegionHelper.getRegion(player);
+
+if (region != null) {
+    // List of leaders
+    for (String leaderUuid : region.getLeadersUUIDs()) {
+        // Handle leader UUID
     }
+
+    // List of members
+    for (String memberUuid : region.getMembersUUIDs()) {
+        // Handle member UUID
+    }
+
+    // Check specific player rank
+    boolean isLeader = region.isLeader(player);
+    boolean isAdmin = region.isAdmin(player);
+}
 ```
 
-## Example 4 - Get the leaders
+---
 
-```java
-    Region r = getPlayerRegion(p);
-    //If in Online Mode, will return the UUIDs as string!
-    List<PlayerRegion> leaders = r.getLeaders();
-    if (!leaders.isEmpty()){
-      String uuid= leaders.get(0).getUUID();
-      String player = leaders.get(0).getPlayerName();
-    }
-```
-
-You can see more info on API class with cometed methods: https://github.com/FabioZumbi12/RedProtect/blob/master/RedProtect-Spigot/src/main/java/br/net/fabiozumbi12/RedProtect/Bukkit/API/RedProtectAPI.java
+For complete API method definitions, explore the official [RedProtectAPI source on GitHub](https://github.com/FabioZumbi12/RedProtect/blob/master/RedProtect-Spigot/src/main/java/br/net/fabiozumbi12/RedProtect/Bukkit/API/RedProtectAPI.java).

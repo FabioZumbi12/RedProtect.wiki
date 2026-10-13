@@ -1,230 +1,224 @@
-**Contents:**
-* [Player Flags (Normal)](#normal-player-flags-true--false)
+# Region Flags
+
+## Contents
+* [Overview & Flag GUI](#overview--flag-gui)
+* [Normal Player Flags](#normal-player-flags)
 * [Admin Flags](#admin-flags)
-* [Global Flags (World Flags)](#global-flags)
-* [Sign Flags](#change-sign-flags)
-* [Set default flag values](#set-default-flag-values)
-* [Allow MOD Entities](#allow-entity-from-mods-into-spawn-monsteranimals-flag)
+* [Global World Flags](#global-world-flags)
+* [Sign Flags](#sign-flags)
+* [Default Flag Values](#default-flag-values)
+* [Allowing MOD Entities in Spawn Flags](#allowing-mod-entities-in-spawn-flags)
+* [Allowing Custom and MOD Containers in Chest Flag](#allowing-custom-and-mod-containers-in-chest-flag)
 
-The brackets represents command arguments. Remove the brackets for commands!
+---
 
-*** ***
+## Overview & Flag GUI
 
-All normal player flags are Boolean and don't need a value, but can be used true or false. You can find the default flags for new regions on configuration file.  
-Your players can use a visual gui to change and see easily flag management, and see a extended description for each flag:  
-![RedProtect Flags GUI](http://i.gyazo.com/799f7170707b843ad60fd8d8af7a0010.png)
+RedProtect features three flag scopes:
+1. **Normal (Player Flags)**: Basic region protection toggles. Region leaders and admins can change these inside their own claims.
+2. **Admin Flags**: Advanced flags intended for server administration, minigames, and public facilities.
+3. **Global Flags**: World-wide rules that apply only to the wilderness (areas outside any claimed region).
 
-New design:  
-![](http://i.imgur.com/0uEb07h.png)  
-
-To use this gui the command is **/rp flag** and work only inside region. The player already have the permissions to use this command by default but if you need, you can deny the permission **redprotect.own.panel**.  
-
-If you are admin, or have the permission **redprotect.command.gui.edit** you can change the position of items and separators on Gui using the command **/rp flag gui-edit [lines-to-add]**.  
-
-There's 3 types of flags with Redprotect: NORMAL, ADMIN and GLOBAL.  
-
-## Normal Player Flags (true & false):
-- Permission: `redprotect.flag.(flagname)`
-- To bypass a flag: `redprotect.flag.bypass.(flagname)`
-- The permissions for this flags is granted for all players by default.  
-- The default values for this flags in on configuration file.  
-
-
-|**=    Flag    =**|**=    Description    =**|
-|:-:|:-:|
-|**build**|Allow non members of a region to place and remove blocks. _This does not override other flags_|
-|**pvp**|Deny damage from other players inside regions, including damage from bows and fishing rods|
-|**chest**|Deny access to chests for non members of a region. Includes protection for all containers except ender chests|
-|**ender-chest**|Deny access to ender chests for non members of a region|
-|**lever**|Deny use of levers and redstone in general for non members of a region|
-|**button**|Deny use of Wood and Stone Buttons for non members of a region|
-|**door**|Deny open/close all doors in a region for non members of a region. Include trapdoors and all fences gates types|
-|**spawn-monsters**|Deny Monsters spawning in a protected region. Include Monsters Spawners|
-|**spawn-animals**|Deny animals spawning in a protected region. Include Animals Spawners|
-|**passives**|Deny interact, damage or mount on passive mobs in a region from non members|
-|**flow**|Deny Water and Lava flows in a region. Include protection for child regions, where flow from child region dont overlaps master regions|
-|**fire**|Deny fire spread, fire and explosions damage for all blocks in a region|
-|**minecart**|Allow non members to place and break Minecart/Boats on region|
-|**allow-home**|Allow non members use the command /sethome and teleport to region using /home|
-|**allow-magiccarpet**|Allow non members to walk with MagicCarpets inside a region|
-|**smart-door**|Allow players with door or build permissions to open iron doors/trapdoors without redstone, and open all types of doors as double doors|
-|**use-potions**|Allow usage of potions and splash potion on region|
-|**mob-loot**|Allow mobs to loot blocks inside regions|
-|**flow-damage**|Allow liquids to damage blocks on flow|
-|**iceform-player**|Allow ice form by players using frost walk enchant|
-|**iceform-world**|Allow ice form by entities like SnowMan|
-|**allow-fly**|If set to false, disable the fly of player on region, and allow again on exit the region|
-|**teleport**|Allow/Deny player to use enderpearls and chorus fruits in a region|
-|**clan**|Add or Remove all members of a clan on region as member. Only the clan leader can view and use this flag. Requires SimpleClans|
-|**can-grow**|Change if farms inside this region can grow or not|
-|**allow-spawners**|Allow non members of a region to place or remove Spanwers(If allowed by plug-ins. This will not force to drop the spawners)|
-|**leaves-decay**|Change if leaves will decay or not inside regions|
-|**allow-effects**|Allow player to have effects (by potion or region effects) inside regions. Any potion effects will be removed if **false**|
-|**redstone**|Allow other players to interact with redstone systems. _Lever and buttons have your own flag_|
-|**block-transform**|Allow or deny block transformations like concrete|
-
-## Admin Flags:
-* Permission: `redprotect.flag.admin.(flagname)`  
-* To bypass a flag: `redprotect.flag.admin.(flagname).bypass`  
-* Perm to allow players to use an admin perm: `redprotect.flag.(flagname)`  
-* To remove an admin flag, use the command `\rp flag (flagname) remove`
-* All flags related to players like enter/exit region, uses the placeholder `{player}` to get the player
-
-|**=    Flag    =**|**=    Description    =**|**=    Usage    =**|
-|:-:|:-:|:-:|
-|player-enter-command|Execute a command as player when a player enter in a Region|`/rp flag player-enter-command [cmd1], [cmd2], ... `|
-|player-exit-command|Execute a command as player when a player exit a Region|`/rp flag player-exit-command [cmd1], [cmd2], ... `|
-|server-enter-command|Execute a command as console when a player enter in a Region|`/rp flag server-enter-command [cmd1], [cmd2], ... `|
-|server-exit-command|Execute a command as console when a player exit a Region|`/rp flag server-exit-command [cmd1], [cmd2], ... `|
-|invincible|Allow players, mobs and villagers to be invincible on Region|`/rp flag invincible [true/false]`|
-|minefarm|Allow players to break all types of blocks ores and only ores|`/rp flag minefarm [true/false]`|
-|treefarm|Allow players to break all types of block trees and only trees|`/rp flag treefarm[true/false]`|
-|effetcs|Allow player inside this regions to have effects when enter the region. On exit clear the effect.|`/rp flag effects [EFFECT1] [AMPLIFFIER], [EFFECT2] [AMPLIFFIER], ...`|
-|sign|To be compatible with other plugins sings and deny bugs like xp sign banks. If you use ChestShop on your server, set the flag in this region to true|`/rp flag sign [true/false]`|
-|enter|Allow/Deny non members to enter in a region. Players with permission "**redprotect.region-enter.(regionName)**" can enter in this region without member or admin ranks|`/rp flag enter [true/false]`|
-|exit|Allow/Deny non members to exit the region. Players with permission "**redprotect.region-exit.(regionName)**" can exit the region without member or admin ranks|`/rp flag exit [true/false]`|
-|up-skills|Allow/Deny leveling and skill ability usage in a region|`/rp flag up-skills [true/false]`|
-|can-back|To deny player use /back when die or exit a region by teleport and dont back to region with this region, good for games|`/rp flag can-back [true/false]`|
-|pvparena|Specify if a region is a PvP Arena and deny player with /pvp off enter on this region. PvPManager plugin required|`/rp flag pvparena [true/false]`|
-|allow-mod|This flag is false by default, not allowing interaction with mod itens inside regions. You need to enable only for public machines like spawn, public room, and other public locations. This flag only take effect on Cauldron with mod machines|`/rp flag allow-mod [true/false]`|
-|deny-enter-items|To deny players with specific itens on inventory to enter on regions|`/rp flag deny-enter-items` (will open a gui)|
-|allow-enter-items|To allow players with only specific itens on inventory to enter on regions, other itens on inventory will not allow to enter on region with this flag|`/rp flag allow-enter-items` (will open a gui)|
-|allow-create-portal|This flag deny/allow creation of portals in player regions. This flag deny portal creation if the player is teleporting from nether>overworld too|`/rp flag allow-create-portal [true/false]`|
-|portal-enter|Deny/allow player to enter on portal|`/rp flag portal-enter [true/false]`|
-|portal-exit|Deny/allow player to across between portal if the region in other side of portal have this flag|`/rp flag portal-exit [true/false]`|
-|allow-cmds|This flags work like a WHITELIST and allow only the commands and arguments listed on this flags(excluding "/rp"). Using arguments will only check if the command has the arguments , if not the command will run normally|`/rp flag allow-cmds cmd:[cmd1] arg:[argument], cmd:[cmd2] arg:[argument], ...`|
-|deny-cmds|This flag work like a blacklist and deny only specified commands and arguments on this flag and allow all other commands. Using arguments will only check if the command has the argument, if not the command will run normally|`/rp flag deny-cmds cmd:[cmd1] arg:[argument], cmd:[cmd2] arg:[argument], ...`|
-|allow-place|Allow non members to place specific blocks on region. Maybe you need to use Entity Type because entity blocks like itemframes and armor stands|`/rp flag allow-place (will open a gui)`|
-|allow-break|Allow non members to break specific blocks on region. Maybe you need to use Entity Type because entity blocks like itemframes and armor stands|`/rp flag allow-break (will open a gui)`|
-|can-pet|Deny (and despawn) [My Pets](https://www.spigotmc.org/resources/mypet-premium.17566/) to be spawned inside regions with this flag on false|`/rp flag can-pet [true/false]`|
-|can-projectiles|Deny any type of projectiles to be launched on this region|`/rp flag can-projectiles [true/false]`|
-|mob-loot|Deny any type of grief by monsters, like Enderman and Wither Skull|`/rp flag mob-loot [true/false]`|
-|can-hunger|Set to false to deny players be hungry|`/rp flag can-hunger [true/false]`|
-|player-damage|Set to false to deny any type of damage to players|`/rp flag player-damage [true/false]`|
-|forcefly|Force fly in any gamemode on regions with this flag|`/rp flag forcefly [true/false]`|
-|gamemode|Set the gamemode of player on enter region, and back to default gamemode of world on exit|`/rp flag gamemode gamemode-name`|
-|forcepvp|If set on region, force the pvp player based on true/false stato of flag. Require PvPManager plugin|`/rp flag forcepvp [true/false]`|
-|can-pickup|Set if players can pickup itens inside a region|`/rp flag can-pickup [true/false]`|
-|can-drop|Set if Player can drop itens inside a region|`/rp flag can-drop [true/false]`|
-|keep-inventory|Keep the Player inventory on death in a region|`/rp flag keep-inventory [true/false]`|
-|keep-levels|Keep the Player levels on death in a region|`/rp flag keep-levels [true/false]`|
-|cmd-onhealth|Execute the commands defined on this flag if the player has health equals or lower than defined on flag|`/rp flag cmd-onhealth health:[0-20] cmd:[cmd1],health:[0-20] cmd:[cmd2], ...`|
-|can-death|Deny player death if the health is equals to 1. The player still getting damage until reach 1 of health(different to flag "Invincible")|`/rp flag can-death [true/false]`|
-|max-players|Will allow players to enter in this region until the total of players inside dont reach the max-players set in this flag. Region members will bypass this flag, but will kick a random non member of region|`/rp flag max-players [number]`|
-|cropsfarm|Allow player to break all types of crops and farms|`/rp flag cropsfarm [true/false]`|
-|spawn-wither|Allow player to spawn a wither using blocks|`/rp flag spawn-wither [true/false]`|
-|dynmap|Allow player hide or show your region on dynmap|`/rp flag dynmap [true/false]`|
-|particles|Allow spawn particles inside all region area. You can set amount as `1-10` and will not low server tps or client fps|`/rp flag particles [type name] [amount] [offsetx] [offsety] [offsetz] [velocity]`|
-|can-move|Deny player to move in a region.The player gets frozen if inside a region.|`/rp flag can-mode [true/false]`|
-|can-collide|Disable player collisions on regions. Out of a region the collision is enabled again.|`/rp flag can-collide [true/false]`| 
-
-## Global Flags:
-Global flags is only active if theres no regions on player location. This flags is located on file "**globalflags.yml**" in plugins/RedProtect folder and can changed only by this file, then use **/rp reload** after changes. For global flags, the player will not receive any messsage and notification about this flags. 
-
-### **build:**
-> Allow player to build in this world;
-
-### **pvp:**
-> Allow pvp in this world;
-
-### **entity-block-damage:**
-> Deny explosive entities to damage blocks in this world;
-
-### **fire-block-damage:**
-> Deny tnt and fire to damage blocks in this world;
-
-### **fire-block-damage:**
-> Deny fire damage blocks in this world;
-
-### **fire-spread:**
-> Deny fire spread in this world;
-
-### **player-hurt-monsters:**
-> Deny player to hurt monsters in this world;
-
-### **player-hurt-passives:**
-> Deny player to hurt animals in this world;
-
-### **spawn-monsters:**
-> Deny spawn of monsters in this world;
-
-### **spawn-animals:**
-> Deny spawn of animals in this world;
-
-### **remove-entities-not-allowed-to-spawn:**
-> Remove entities on chunk load if the flag spawn-animals/monsters is true. *Remove only where no regions claimed;
-
-### **deny-item-usage:**
-> Deny player to use items from list in this world;
-
-### **allow-elytra:**
-> Allow/Deny player to equip the elytra. You can configure the elytra boost too;
-
-### **iceform-by:**
-> Allow/Deny ice form by player/entity on world;
-
-### **player-velocity:**
-> Sets the player walk and fly speed for world;
-
-### **if-interact-false:**
-> Allow players interact to specific blocks/entities if the flag interact is false;
-
-### **on-enter-cmds:**
-> Execute commands on player enter on world;
-
-### **on-exit-cmds:**
-> Execute commands on player exit the world;
-
-### **command-ranges:**
-> Deny players to use commands out of min y and max y. Add as many commands you want with miny, maxy and message values;  
-
-### **liquid-flow:**
-> Allow/deny liquid to flow. 
-
-### **allow-changes-of|water-flow|lava-flow|leaves-decay|flow-damage:**
-> Allow/deny fluids or fisics change/damage the world.  
-
-### **invincible:**
-> Set if players and passive mobs can death or get damage on wilderness.   
-
-### **player-canpickup:**
-> Set if players can pickup itens in wilderness.   
-
-### **player-candrop:**
-> Set if players can drop itens in wilderness.  
-
-
-Looking into **plugin.yml** inside RedProtect.jar, on **redprotect.flags.all** you can see all player and admin flags permissions to use.
-
-[Click here to acess the plugin.yml now!](https://github.com/FabioZumbi12/RedProtect/blob/master/RedProtect-Spigot/src/main/resources/plugin.yml#L13)
-
-
-## Change Sign Flags:
-Your player can change the flag value using signs, instead of **GUI** and **/rp flag [flag]** command.
-Put a sign inside RedProtect region to use the sign flags.
-
-Put **[flag]** on first line, and the **flag name** on second line. The other line will be completed on place the sign:
-
-
-![flag sign](http://image.prntscr.com/image/2f12a6fd615a4e2198f8034e26934cbb.png)
-
-If you rename the region, you need to place the sign again. if you change the flag using GUI or command, this will update the sign at the same time.
-
-## Set default flag values:
-You can set the default values for new region created by player adding the flag values on **config.conf** file.
-Add the flag like the other flags already on config file and NEVER remove default values of the player flags, only remove and add for admin flags added by you.
-
-## Allow Entity from MODs into spawn-monster/animals flag:
-With the new version of RedProtect builds > 440, you can add entity from mods to be allowed/blocked on flag gui for `spawn-monster/animals`.
-
-Go to the following configuration and add the entity names to the list, like the example with Vampirism mobs:
+### Using the Flag GUI
+Players can manage region flags through an interactive menu by running:
 ```
+/rp flag
+```
+*(This command must be executed while standing inside the region).*
+
+By default, players have access to this GUI. To revoke access, remove the permission `redprotect.own.panel`.
+
+Admins with the permission `redprotect.command.gui.edit` can customize the arrangement of flag items and separators directly using:
+```
+/rp flag gui-edit [lines-to-add]
+```
+
+---
+
+## Normal Player Flags
+
+* **Permission to set**: `redprotect.flag.<flagname>`
+* **Permission to bypass**: `redprotect.flag.bypass.<flagname>`
+* **Default values**: Configured under `flags` in `config.conf`.
+
+| Flag | Description |
+|---|---|
+| **build** | Allow non-members to place and break blocks. Does not override specific restrictions. |
+| **pvp** | Allow or deny PvP damage between players inside the region (including bow and fishing rod attacks). |
+| **chest** | Protect chests and containers from non-members. Accepts boolean (`true`/`false`), player names, or specific container types (e.g. `CHEST`, `BARREL`, `HOPPER`, `SHULKER_BOX`, `FURNACE`, `ANVIL`, `CAMPFIRE`, `CAULDRON`). Has a dedicated GUI (`/rp flag chest`). |
+| **ender-chest** | Control non-member access to ender chests inside the region. |
+| **lever** | Allow or deny non-members from using levers and general redstone switches. |
+| **button** | Allow or deny non-members from using wooden and stone buttons. |
+| **door** | Control access to all wooden/iron doors, trapdoors, and fence gates for non-members. |
+| **spawn-monsters** | Allow or deny monster spawning inside the region (including spawners). |
+| **spawn-animals** | Allow or deny animal spawning inside the region (including spawners). |
+| **passives** | Protect passive mobs from being attacked, interacted with, leashed, or mounted by non-members. |
+| **flow** | Allow or deny water and lava flow inside the region. |
+| **fire** | Protect against fire spread, fire damage, and explosions on region blocks. |
+| **minecart** | Allow or deny non-members from placing and breaking minecarts and boats. |
+| **allow-home** | Allow non-members to set homes (`/sethome`) and teleport back (`/home`) inside the region. |
+| **allow-magiccarpet** | Allow non-members to fly using MagicCarpet inside the region. |
+| **smart-door** | Allow players with door/build permissions to open iron doors/trapdoors with a click, and open double doors simultaneously. |
+| **use-potions** | Allow or deny drinking or splashing potions inside the region. |
+| **mob-loot** | Allow or deny mobs from picking up or altering blocks inside the region. |
+| **flow-damage** | Allow or deny flowing liquids from breaking blocks. |
+| **iceform-player** | Allow or deny ice formation caused by players wearing Frost Walker boots. |
+| **iceform-world** | Allow or deny ice and snow formation caused by entities (e.g. Snow Golems). |
+| **allow-fly** | When set to `false`, disables player flight while inside the region, restoring it upon exit. |
+| **teleport** | Allow or deny using ender pearls and chorus fruit inside the region. |
+| **clan** | Automatically add or remove clan members to the region. Only the clan leader can view and use this flag. Requires SimpleClans. |
+| **can-grow** | Allow or deny crop and farm plant growth inside the region. |
+| **allow-spawners** | Allow non-members to place or remove monster spawners (if allowed by spawner plugins). |
+| **leaves-decay** | Allow or deny natural leaf decay inside the region. |
+| **allow-effects** | Allow or deny status effects (potions/beacons) inside the region. Effects are cleared if set to `false`. |
+| **redstone** | Allow non-members to interact with redstone components (levers and buttons have their own flags). |
+| **block-transform** | Allow or deny block transformations such as concrete solidification, ice melting, coral fading, and farmland hydration/trampling. |
+| **push-and-pull** | Allow or deny knockback attacks and fishing hook pulls against players and living entities. Supports boolean values or player exceptions (`/rp flag push-and-pull <true/false/player>`). |
+| **can-back** | Allow or deny players using `/back` to return to this region after death or teleportation. |
+| **can-pet** | Allow or deny pets (such as MyPet) inside the region. |
+| **can-collide** | Enable or disable player collisions inside the region. |
+| **can-hunger** | Enable or disable player hunger depletion inside the region. |
+
+---
+
+## Admin Flags
+
+* **Permission to set**: `redprotect.flag.admin.<flagname>`
+* **Permission to bypass**: `redprotect.flag.admin.<flagname>.bypass`
+* **Permission for normal players to use**: `redprotect.flag.<flagname>`
+* **To remove an admin flag**: `/rp flag <flagname> remove`
+* Commands triggered upon entry or exit support the placeholder `{player}`.
+
+| Flag | Description | Usage / Syntax |
+|---|---|---|
+| **player-enter-command** | Execute commands as the player when entering the region. | `/rp flag player-enter-command [cmd1], [cmd2], ...` |
+| **player-exit-command** | Execute commands as the player when exiting the region. | `/rp flag player-exit-command [cmd1], [cmd2], ...` |
+| **server-enter-command** | Execute console commands when a player enters the region. | `/rp flag server-enter-command [cmd1], [cmd2], ...` |
+| **server-exit-command** | Execute console commands when a player exits the region. | `/rp flag server-exit-command [cmd1], [cmd2], ...` |
+| **invincible** | Make players, mobs, and villagers invincible inside the region. | `/rp flag invincible [true/false]` |
+| **minefarm** | Allow players to mine only ore blocks inside the region. | `/rp flag minefarm [true/false]` |
+| **treefarm** | Allow players to cut only tree/log blocks inside the region. | `/rp flag treefarm [true/false]` |
+| **effects** | Grant specific potion effects to players while inside the region; cleared upon exit. | `/rp flag effects [EFFECT1] [AMPLIFIER], [EFFECT2] [AMPLIFIER], ...` |
+| **sign** | Enable compatibility with sign shops (such as ChestShop) and prevent sign exploits. | `/rp flag sign [true/false]` |
+| **enter** | Allow or deny non-members from entering the region. Bypass permission: `redprotect.region-enter.<regionName>`. | `/rp flag enter [true/false]` |
+| **exit** | Allow or deny non-members from leaving the region. Bypass permission: `redprotect.region-exit.<regionName>`. | `/rp flag exit [true/false]` |
+| **up-skills** | Allow or deny skill leveling and abilities inside the region (e.g. McMMO). | `/rp flag up-skills [true/false]` |
+| **can-back** | Prevent players from using `/back` to return to this region after death or teleport. | `/rp flag can-back [true/false]` |
+| **pvparena** | Designate region as a PvP Arena, preventing players with `/pvp off` from entering. Requires PvPManager. | `/rp flag pvparena [true/false]` |
+| **allow-mod** | Allow interaction with mod machines/blocks on modded servers (e.g. Forge/Cauldron). | `/rp flag allow-mod [true/false]` |
+| **deny-enter-items** | Prevent players carrying specified items from entering the region. | `/rp flag deny-enter-items` *(opens item GUI)* |
+| **allow-enter-items** | Allow only players carrying specified items to enter the region. | `/rp flag allow-enter-items` *(opens item GUI)* |
+| **allow-place** | Allow non-members to place only specified blocks/items in the region. | `/rp flag allow-place` *(opens item GUI)* |
+| **allow-break** | Allow non-members to break only specified blocks/items in the region. | `/rp flag allow-break` *(opens item GUI)* |
+| **deny-place** | Prevent placing specified blocks/materials in the region even for members/leaders (unless player has `redprotect.bypass`). Also blocks bucket empties. | `/rp flag deny-place` *(opens item GUI or accepts comma-separated list)* |
+| **deny-break** | Prevent breaking specified blocks/materials in the region even for members/leaders (unless player has `redprotect.bypass`). Also blocks bucket fills. | `/rp flag deny-break` *(opens item GUI or accepts comma-separated list)* |
+| **respawn-location** | Set a custom respawn location when a player dies inside this region. Accepts `tppoint` or coordinates. | `/rp flag respawn-location <tppoint\|[world x y z [yaw pitch]]>` |
+| **allow-create-portal** | Allow or deny portal creation within player regions (including incoming Nether portals). | `/rp flag allow-create-portal [true/false]` |
+| **portal-enter** | Allow or deny players entering portals inside this region. | `/rp flag portal-enter [true/false]` |
+| **portal-exit** | Allow or deny players arriving through a portal if the destination region has this flag. | `/rp flag portal-exit [true/false]` |
+| **allow-cmds** | Whitelist only specified commands (excluding `/rp`) allowed in this region. | `/rp flag allow-cmds cmd:[cmd1] arg:[arg], cmd:[cmd2], ...` |
+| **deny-cmds** | Blacklist specific commands blocked in this region. | `/rp flag deny-cmds cmd:[cmd1] arg:[arg], cmd:[cmd2], ...` |
+| **can-pet** | Deny and despawn pets inside the region (e.g. MyPet). | `/rp flag can-pet [true/false]` |
+| **can-projectiles** | Deny launching any projectiles within the region. | `/rp flag can-projectiles [true/false]` |
+| **mob-loot** | Deny mob griefing inside the region (e.g. Endermen picking blocks, Wither damage). | `/rp flag mob-loot [true/false]` |
+| **can-hunger** | Set to `false` to prevent players from losing hunger inside the region. | `/rp flag can-hunger [true/false]` |
+| **player-damage** | Set to `false` to prevent players from taking any damage inside the region. | `/rp flag player-damage [true/false]` |
+| **forcefly** | Force flight mode for all players in any gamemode while inside the region. | `/rp flag forcefly [true/false]` |
+| **gamemode** | Set player gamemode on entry and revert to world default upon exit. | `/rp flag gamemode <survival\|creative\|adventure\|spectator>` |
+| **forcepvp** | Force PvP state on or off inside the region. Requires PvPManager. | `/rp flag forcepvp [true/false]` |
+| **can-pickup** | Allow or deny picking up items inside the region. | `/rp flag can-pickup [true/false]` |
+| **can-drop** | Allow or deny dropping items inside the region (includes inventory click/drag drops). | `/rp flag can-drop [true/false]` |
+| **keep-inventory** | Keep player inventory upon dying inside the region. | `/rp flag keep-inventory [true/false]` |
+| **keep-levels** | Keep player experience levels upon dying inside the region. | `/rp flag keep-levels [true/false]` |
+| **cmd-onhealth** | Execute commands when player health drops to or below a specified threshold. | `/rp flag cmd-onhealth health:[1-20] cmd:[cmd1], health:[1-20] cmd:[cmd2]` |
+| **can-death** | Prevent player death by capping minimum health at 1 HP. | `/rp flag can-death [true/false]` |
+| **max-players** | Cap the maximum concurrent players allowed inside the region. | `/rp flag max-players [number]` |
+| **cropsfarm** | Allow harvesting only farming and crop blocks. | `/rp flag cropsfarm [true/false]` |
+| **spawn-wither** | Allow or deny players from building and spawning the Wither boss. | `/rp flag spawn-wither [true/false]` |
+| **dynmap** | Show or hide the region outline on Dynmap. | `/rp flag dynmap [true/false]` |
+| **particles** | Spawn ambient particle effects across the region volume. | `/rp flag particles [type] [amount] [offsetx] [offsety] [offsetz] [velocity]` |
+| **can-move** | Freeze player movement inside the region. | `/rp flag can-move [true/false]` |
+| **can-collide** | Toggle player collision inside the region. | `/rp flag can-collide [true/false]` |
+
+---
+
+## Global World Flags
+
+Global flags apply to the wilderness of each world (areas outside any claimed region).  
+These are configured in `plugins/RedProtect/globalflags.yml`. Changes take effect after running `/rp reload`.
+
+| Global Flag | Description |
+|---|---|
+| **build** | Allow or deny building in the wilderness of this world. |
+| **pvp** | Allow or deny PvP in the wilderness of this world. |
+| **entity-block-damage** | Prevent explosive entities (creepers, TNT, fireballs) from damaging blocks in wilderness. |
+| **fire-block-damage** | Prevent fire and explosion block destruction in wilderness. |
+| **fire-spread** | Prevent fire from spreading in wilderness. |
+| **player-hurt-monsters** | Prevent players from damaging monsters in wilderness. |
+| **player-hurt-passives** | Prevent players from damaging passive animals in wilderness. |
+| **spawn-monsters** | Prevent monsters from spawning naturally in wilderness. |
+| **spawn-animals** | Prevent animals from spawning naturally in wilderness. |
+| **remove-entities-not-allowed-to-spawn** | Remove disallowed entities on chunk load in wilderness. |
+| **deny-item-usage** | Blacklist specific items from being used in wilderness. |
+| **allow-elytra** | Allow or deny elytra gliding and configure elytra boost per world. |
+| **iceform-by** | Allow or deny ice formation by players or entities in wilderness. |
+| **player-velocity** | Set default walk and fly speed multipliers for the world. |
+| **if-interact-false** | Whitelist specific blocks/entities players can interact with even when interaction is denied. |
+| **on-enter-cmds** | Execute commands when a player enters this world. |
+| **on-exit-cmds** | Execute commands when a player leaves this world. |
+| **command-ranges** | Restrict specific commands outside defined min-y and max-y height limits. |
+| **liquid-flow** | Allow or deny fluid flow (water/lava) in wilderness. |
+| **allow-changes-of** | Toggle physics changes for water flow, lava flow, leaf decay, and liquid damage. |
+| **invincible** | Make players and passive mobs invincible in wilderness. |
+| **player-canpickup** | Allow or deny picking up items in wilderness. |
+| **player-candrop** | Allow or deny dropping items in wilderness. |
+
+---
+
+## Sign Flags
+
+Players can toggle region flags using signs inside their claims without opening the GUI or typing full commands.
+
+1. Place a sign inside the claimed region.
+2. Write `[flag]` on the first line.
+3. Write the **flag name** on the second line.
+4. The sign will automatically populate with the current value and allow click interactions to toggle it.
+
+*(If you rename the region, replace the sign to bind it to the new name).*
+
+---
+
+## Default Flag Values
+
+You can customize the default values assigned to newly created player regions in `config.conf` under the `flags` section:
+
+```hocon
+flags {
+    build=false
+    chest=false
+    door=false
+    fire=false
+    flow=false
+    lever=false
+    button=false
+    pvp=false
+    spawn-monsters=true
+    spawn-animals=true
+    passives=false
+}
+```
+
+---
+
+## Allowing MOD Entities in Spawn Flags
+
+To allow or block modded entities in the `spawn-monsters` and `spawn-animals` flag GUI, register their entity type names in `config.conf` under `flags-configuration`:
+
+```hocon
 flags-configuration {
-    # Add MOD entities names for Animal or Monster spawn flags.
-    # Check "textures.conf" for entity names.
     mod-entities {
         animals=[
-            EXAMPLE
+            "EXAMPLE_MOD_ANIMAL"
         ]
         monsters=[
             "VAMPIRISM_ADVANCED_HUNTER",
@@ -233,5 +227,26 @@ flags-configuration {
     }
 }
 ```
-The corresponding list mean the flag that will appear.
-Also, you can see the mob names and add textures for your flag GUI heads on `textures.conf` file.
+Custom mob textures and GUI head skins can be configured in `textures.conf`.
+
+---
+
+## Allowing Custom and MOD Containers in Chest Flag
+
+The `chest` flag supports granular container control, allowing region owners to choose exactly which types of containers non-members can access. Custom block materials and modded containers can be added to the management GUI.
+
+Register block names in `config.conf` under `flags-configuration`:
+
+```hocon
+flags-configuration {
+    custom-containers=[
+        "IRONCHEST_IRON_CHEST",
+        "CUSTOM_CONTAINER"
+    ]
+}
+```
+
+### Chest Flag GUI
+When a player executes `/rp flag chest` or clicks the chest icon in the flag panel (requires `redprotect.flag.chest-gui` permission):
+* An interactive, paginated menu opens listing all supported vanilla containers (chests, barrels, hoppers, shulker boxes, furnaces, blast furnaces, smokers, brewing stands, anvils, campfires, cauldrons, dispensers, droppers) along with custom containers configured above.
+* Players can toggle access per container type or use **Allow All** / **Allow None** buttons.

@@ -1,1 +1,1 @@
-**FabioZumbi12 - All my plugins: [Bukkit Plugins](http://dev.bukkit.org/profiles/FabioZumbi12/)**
+RedProtect by FabioZumbi12 — [GitHub](https://github.com/FabioZumbi12/RedProtect) | [SpigotMC](https://www.spigotmc.org/resources/redprotect.15841/) | [Discord Community](https://discord.gg/VHTwk53)

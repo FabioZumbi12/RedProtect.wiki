@@ -1,16 +1,76 @@
-RedProtect have 3 ranks the player can set by Leaders.  
-This allow the leaders to have more security in what each player can change on region without risk of remove the region or change the priorities. On claim a region, the creator is always the Leader.
+# Player Region Hierarchy
 
-## Member
-_Can do all, except add/remove other members, can't change flags, priorities and welcome message._
+RedProtect implements a 3-tier rank hierarchy within every claimed region: **Member**, **Admin**, and **Leader**.
 
-## Admin
-_Can make all of member can, in addition, can change the flags values, add or remove flags and add/remove more admins and members._
+This structure allows region owners to safely delegate building rights and plot administration to friends or residents without risking region deletion, unwanted flag changes, or ownership loss.
 
-## Leader
-_Can make the same as Admin, but can remove and create more regions inside others of same leader, set priority and add others leaders, and add/remove more admins and members. Only the leaders can list regions with **/rp list** and transfer the region to other players adding other leaders._
+---
 
-The permission to bypass the request and directly add the leader without need to use `/rp lyes/lno` is **redprotect.command.addleader.bypass**
+## Rank Roles & Permissions
 
+| Capability | Member | Admin | Leader |
+|---|:---:|:---:|:---:|
+| Build, break, and interact with blocks | Yes | Yes | Yes |
+| Open regional containers and chests | Yes | Yes | Yes |
+| Interact with redstone and doors | Yes | Yes | Yes |
+| Add or remove members (`/rp am`, `/rp rm`) | No | Yes | Yes |
+| Promote or demote admins (`/rp aa`, `/rp ra`) | No | Yes | Yes |
+| Configure region flags (`/rp flag`) | No | Yes | Yes |
+| Change welcome messages (`/rp welcome`) | No | Yes | Yes |
+| Add new leaders (`/rp al`) | No | No | Yes |
+| Demote leaders (`/rp rl`) | No | No | Yes |
+| Create nested child regions inside this claim | No | No | Yes |
+| Adjust region priority (`/rp priority`) | No | No | Yes |
+| Rename the region (`/rp rename`) | No | No | Yes |
+| Delete the region (`/rp delete`) | No | No | Yes |
+| View region in personal list (`/rp list`) | No | No | Yes |
 
-**Go to [commands page](Commands) to see the commands to promote/demote players!**
+---
+
+## Rank Definitions
+
+### Member
+Members are trusted builders. They can freely build, mine, and interact within the claim according to active flags, but cannot alter region settings, manage members, or delete the land.
+
+### Admin
+Admins act as region managers. They can invite new members, remove members, and adjust region flags. In nested town setups, admins can manage their allocated plot without affecting other areas of the town. They cannot delete the region or remove the region leader.
+
+### Leader
+The creator of a claim is automatically its initial Leader. Leaders have complete authority over the claim: they can add co-leaders, sub-divide the area into child regions, adjust region priorities, transfer ownership, and delete the claim.
+
+---
+
+## Managing Roles
+
+Region leaders and admins can adjust player ranks using the following commands:
+
+* **Promote to Member**:
+  ```
+  /rp addmember <player> [regionName] [world]
+  ```
+* **Remove Member**:
+  ```
+  /rp removemember <player> [regionName] [world]
+  ```
+* **Promote to Admin**:
+  ```
+  /rp addadmin <player> [regionName] [world]
+  ```
+* **Demote Admin**:
+  ```
+  /rp removeadmin <player> [regionName] [world]
+  ```
+* **Add Co-Leader**:
+  ```
+  /rp addleader <player> [regionName] [world]
+  ```
+  *(Requires confirmation by the target player via `/rp lyes` or `/rp lno`, unless the sender holds the permission `redprotect.command.addleader.bypass`).*
+* **Demote Leader**:
+  ```
+  /rp removeleader <player> [regionName] [world]
+  ```
+
+---
+
+## Child Region Protection
+When an admin is appointed over a child plot inside a larger parent town, they are strictly prevented from demoting or removing the parent town leader. The town mayor maintains ultimate jurisdiction over all plots within their city.

@@ -1,23 +1,39 @@
-** Available Placeholders without additional download**
+= PlaceholderAPI Integration
 
-Placeholders to use with [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
+RedProtect provides built-in integration with [[PlaceholderAPI|https://www.spigotmc.org/resources/placeholderapi.6245/]] without requiring any external expansion downloads.
 
-|**Placeholder**|**Info**|
-|%redprotect_player_in_region%|The name of region the player is in|
-|%redprotect_player_used_claims%|Number of used claims used by player|
-|%redprotect_player_used_blocks%|Number of used blocks used by player|
-|%redprotect_player_total_claims%|Total number of claims the player has|
-|%redprotect_player_total_blocks%|Total number of blocks the player has|
-|%redprotect_region_flag_value_<flag name>%|The value of specific flag|
-|%redprotect_player_region_names_leader%|Region names of the player is leader|
-|%redprotect_player_region_names_admin%|Region names of the player is admin|
-|%redprotect_player_region_names_member%|Region names of the player is member|
-|%redprotect_player_region_names_leader_<world name>%|Region names of the player is leader in specific world|
-|%redprotect_player_region_names_admin_<world name>%|Region names of the player is admin in specific world|
-|%redprotect_player_region_names_member_<world name>%|Region names of the player is member in specific world|
-|%redprotect_region_value%|Value of region the player is in|
-|%redprotect_region_area%|Area of region the player is in|
-|%redprotect_region_welcome%|Welcome message of region the player is in|
-|%redprotect_region_center_x%|X location of region the player is in|
-|%redprotect_region_center_y%|Y location of region the player is in|
-|%redprotect_region_center_z%|Z location of region the player is in|
+== Region Information (Current Location)
+
+| **Placeholder** | **Description** |
+| %redprotect_in_region% //(alias: %redprotect_player_in_region%)// | Name of the region the player is currently standing in, or the configured wilderness name |
+| %redprotect_region_value% | Economic value of the current region |
+| %redprotect_region_area% | Total area in blocks of the current region |
+| %redprotect_region_welcome% | Configured welcome message of the current region |
+| %redprotect_region_center_x% | X coordinate of the current region center |
+| %redprotect_region_center_y% | Y coordinate of the current region center |
+| %redprotect_region_center_z% | Z coordinate of the current region center |
+| %redprotect_region_flag_value_<flag>% | Value of a specific flag in the current region (e.g. pvp, build) |
+
+== Player Limits and Usage
+
+| **Placeholder** | **Description** |
+| %redprotect_used_claims% //(alias: %redprotect_player_used_claims%)// | Number of regions currently owned by the player |
+| %redprotect_total_claims% //(alias: %redprotect_player_total_claims%)// | Maximum number of claims allowed for the player |
+| %redprotect_used_blocks% //(alias: %redprotect_player_used_blocks%)// | Number of claim blocks currently used by the player |
+| %redprotect_total_blocks% //(alias: %redprotect_player_total_blocks%)// | Maximum number of claim blocks allowed for the player |
+
+== Player Region Lists
+
+| **Placeholder** | **Description** |
+| %redprotect_player_region_names_leader% | Comma-separated list of regions where the player is a leader |
+| %redprotect_player_region_names_admin% | Comma-separated list of regions where the player is an admin |
+| %redprotect_player_region_names_member% | Comma-separated list of regions where the player is a member |
+| %redprotect_player_region_names_leader_<world>% | Comma-separated list of regions where the player is a leader in a specific world |
+| %redprotect_player_region_names_admin_<world>% | Comma-separated list of regions where the player is an admin in a specific world |
+| %redprotect_player_region_names_member_<world>% | Comma-separated list of regions where the player is a member in a specific world |
+
+== Technical Details
+
+* **Offline Player Support**: All player-bound placeholders resolve correctly for both online players and offline players (`OfflinePlayer`).
+* **Scoreboard Optimization**: Placeholders include comprehensive null-safety checks and are optimized for scoreboard and tablist refresh loops.
+* **Expansion Persistence**: The integration implements persistent registration, remaining loaded across PlaceholderAPI reloads (```/papi reload```).

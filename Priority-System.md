@@ -1,31 +1,69 @@
-Priority system allow players to create villages, communities, cities or big regions with other regions inside to define priorities, effects, flags, game mode and etc.
+# Priority System
 
-The priority system its easy to use:
+The RedProtect priority system allows overlapping and nested regions to coexist peacefully. By defining priority values, server administrators and players can create towns, plots, minigames, and special sub-zones (such as shops, arenas, or safehouses) with distinct flags and rules.
 
-## The basic
-* _Main region is the lower priority (bigger regions);_
-* _Children regions is the high priority (little regions inside that bigger);_
+---
 
-## Limit Blocks Summary
-The priorities are auto assigned based on region sizes.
+## Contents
+* [How Priority Works](#how-priority-works)
+* [Automatic Priority Assignment](#automatic-priority-assignment)
+* [Flag Inheritance & Overriding](#flag-inheritance--overriding)
+* [Block Limit Accounting](#block-limit-accounting)
+* [Commands](#commands)
 
-## Normal Areas Getting Block Limits
-Single regions are always high priority.  
-![](http://image.prntscr.com/image/19596c0883ba4be68157d9fd35a5f9e2.jpeg)
+---
 
-## Main and Child NOT Getting Block Limits
-In this case, te child region don't block discounted from player block limits. The main region need to be the same leader, otherwise will discount both block limits.  
-![](http://image.prntscr.com/image/a16ab7bee25145d6acd2bab8eb66826e.jpeg)
+## How Priority Works
 
-## Main and Child Getting Regions Limits
-If the region is partially inside other region, will discount the full area and not partially.  
-![](http://image.prntscr.com/image/6e8e7dd574894518ab27443d12641607.jpeg)
+When two or more regions overlap at a player's coordinates, RedProtect queries the region with the **highest numerical priority**:
 
-1. Regions inside other regions don't discount the block values of player limits.
-1. When you create a region, the priority is automatic assigned to 0(zero).
-1. If you is creating a region inside other (child region), your new region will get positive priority.
-1. Positive PRIORITY will give the player all effects from this child region, ignoring all flags from main region, including allow to build, break and all as same of single region.
-1. If you is creating a region surrounding other your region (base region or main), your new region will get negative priority.
-1. Negative PRIORITY will leave the effect flags to the child regions, and if the player isn't under child region, will get the effects from main region.
-1. If you give Admin to a player in a child region, and you is an Leader on main region, this player can't remove you as Leader from that child region. This is for security, or if that player don't enter anymore on server.
-1. **The Leader of main region is considered the Mayor of the city and have control over all regions under your main region.**
+* **Higher Priority (e.g. 10)**: Takes precedence. Its flags, permissions, and settings override any underlying parent claims.
+* **Lower Priority (e.g. 0)**: Acts as the base environment. Its rules apply anywhere inside the perimeter that is not overridden by a child plot.
+
+---
+
+## Automatic Priority Assignment
+
+RedProtect automatically manages priority levels based on region hierarchy:
+
+1. **Standalone Regions**: Assigned a default priority of `0`.
+2. **Nested Child Regions**: When a smaller claim is created completely inside an existing region owned by the same leader, RedProtect assigns a higher positive priority (e.g. `1` or higher).
+3. **Parent Enclosures**: When a larger region is claimed around an existing smaller claim, the surrounding region receives a lower base priority.
+
+---
+
+## Flag Inheritance & Overriding
+
+Child regions allow specific exceptions to general rules:
+
+* **Example Scenario**:
+  * **Town Region** (Priority 0): `pvp=false`, `chest=false`, `build=false`.
+  * **PvP Arena Plot** (Priority 5): `pvp=true`, `can-drop=false`.
+  * **Public Storage Plot** (Priority 5): `chest=true`.
+
+A player entering the PvP Arena within the town can engage in combat because Priority 5 overrides the Town's Priority 0. When leaving the arena back into the town streets, PvP is immediately protected again.
+
+---
+
+## Block Limit Accounting
+
+RedProtect handles claim block consumption intelligently for nested plots:
+
+1. **Completely Enclosed Child Regions**: If a leader claims a child plot entirely within their own existing parent region, the child region **does not consume additional claim blocks** from the leader's limit.
+2. **Different Owners**: If a resident creates a claim inside a town owned by another player (e.g. via permission), the plot draws from the resident's individual block quota.
+3. **Partially Overlapping Claims**: If a region only partially intersects another claim, the entire area of the new region is deducted from the player's block pool.
+
+---
+
+## Commands
+
+Leaders and administrators can view and manually adjust region priority:
+
+* **Set Region Priority**:
+  ```
+  /rp priority <value> [regionName]
+  ```
+* **View Current Priority**:
+  ```
+  /rp info [regionName]
+  ```

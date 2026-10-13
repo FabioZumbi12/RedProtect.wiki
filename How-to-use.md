@@ -1,88 +1,136 @@
-## Video Tutorials
+# Getting Started with RedProtect
 
-PT-BR - By Farcrono's
-* Protegendo Terreno: [[https://youtu.be/ov3iNz_qKwY?t=16|https://youtu.be/ov3iNz_qKwY?t=16]]
-* Alterando Flags: [[https://youtu.be/ov3iNz_qKwY?t=124|https://youtu.be/ov3iNz_qKwY?t=124]]
-* Mensagem de Boas-Vindas: [[https://youtu.be/ov3iNz_qKwY?t=162|https://youtu.be/ov3iNz_qKwY?t=162]]
-* Deletar o Terreno: [[https://youtu.be/ov3iNz_qKwY?t=193|https://youtu.be/ov3iNz_qKwY?t=193]]
-* Expandir o Terreno: [[https://youtu.be/ov3iNz_qKwY?t=235|https://youtu.be/ov3iNz_qKwY?t=235]]
-* Adicionar Player no Terreno: [[https://youtu.be/ov3iNz_qKwY?t=425|https://youtu.be/ov3iNz_qKwY?t=425]]
-* Baú Privado: [[https://youtu.be/ov3iNz_qKwY?t=522|https://youtu.be/ov3iNz_qKwY?t=522]]
-* Vender Terreno (com plugin [[BuyRegion|https://www.spigotmc.org/resources/buyregion-1-13.60189/]]): [[https://youtu.be/ov3iNz_qKwY?t=616|https://youtu.be/ov3iNz_qKwY?t=616]]
-* Alugar Terreno (com plugin [[BuyRegion|https://www.spigotmc.org/resources/buyregion-1-13.60189/]]): [[https://youtu.be/ov3iNz_qKwY?t=732|https://youtu.be/ov3iNz_qKwY?t=732]]
+This guide covers everything required to install RedProtect, configure your preferred claiming mode, and protect your first piece of land.
+
+---
+
+## Contents
+* [Installation](#installation)
+* [Claiming Modes](#claiming-modes)
+* [Claiming with Protection Blocks](#claiming-with-protection-blocks)
+* [Claiming with the Wand Tool](#claiming-with-the-wand-tool)
+* [Expanding a Region](#expanding-a-region)
+* [Starter Homes](#starter-homes)
+* [Creating Towns and Plots](#creating-towns-and-plots)
+* [Private Chest Signs](#private-chest-signs)
+* [Video Tutorials](#video-tutorials)
+
+---
 
 ## Installation
 
-1. Download and copy the RedProtect.jar to your plugins folder.
-1. Run the server to generate the configuration, databases and language files.
-1. Customize the configuration to all your needs, and use the language file to translate to your localization.
-1. Use /rp reload to get changes working.
+1. Download the latest `RedProtect-Spigot.jar` from [SpigotMC](https://www.spigotmc.org/resources/redprotect.15841/) or GitHub Releases.
+2. Place the jar file inside your server's `plugins/` directory.
+3. Start or restart the server to generate default configurations, databases, and localization files.
+4. Customize `config.conf` to match your server preferences and choose your language file.
+5. Apply changes at any time by running `/rp reload`.
 
-## Allow players to paste your first House
-![first house](http://image.prntscr.com/image/6536804780c34757949b0351a78e1ec7.jpeg)
+---
 
-Redprotect comes with a pre-maded house in schematic format (WorldEdit exported file) to allow players to place your first PROTECTED home in your servers.
+## Claiming Modes
 
-* To allow player to use this feature you only need to give to your players/default group the permission **redprotect.command.start**;
-* The player need to have 0 (zero) claims to use this command, and this action cant be undone and can be used only one time;
-* To paste, the player need to use **/rp start**, and then **/rp start ok** after read the note and confirm;
-* A claim will be created following the size of schematic (yes, you can use any schematic you want);
-* The house will be pasted only on ground and if the base have 50% of solid blocks;
-* The player can delete this claim following the claims amount set on config.yml;
-* On config.yml you can choose if will use worldedit or own RedProtect system to paste the schematic. For now, using RP system will not paste sign lines, chest items and other thinks like tile entities dependent blocks. Its recommended to use WorldEdit option.
+RedProtect supports three claiming modes, configured per-world in `config.conf` under `region-settings > claim > world-types`:
 
-## How to protect/claim a region
+* **BLOCK**: Players enclose areas using fences or redstone wire, then place a `[rp]` sign.
+* **WAND**: Players select corners using a designated tool (default: glass bottle) and run `/rp claim`.
+* **BOTH**: Allows players to use either method in the world.
 
-There's two modes:
-1. [Claim with protection Blocks](https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#claiming-with-protection-blocks)
-1. [Claim with wand tool](https://github.com/FabioZumbi12/RedProtect/wiki/How-to-use#with-wand-tool)
+---
 
-**The claim modes are:**
-* **BLOCK**: Use blocks to claim region;
-* **WAND**: Use wand tool to claim regions;
-* **BOTH**: Use blocks and wand to claim regions;
+## Claiming with Protection Blocks
 
+Protection by blocks is enabled by default and requires no special tools:
 
-----
+1. Enclose your build with a continuous rectangular or square boundary made of fence posts or redstone dust on the ground.
+2. Place a sign attached to or directly next to the perimeter fence.
+3. Write `[rp]` on the **first line**.
+4. *(Optional)* Write a name for your region on the **second line**. Leaving it blank assigns an automatic name.
+5. *(Optional)* Add trusted players as initial leaders by placing their names on the **third** and **fourth** lines.
+6. Once placed, RedProtect verifies the perimeter. If valid, the sign updates and the claim is secured.
 
+---
 
+## Claiming with the Wand Tool
 
-### Claiming with protection blocks:
-Video showing how to protect using fences:  
-https://www.youtube.com/watch?v=qKIB8UeYiJ4  
+Wand claiming allows quick two-point cuboid selections similar to WorldEdit:
 
-Claim blocks its the default configuration and will work by default without need to change any configuration.
+1. Obtain the selection wand by running `/rp wand` (or assign it through server starter kits).
+2. Right-click the first corner block of the desired area.
+3. Left-click the diagonally opposite corner block.
+4. Preview the selection boundary with `/rp border`.
+5. Claim the land by running:
+   ```
+   /rp claim [regionName] [additionalLeader]
+   ```
+   *(Both arguments are optional; leaving them blank generates an automatic region name).*
+6. Server administrators can create unowned server regions using:
+   ```
+   /rp define <regionName>
+   ```
 
-1. Surround your house with a retangular or square fences or redstone dust (configurable).
-1. Put a sign next or attached to the block you used to surround your region, and write **[rp]** on first line.
-1. Leave the second line blank or give a name for your region.
-1. Use the 3 and 4 lines to add friends as leader on your region, or leave blank if you want to add after.
-1. Create more regions inside another region to create a village, or a city, then give member or admin to other players in this regions.
+---
 
-### With wand tool:
-Video showing how to claim using wand tool:  
-https://www.youtube.com/watch?v=4sOey5vcarw  
+## Expanding a Region
 
-On config file `config.conf`, use `ctrl+f` to search for `world-types` and in your world properties set to `BLOCK`, `WAND` or `BOTH`. The config comments will help with more details.
+Players with the permission `redprotect.command.redefine` can expand or shrink an existing claim:
 
-1. Use the command **/rp wand** or give the wand tool with a kit(recommended);
-1. With wand tool, choose one corner with right click, and the oposite corner with left click, making a squared region;
-1. Use the command **/rp claim [NemoOfRegion] [additional owner]** to claim a region with you as owner. All [] argumments is optional;
-1. Admins and OPs can use **/rp define [NameOfRegion]** or "#server#" to make a server region region (this region will not be removed by purge system and sell system). [NameOfRegion] is optional too.
+1. Stand inside or near the existing region.
+2. Use the wand tool to select two new opposite corners enclosing the desired new perimeter.
+3. Execute the command:
+   ```
+   /rp redefine [regionName]
+   ```
+   *(If standing inside the region, the region name argument is optional).*
+4. If the player possesses sufficient claim blocks, the boundary updates immediately.
 
-## Expanding e Region
-If the player has the permission `redprotect.command.redefine`, with the wand tool, the player can clik with left and right buttons on the corners top be expanded, and then use the command `/rp redefine [regionName]`.  
-The player need to have block limit to do this.
+---
 
-## How to make a Village/City
-1. First, create a big region. Admins can help create this region with wand tool and then set the player as leader with **/rp addleader <playerName>** to be the major of Village/City;
-1. Now you(as leader of the big region) can create other regions as you want inside this big region;
-1. Adding others regions, you can add other players as admin in this others regions. This players CAN'T remove the "major" as leader of this child regions, once the major is owner of the big region. The admins can change the flags and adde other Admins and Members, but cant remove the regions, cant change the priority and cant add/remove the leaders.
-1. This other players can manage their regions like a single region, and with this, your streets and other builds inside this big region still protected;
-1. You don't need to add the other players as admin or member in the big region, only on childs(own regions);
+## Starter Homes
 
-## Private Chests (and other inventory blocks):
-If you add more players in your region, you can make your chests private.
+RedProtect allows new players to paste a pre-made, fully protected starter house:
 
-1. Put a sing on your chest and write **[private]** on first line.
-1. Leave the second line blank and add more players to acces that chest using the 3 and 4 lines.
+1. Grant the player rank the permission `redprotect.command.start`.
+2. Players with zero existing claims can execute:
+   ```
+   /rp start
+   ```
+3. A confirmation prompt displays instructions. Confirming with `/rp start ok` pastes the starter schematic on flat solid ground and claims the area automatically.
+4. Server owners can customize the schematic file and pasting method (built-in or WorldEdit) in `config.conf`.
+
+---
+
+## Creating Towns and Plots
+
+RedProtect enables leaders to sub-divide large properties into child claims for shops, apartments, and town plots:
+
+1. **Create the Town**: An administrator or town mayor defines a large parent region covering the entire town perimeter.
+2. **Create Child Plots**: The mayor or an admin selects individual plots inside the town boundary and claims them with `/rp claim` or `/rp define`.
+3. **Assign Plot Admins**: Promote resident players within their specific plot:
+   ```
+   /rp addadmin <player> <plotRegionName>
+   ```
+4. **Safety & Hierarchy**:
+   * Residents managing child plots cannot delete the parent town region.
+   * Residents cannot remove the town mayor from child plots.
+   * Streets and public facilities inside the town remain fully protected by the parent region.
+
+---
+
+## Private Chest Signs
+
+In addition to region-wide container flags, players can lock individual chests, barrels, and inventory blocks using signs:
+
+1. Place a sign directly against or on top of the container.
+2. Write `[private]` on the **first line**.
+3. Leave the **second line** blank (your username is automatically assigned).
+4. *(Optional)* List up to two additional usernames on the **third** and **fourth** lines to allow shared access.
+
+Only the owner whose name appears on the sign can remove or break the lock.
+
+---
+
+## Video Tutorials
+
+* **Fence Protection Guide**: [Watch on YouTube](https://www.youtube.com/watch?v=qKIB8UeYiJ4)
+* **Wand Claiming Guide**: [Watch on YouTube](https://www.youtube.com/watch?v=4sOey5vcarw)
+* **Comprehensive Portuguese Walkthrough**: [Watch on YouTube](https://youtu.be/ov3iNz_qKwY?t=16)
