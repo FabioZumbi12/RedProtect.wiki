@@ -44,6 +44,7 @@ RedProtect provides an intuitive, highly configurable claim system suitable for 
 ## Downloads & Community
 
 * **SpigotMC**: [RedProtect Resource Page](https://www.spigotmc.org/resources/redprotect.15841/)
+* **PaperMC**: [RedProtect PaperMC Page](https://hangar.papermc.io/AreaZ12/RedProtectAntigrief/)
 * **BukkitDev**: [Region Protect Plus on Bukkit](https://dev.bukkit.org/projects/region-protect-plus)
 * **GitHub Repository**: [FabioZumbi12/RedProtect](https://github.com/FabioZumbi12/RedProtect)
 * **Issue Tracker**: [Report Bugs & Suggestions](https://github.com/FabioZumbi12/RedProtect/issues)
